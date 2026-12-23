@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Local research / reverse-engineering workspace (not part of the product)
+rea/
+analysis/
+
+# Cloudflare / Wrangler local state
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs & temp
+*.log
+npm-debug.log*
+.cache/
+tmp/
+temp/
+
+# Build output folders (not used by Pages root deploy, kept for safety)
+dist/
+out/
