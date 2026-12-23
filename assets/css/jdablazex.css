@@ -130,7 +130,7 @@ html.js [data-draw-tick].is-drawn {
    Navigation
    -------------------------------------------------------------------------- */
 #site-nav { z-index: 50; }
-.jd-navlogo img { height: 28px; width: auto; max-width: none; }
+.jd-navlogo img { height: 24px; width: auto; max-width: none; }
 .jd-navlogo { padding-left: 18px; padding-right: 18px; }
 
 .jd-drop { position: relative; display: flex; align-items: stretch; }

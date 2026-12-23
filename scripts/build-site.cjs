@@ -195,7 +195,7 @@ function head(title,desc,base=''){
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="theme-color" content="#f2f1ee" media="(prefers-color-scheme: light)"/>
 <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)"/>
-<title>${title}</title><meta name="description" content="${esc(desc)}"/>
+<title>J. DablazeX</title><meta name="description" content="${esc(desc)}"/>
 <meta property="og:title" content="${esc(title)}"/><meta property="og:description" content="${esc(desc)}"/><meta property="og:type" content="website"/><meta property="og:site_name" content="J. DablazeX"/>
 <meta property="og:image" content="${base}assets/logo/og-tile.png"/><meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="${base}assets/logo/og-tile.png"/>
