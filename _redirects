@@ -1,0 +1,7 @@
+# Legacy pt-BR page URLs -> English paths (Cloudflare Pages redirects)
+/jogos.html /games.html 301
+/jogos/* /games/:splat 301
+/precos.html /pricing.html 301
+/baixar.html /download.html 301
+/guias.html /guides.html 301
+/suporte.html /support.html 301
