@@ -80,27 +80,27 @@ function header(active){
         <li class="flex items-stretch">${navLink('index.html','Home',active==='home')}</li>
         <li class="relative flex items-stretch">${dropBtn('live','Live')}
           ${dropItem('live.html', mini('<polygon points="6 3 20 12 6 21 6 3"/>'),'Visão geral','O palco ao vivo dos seus jogos')}
-          ${dropItem('baixar.html', mini('<path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/>'),'Baixar o app','Windows, macOS, Linux e Web')}
-          ${dropItem('precos.html', mini('<path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>'),'Preços','Planos a partir de R$ 19/mês')}
+          ${dropItem('download.html', mini('<path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/>'),'Baixar o app','Windows, macOS, Linux e Web')}
+          ${dropItem('pricing.html', mini('<path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>'),'Preços','Planos a partir de R$ 19/mês')}
           ${dropItem('live.html#como-funciona', mini('<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>'),'Como funciona','Do chat à tela, em segundos')}
-        <div class="jd-drop-foot"><span>TikTok Live</span><a href="jogos.html">Ver catálogo</a></div></div></li>
+        <div class="jd-drop-foot"><span>TikTok Live</span><a href="games.html">Ver catálogo</a></div></div></li>
         <li class="relative flex items-stretch">${dropBtn('rec','Recursos')}
-          ${dropItem('guias.html', mini('<rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>'),'Guias','Tutoriais passo a passo')}
-          ${dropItem('suporte.html#faq', mini('<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>'),'FAQ','Perguntas frequentes')}
-          ${dropItem('suporte.html', mini('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'),'Suporte','Fale com quem fez os jogos')}
-          ${dropItem('suporte.html#imprensa', mini('<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0V9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8z"/>'),'Imprensa','Logo, artes e informações')}
-        <div class="jd-drop-foot"><span>Central</span><a href="suporte.html">Suporte</a></div></div></li>
-        <li class="flex items-stretch">${navLink('guias.html','Guias',active==='guias')}</li>
-        <li class="flex items-stretch">${navLink('suporte.html','Suporte',active==='suporte')}</li>
-        <li class="flex items-stretch ml-1.5 border-l border-line pl-1.5">${navLink('jogos.html','Catálogo',active==='jogos')}</li>
+          ${dropItem('guides.html', mini('<rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>'),'Guias','Tutoriais passo a passo')}
+          ${dropItem('support.html#faq', mini('<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>'),'FAQ','Perguntas frequentes')}
+          ${dropItem('support.html', mini('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'),'Suporte','Fale com quem fez os jogos')}
+          ${dropItem('support.html#imprensa', mini('<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0V9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8z"/>'),'Imprensa','Logo, artes e informações')}
+        <div class="jd-drop-foot"><span>Central</span><a href="support.html">Suporte</a></div></div></li>
+        <li class="flex items-stretch">${navLink('guides.html','Guias',active==='guides')}</li>
+        <li class="flex items-stretch">${navLink('support.html','Suporte',active==='support')}</li>
+        <li class="flex items-stretch ml-1.5 border-l border-line pl-1.5">${navLink('games.html','Catálogo',active==='games')}</li>
       </ul></nav>
     </div>
     <div class="flex shrink-0 items-stretch">
       <div class="hidden items-stretch md:flex">
-        ${navLink('precos.html','Preços',active==='precos')}
+        ${navLink('pricing.html','Preços',active==='pricing')}
         <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok da J. DablazeX" title="TikTok da J. DablazeX" class="flex w-12 items-center justify-center border-l border-line text-muted hover:bg-invert-bg hover:text-invert-fg">${tiktokIco}</a>
         <button type="button" data-theme-toggle aria-label="Alternar tema" class="invert-block flex items-center justify-center text-muted hover:text-invert-fg w-12 border-l border-line"><span data-theme-icon>${moonIco}</span></button>
-        <a href="precos.html#planos" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 py-2 text-[11px] h-full border-l border-line px-5" data-cta="">Comprar agora</a>
+        <a href="pricing.html#planos" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 py-2 text-[11px] h-full border-l border-line px-5" data-cta="">Comprar agora</a>
       </div>
       <div class="flex items-stretch md:hidden"><button type="button" data-theme-toggle aria-label="Alternar tema" class="invert-block flex items-center justify-center text-muted hover:text-invert-fg w-12 border-l border-line"><span data-theme-icon>${moonIco}</span></button></div>
       <div class="flex items-stretch lg:hidden"><button type="button" data-mobile-toggle aria-expanded="false" aria-controls="mobile-nav" class="flex w-12 items-center justify-center border-l border-line text-muted hover:bg-invert-bg hover:text-invert-fg"><span class="sr-only">Abrir menu principal</span><span data-menu-icon>${menuIco}</span></button></div>
@@ -110,26 +110,26 @@ function header(active){
     <a class="mnav-row ${active==='home'?'is-active':''}" href="index.html"><span>Home</span></a>
     <p class="mnav-label">Live</p>
     <a class="mnav-row mnav-sub" href="live.html"><span>Visão geral</span></a>
-    <a class="mnav-row mnav-sub" href="baixar.html"><span>Baixar o app</span></a>
-    <a class="mnav-row mnav-sub" href="precos.html"><span>Preços</span></a>
+    <a class="mnav-row mnav-sub" href="download.html"><span>Baixar o app</span></a>
+    <a class="mnav-row mnav-sub" href="pricing.html"><span>Preços</span></a>
     <p class="mnav-label">Recursos</p>
-    <a class="mnav-row mnav-sub" href="guias.html"><span>Guias</span></a>
-    <a class="mnav-row mnav-sub" href="suporte.html#faq"><span>FAQ</span></a>
-    <a class="mnav-row mnav-sub" href="suporte.html"><span>Suporte</span></a>
+    <a class="mnav-row mnav-sub" href="guides.html"><span>Guias</span></a>
+    <a class="mnav-row mnav-sub" href="support.html#faq"><span>FAQ</span></a>
+    <a class="mnav-row mnav-sub" href="support.html"><span>Suporte</span></a>
     <div class="mnav-border">
-      <a class="mnav-row ${active==='guias'?'is-active':''}" href="guias.html"><span>Guias</span></a>
-      <a class="mnav-row ${active==='suporte'?'is-active':''}" href="suporte.html"><span>Suporte</span></a>
-      <a class="mnav-row ${active==='jogos'?'is-active':''}" href="jogos.html"><span>Catálogo</span></a>
-      <a class="mnav-row ${active==='precos'?'is-active':''}" href="precos.html"><span>Preços</span></a>
+      <a class="mnav-row ${active==='guides'?'is-active':''}" href="guides.html"><span>Guias</span></a>
+      <a class="mnav-row ${active==='support'?'is-active':''}" href="support.html"><span>Suporte</span></a>
+      <a class="mnav-row ${active==='games'?'is-active':''}" href="games.html"><span>Catálogo</span></a>
+      <a class="mnav-row ${active==='pricing'?'is-active':''}" href="pricing.html"><span>Preços</span></a>
     </div>
-    <a class="mnav-launch" href="precos.html#planos">Comprar agora</a>
-    <div class="mnav-split"><a href="jogos.html">Catálogo</a><a href="baixar.html">Baixar</a></div>
+    <a class="mnav-launch" href="pricing.html#planos">Comprar agora</a>
+    <div class="mnav-split"><a href="games.html">Catálogo</a><a href="download.html">Baixar</a></div>
   </div></div>
 </nav>`;
 }
 
 function footer(){
-  const games = G.map(g=>`<a href="jogos/${g.slug}.html">${g.name}</a>`).join('');
+  const games = G.map(g=>`<a href="games/${g.slug}.html">${g.name}</a>`).join('');
   return `<footer class="border-t border-line" style="background:var(--bg)">
   <div style="max-width:1280px;margin-inline:auto;border-inline:1px solid var(--line)" class="relative">
     <div class="jd-foot-grid">
@@ -145,10 +145,10 @@ function footer(){
         </div>
       </div>
       <nav aria-label="Live"><p class="hud-label" style="color:var(--faint)">Live</p>
-        <a href="live.html">Visão geral</a><a href="baixar.html">Baixar o app</a><a href="precos.html">Preços</a><a href="live.html#como-funciona">Usar no TikTok</a></nav>
-      <nav aria-label="Catálogo de jogos"><p class="hud-label" style="color:var(--faint)">Catálogo</p><a href="jogos.html">Todos os jogos</a>${games}</nav>
+        <a href="live.html">Visão geral</a><a href="download.html">Baixar o app</a><a href="pricing.html">Preços</a><a href="live.html#como-funciona">Usar no TikTok</a></nav>
+      <nav aria-label="Catálogo de jogos"><p class="hud-label" style="color:var(--faint)">Catálogo</p><a href="games.html">Todos os jogos</a>${games}</nav>
       <nav aria-label="Recursos"><p class="hud-label" style="color:var(--faint)">Recursos</p>
-        <a href="guias.html">Guias</a><a href="suporte.html#faq">FAQ</a><a href="suporte.html">Suporte</a><a href="suporte.html#imprensa">Imprensa</a><a href="suporte.html">Comunidade</a></nav>
+        <a href="guides.html">Guias</a><a href="support.html#faq">FAQ</a><a href="support.html">Suporte</a><a href="support.html#imprensa">Imprensa</a><a href="support.html">Comunidade</a></nav>
     </div>
     <div class="jd-foot-base"><p class="hud-label" style="color:var(--faint)">© 2026 J. DablazeX</p><p class="hud-label" style="color:var(--faint)">Feito para lives no TikTok</p></div>
   </div></footer>`;
@@ -168,7 +168,7 @@ function eyebrow(num,label,right,secId){
 
 function card(g, delay=0){
   const onDarkText = lum(g.color);
-  return `<a href="jogos/${g.slug}.html" data-reveal style="--rd:${delay}ms" data-track-game="${g.slug}" class="group relative flex h-full flex-col bg-bg app-${g.slug}">
+  return `<a href="games/${g.slug}.html" data-reveal style="--rd:${delay}ms" data-track-game="${g.slug}" class="group relative flex h-full flex-col bg-bg app-${g.slug}">
     <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
     <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
       <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:${onDarkText?'#101014':'#fff'}">${String(g.i).padStart(2,'0')}</span>
@@ -213,7 +213,7 @@ function page({file,title,desc,active,base='',body}){
 }
 
 // ---------- INDEX ----------
-const orbitIcons = G.slice(0,12).map(g=>`<a class="jd-orbit-icon" data-orbit="${g.slug}" data-name="${g.name}" data-price="R$ ${g.price}/mês" href="jogos/${g.slug}.html" style="--s:${54+(g.i*7)%36}px" aria-label="Jogar ${g.name}"><img src="assets/games/${g.slug}-icon.svg" alt="${g.name}"/></a>`).join('');
+const orbitIcons = G.slice(0,12).map(g=>`<a class="jd-orbit-icon" data-orbit="${g.slug}" data-name="${g.name}" data-price="R$ ${g.price}/mês" href="games/${g.slug}.html" style="--s:${54+(g.i*7)%36}px" aria-label="Jogar ${g.name}"><img src="assets/games/${g.slug}-icon.svg" alt="${g.name}"/></a>`).join('');
 
 const hudSections = [['hero','Home'],['apps','Jogos'],['lineup','Catálogo'],['principles','Como funciona'],['studio','Live'],['start','Começar']];
 
@@ -229,10 +229,10 @@ const indexBody = `
         <div data-reveal class="pointer-events-auto relative flex w-full justify-center" style="margin-top:28px">
           <div class="flex flex-col gap-3 w-full items-center text-center sm:max-w-none" style="max-width:24rem">
             <div class="flex flex-col gap-3 max-sm:*:w-full sm:flex-row sm:flex-wrap sm:items-start sm:justify-center">
-              <a href="baixar.html" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 h-12 px-6 text-[11px]" data-cta="">${downloadIco}Baixar o app</a>
-              <a href="jogos.html" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap transition-colors duration-150 invert-block border border-line-strong bg-bg text-ink hover:border-transparent h-12 px-6 text-[11px]" data-cta="">${gridIco}Ver o catálogo</a>
+              <a href="download.html" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 h-12 px-6 text-[11px]" data-cta="">${downloadIco}Baixar o app</a>
+              <a href="games.html" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap transition-colors duration-150 invert-block border border-line-strong bg-bg text-ink hover:border-transparent h-12 px-6 text-[11px]" data-cta="">${gridIco}Ver o catálogo</a>
             </div>
-            <div class="flex flex-col gap-2 items-center"><span aria-hidden="true" class="hud-label" style="min-height:16px;color:var(--faint)">&nbsp;</span><a href="baixar.html" class="text-sm underline" style="color:var(--muted)">Todas as versões (Windows, macOS, Linux e Web)</a></div>
+            <div class="flex flex-col gap-2 items-center"><span aria-hidden="true" class="hud-label" style="min-height:16px;color:var(--faint)">&nbsp;</span><a href="download.html" class="text-sm underline" style="color:var(--muted)">Todas as versões (Windows, macOS, Linux e Web)</a></div>
           </div>
         </div>
         <p data-reveal class="pointer-events-auto relative" style="margin-top:20px;line-height:1.625;color:var(--muted);text-shadow:0 0 .5vw color-mix(in srgb, var(--bg) 92%, transparent),0 0 1.6vw color-mix(in srgb, var(--bg) 80%, transparent)">Novo por aqui? <a class="jd-link-u" href="live.html">Veja como funciona a live</a>.</p>
@@ -258,10 +258,10 @@ const indexBody = `
         <p data-reveal style="margin-top:20px;max-width:36rem;font-size:18px;line-height:1.625;color:var(--muted)">Ritmo, roleta, duelo de times, corrida de comentários, memória, futebol, sorteios e muito mais. Jogos interativos feitos para o TikTok, onde cada comentário, curtida e presente vira jogada.</p>
         <div data-reveal style="margin-top:32px" class="flex flex-col gap-3">
           <div class="flex flex-wrap gap-3">
-            <a href="baixar.html" class="jd-btn jd-btn-primary">${downloadIco}Baixar o app</a>
+            <a href="download.html" class="jd-btn jd-btn-primary">${downloadIco}Baixar o app</a>
             <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="jd-btn jd-btn-outline">${tiktokIco}Abrir no TikTok</a>
           </div>
-          <a href="baixar.html" class="text-sm underline" style="color:var(--muted)">Todas as versões (outros sistemas)</a>
+          <a href="download.html" class="text-sm underline" style="color:var(--muted)">Todas as versões (outros sistemas)</a>
           <p class="text-sm" style="color:var(--muted)">Recomendado: o app da J. DablazeX instala todos os jogos e mantém sua live atualizada. Cada jogo também funciona direto no navegador.</p>
           <div class="jd-share" data-share>
             <span>Compartilhar</span><button type="button" data-copy="https://jdablazex.com.br">Copiar link</button>
@@ -344,8 +344,8 @@ const indexBody = `
       <h2 data-reveal class="jd-h1" style="margin-top:20px;font-size:clamp(38px,7vw,72px)">Entre para a live.</h2>
       <p data-reveal style="margin:20px auto 0;max-width:32rem;font-size:18px;line-height:1.625;color:var(--muted)">Baixe o app, escolha um jogo e abra sua próxima live jogando com todo mundo.</p>
       <div data-reveal style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
-        <a href="baixar.html" class="jd-btn jd-btn-primary">${downloadIco}Baixar o app</a>
-        <a href="precos.html" class="jd-btn jd-btn-outline">Ver preços</a>
+        <a href="download.html" class="jd-btn jd-btn-primary">${downloadIco}Baixar o app</a>
+        <a href="pricing.html" class="jd-btn jd-btn-outline">Ver preços</a>
       </div>
     </div>
   </div>
@@ -353,7 +353,7 @@ const indexBody = `
 page({file:'index.html', title:'J. DablazeX — Uma nova forma de viver de lives', desc:'Jogos interativos para o TikTok. Seu público comenta, curte e presenteia. Uma oportunidade de gerar renda sem sair de casa.', active:'home', body:indexBody});
 
 // ---------- JOGOS / CATÁLOGO ----------
-const jogosBody = `<section class="relative"><div class="jd-container">
+const catalogBody = `<section class="relative"><div class="jd-container">
   ${eyebrow('01','Catálogo','Dezoito jogos · TikTok Live · Overlay pronto')}
   <div class="px-6 py-14 md:px-10 md:py-20">
     <h1 data-reveal class="jd-h1" style="font-size:clamp(38px,7vw,64px)">Dezoito jogos.<br/>Um catálogo.</h1>
@@ -366,7 +366,7 @@ const jogosBody = `<section class="relative"><div class="jd-container">
   <div class="jd-card-grid" data-catalog>${G.map((g,i)=>card(g,(i%3)*70)).join('')}</div>
   <p data-reveal class="hud-label" data-noresults hidden style="padding:32px;color:var(--faint);text-align:center">Nenhum jogo encontrado para essa busca.</p>
 </div></section>`;
-page({file:'jogos.html', title:'Catálogo — J. DablazeX', desc:'Os dezoito jogos interativos da J. DablazeX para lives no TikTok.', active:'jogos', body:jogosBody});
+page({file:'games.html', title:'Catálogo — J. DablazeX', desc:'Os dezoito jogos interativos da J. DablazeX para lives no TikTok.', active:'games', body:catalogBody});
 
 // ---------- DETALHE DO JOGO ----------
 for(const g of G){
@@ -383,7 +383,7 @@ for(const g of G){
       </div>
       <div data-reveal style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center">
         <button type="button" class="jd-btn jd-btn-primary" data-buy="${g.name}" data-price="${g.price}">${downloadIco}Comprar ${g.name} — R$ ${g.price}/mês</button>
-        <a href="../precos.html" class="jd-btn jd-btn-outline">Ver planos com ${g.name}</a>
+        <a href="../pricing.html" class="jd-btn jd-btn-outline">Ver planos com ${g.name}</a>
       </div>
       <div data-reveal style="margin-top:20px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center">
         <span class="jd-badge jd-badge-status">${esc(g.status)}</span><span class="jd-badge jd-badge-status">Pronto para live</span>
@@ -409,12 +409,12 @@ for(const g of G){
         <p style="margin-top:10px;line-height:1.6;color:var(--muted)">Ou pegue todos os 18 jogos nos planos Pro e Studio, com overlay personalizado e suporte prioritário.</p>
         <div style="margin-top:20px;display:flex;flex-direction:column;gap:8px">
           <button type="button" class="jd-dl-row" data-buy="${g.name}" data-price="${g.price}"><span><strong>${g.name} — avulso</strong><br/><span class="sub" style="color:var(--muted);font-size:13px">R$ ${g.price}/mês · cancele quando quiser</span></span><span class="hud-label">Comprar →</span></button>
-          <a class="jd-dl-row" href="../precos.html#planos"><span><strong>Todos os jogos</strong><br/><span class="sub" style="color:var(--muted);font-size:13px">A partir de R$ 59/mês nos planos</span></span><span class="hud-label">Ver planos →</span></a>
+          <a class="jd-dl-row" href="../pricing.html#planos"><span><strong>Todos os jogos</strong><br/><span class="sub" style="color:var(--muted);font-size:13px">A partir de R$ 59/mês nos planos</span></span><span class="hud-label">Ver planos →</span></a>
         </div>
       </div>
     </div>
     <div class="jd-gallery-grid">
-      ${rel.map(r=>`<figure class="jd-shot" style="margin:0"><div class="frame"><img src="../assets/games/${r.slug}-cover.svg" alt="${r.name}" loading="lazy"/></div><figcaption class="cap"><h3 class="font-display font-medium" style="font-size:20px;letter-spacing:-.02em;color:var(--ink-strong)">${r.name}</h3><p style="color:var(--muted);line-height:1.55">Joga junto na mesma live: ${esc(r.desc)}</p><a class="jd-channel-link" href="../jogos/${r.slug}.html">Ver ${r.name} ${arrowUR}</a></figcaption></figure>`).join('')}
+      ${rel.map(r=>`<figure class="jd-shot" style="margin:0"><div class="frame"><img src="../assets/games/${r.slug}-cover.svg" alt="${r.name}" loading="lazy"/></div><figcaption class="cap"><h3 class="font-display font-medium" style="font-size:20px;letter-spacing:-.02em;color:var(--ink-strong)">${r.name}</h3><p style="color:var(--muted);line-height:1.55">Joga junto na mesma live: ${esc(r.desc)}</p><a class="jd-channel-link" href="../games/${r.slug}.html">Ver ${r.name} ${arrowUR}</a></figcaption></figure>`).join('')}
     </div>
     <div class="jd-requires">
       <div><p class="hud-label" style="color:var(--faint)">Você precisa</p><p style="margin-top:10px;color:var(--muted);line-height:1.6">Conta TikTok com LIVE liberada e o app J. DablazeX aberto no PC.</p></div>
@@ -424,15 +424,15 @@ for(const g of G){
     <div>
       <div style="padding:28px 24px 4px;display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap">
         <h2 class="font-display font-medium" style="font-size:28px;letter-spacing:-.02em;color:var(--ink-strong)">Mais do catálogo</h2>
-        <a class="jd-channel-link" href="../jogos.html">Ver todos os 18 ${arrowUR}</a>
+        <a class="jd-channel-link" href="../games.html">Ver todos os 18 ${arrowUR}</a>
       </div>
       <div class="jd-family-grid" style="border-top:1px solid var(--line);margin-top:20px">
-        ${others.map(r=>`<a class="jd-family-cell app-${r.slug}" href="../jogos/${r.slug}.html"><img src="../assets/games/${r.slug}-icon.svg" alt=""/><span><span class="nm">${r.name}</span><br/><span class="cat hud-label" style="color:var(--faint)">${esc(r.cat)}</span></span><span class="go">${arrowUR}</span></a>`).join('')}
-        <a class="jd-family-cell is-all" href="../jogos.html"><span><span class="nm">Todos os jogos</span><br/><span class="cat hud-label" style="color:var(--faint)">Catálogo completo</span></span><span class="go">${arrowUR}</span></a>
+        ${others.map(r=>`<a class="jd-family-cell app-${r.slug}" href="../games/${r.slug}.html"><img src="../assets/games/${r.slug}-icon.svg" alt=""/><span><span class="nm">${r.name}</span><br/><span class="cat hud-label" style="color:var(--faint)">${esc(r.cat)}</span></span><span class="go">${arrowUR}</span></a>`).join('')}
+        <a class="jd-family-cell is-all" href="../games.html"><span><span class="nm">Todos os jogos</span><br/><span class="cat hud-label" style="color:var(--faint)">Catálogo completo</span></span><span class="go">${arrowUR}</span></a>
       </div>
     </div>
   </div></section>`;
-  page({file:`jogos/${g.slug}.html`, title:`${g.name} — J. DablazeX`, desc:`${g.desc}`, active:'jogos', base:'../', body});
+  page({file:`games/${g.slug}.html`, title:`${g.name} — J. DablazeX`, desc:`${g.desc}`, active:'games', base:'../', body});
 }
 
 // ---------- PREÇOS ----------
@@ -483,7 +483,7 @@ const precosBody = `<section class="relative"><div class="jd-container">
     <p class="hud-label" style="color:var(--faint)">Cancele quando quiser, sem multa</p>
   </div>
 </div></section>`;
-page({file:'precos.html', title:'Preços — J. DablazeX', desc:'Planos e créditos para jogar com o chat no TikTok, a partir de R$ 19/mês avulso.', active:'precos', body:precosBody});
+page({file:'pricing.html', title:'Preços — J. DablazeX', desc:'Planos e créditos para jogar com o chat no TikTok, a partir de R$ 19/mês avulso.', active:'pricing', body:precosBody});
 
 // ---------- SUPORTE ----------
 const faqs = [
@@ -520,7 +520,7 @@ const suporteBody = `<section class="relative"><div class="jd-container">
 function faqItem(f,i){
   return `<div class="jd-faq-item" data-faq data-reveal><button type="button" class="jd-faq-q" data-faq-btn aria-expanded="false"><span class="num">0${i+1}</span><span class="txt"><strong>${f[0]}</strong><span>${f[1]}</span></span><span class="pm">${ico({cls:'h-5 w-5',path:'<path d="M5 12h14"/><path d="M12 5v14"/>'})}</span></button><div class="jd-faq-a"><div><p>${f[1]}</p></div></div></div>`;
 }
-page({file:'suporte.html', title:'Suporte — J. DablazeX', desc:'Canais de suporte e perguntas frequentes sobre os jogos interativos da J. DablazeX.', active:'suporte', body:suporteBody});
+page({file:'support.html', title:'Suporte — J. DablazeX', desc:'Canais de suporte e perguntas frequentes sobre os jogos interativos da J. DablazeX.', active:'support', body:suporteBody});
 
 // ---------- LIVE (Studio) ----------
 const marqueeItems = G.map(g=>`<span class="hud-label" style="margin-inline:22px;color:var(--app-ink,var(--muted))">${g.name}</span>`).join('');
@@ -534,7 +534,7 @@ const liveBody = `<section class="jd-studio-hero relative"><div class="jd-contai
     <h1 data-reveal class="jd-h1" style="margin:20px auto 0;max-width:44rem;font-size:clamp(40px,7vw,68px)">Sua live, <span style="color:var(--accent-ink)">jogável</span>.</h1>
     <p data-reveal style="margin:20px auto 0;max-width:34rem;font-size:18px;line-height:1.625;color:var(--muted)">Monte a tela do jogo com placar, ranking e comandos grandes e legíveis — feitos para a tela do celular de quem assiste.</p>
     <div data-reveal style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
-      <a href="baixar.html" class="jd-btn jd-btn-primary">${downloadIco}Baixar o app</a>
+      <a href="download.html" class="jd-btn jd-btn-primary">${downloadIco}Baixar o app</a>
       <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="jd-btn jd-btn-outline">Usar no TikTok</a>
     </div>
   </div>
@@ -564,7 +564,7 @@ const liveBody = `<section class="jd-studio-hero relative"><div class="jd-contai
   </div>
   <div class="px-6 py-16 text-center md:px-10">
     <h2 data-reveal class="jd-h1" style="font-size:clamp(34px,6vw,56px)">Pronto para jogar junto?</h2>
-    <div data-reveal style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center"><a href="baixar.html" class="jd-btn jd-btn-primary">Baixar o app</a><a href="jogos.html" class="jd-btn jd-btn-outline">Ver o catálogo</a></div>
+    <div data-reveal style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center"><a href="download.html" class="jd-btn jd-btn-primary">Baixar o app</a><a href="games.html" class="jd-btn jd-btn-outline">Ver o catálogo</a></div>
   </div>
 </div></section>`;
 page({file:'live.html', title:'J. DablazeX Live — Sua live, jogável', desc:'O painel da J. DablazeX Live: overlay, placar e comandos para o chat jogar no TikTok.', active:'live', body:liveBody});
@@ -578,7 +578,7 @@ const baixarBody = `<section class="relative"><div class="jd-container">
       <h1 data-reveal class="jd-h1" style="margin-top:28px;font-size:clamp(36px,6vw,56px)">Baixe o app da<br/>sua live.</h1>
       <p data-reveal style="margin-top:16px;max-width:32rem;font-size:17px;line-height:1.65;color:var(--muted)">Um app só para todos os jogos: instala, atualiza e mantém sua live pronta em minutos.</p>
       <div data-reveal style="margin-top:28px;display:flex;flex-direction:column;gap:8px;max-width:26rem">
-        ${[['Windows','Instalador .exe · 64 bits','baixar.html'],['macOS','Instalador .dmg · Apple Silicon e Intel','baixar.html'],['Linux','AppImage · qualquer distro','baixar.html'],['Web','Roda no navegador, sem instalar','live.html']].map(d=>`<a class="jd-dl-row" href="${d[2]}" data-download="${d[0]}"><span><strong>${d[0]}</strong><br/><span class="sub" style="color:var(--muted);font-size:13px">${d[1]}</span></span><span class="hud-label">Baixar ↓</span></a>`).join('')}
+        ${[['Windows','Instalador .exe · 64 bits','download.html'],['macOS','Instalador .dmg · Apple Silicon e Intel','download.html'],['Linux','AppImage · qualquer distro','download.html'],['Web','Roda no navegador, sem instalar','live.html']].map(d=>`<a class="jd-dl-row" href="${d[2]}" data-download="${d[0]}"><span><strong>${d[0]}</strong><br/><span class="sub" style="color:var(--muted);font-size:13px">${d[1]}</span></span><span class="hud-label">Baixar ↓</span></a>`).join('')}
       </div>
       <p data-reveal class="hud-label" style="margin-top:20px;color:var(--faint)">Versão 1.0 · Grátis para testar</p>
     </div>
@@ -588,14 +588,14 @@ const baixarBody = `<section class="relative"><div class="jd-container">
       <ul class="jd-check-list" style="margin-top:20px">
         ${['Conta TikTok com LIVE liberada','PC com Windows, macOS ou Linux (ou só o navegador)','OBS Studio ou TikTok LIVE Studio instalados','Internet estável para a transmissão'].map(t=>`<li>${checkIco}<span>${t}</span></li>`).join('')}
       </ul>
-      <a class="jd-btn jd-btn-primary" style="margin-top:28px" href="precos.html#planos">Ver preços</a>
+      <a class="jd-btn jd-btn-primary" style="margin-top:28px" href="pricing.html#planos">Ver preços</a>
     </div></div>
   </div>
   <div class="jd-dl-steps">
     ${[['Baixe o app','Intale no seu PC ou abra a versão Web. Leva menos de um minuto.'],['Abra sua live','Entre ao vivo no TikTok com o OBS ou o LIVE Studio.'],['Escolha um jogo','Abra o catálogo no app, mostre o comando na tela e deixe o chat jogar.']].map((s,i)=>`<div data-reveal style="--rd:${i*90}ms"><p class="hud-label" style="color:var(--faint)">Passo 0${i+1}</p><h2 class="font-display font-medium" style="margin-top:14px;font-size:24px;color:var(--ink-strong)">${s[0]}</h2><p style="margin-top:10px;line-height:1.6;color:var(--muted)">${s[1]}</p></div>`).join('')}
   </div>
 </div></section>`;
-page({file:'baixar.html', title:'Baixar o app — J. DablazeX', desc:'Baixe o app J. DablazeX para Windows, macOS, Linux e Web e comece a jogar com o chat.', active:'live', body:baixarBody});
+page({file:'download.html', title:'Baixar o app — J. DablazeX', desc:'Baixe o app J. DablazeX para Windows, macOS, Linux e Web e comece a jogar com o chat.', active:'live', body:baixarBody});
 
 // ---------- GUIAS ----------
 const tuts = [
@@ -622,7 +622,7 @@ const guiasBody = `<section class="relative"><div class="jd-container">
   <div class="px-6 py-14 text-center md:px-10">
     <h2 data-reveal class="jd-h1" style="font-size:clamp(30px,5vw,48px)">Travou em algum passo?</h2>
     <p data-reveal style="margin:14px auto 0;max-width:30rem;color:var(--muted);line-height:1.625">O suporte responde em horário comercial — e a comunidade troca configurações prontas todo dia.</p>
-    <div data-reveal style="margin-top:24px"><a href="suporte.html" class="jd-btn jd-btn-primary">Falar com o suporte</a></div>
+    <div data-reveal style="margin-top:24px"><a href="support.html" class="jd-btn jd-btn-primary">Falar com o suporte</a></div>
   </div>
 </div></section>
 <div class="jd-modal" data-tut-modal role="dialog" aria-modal="true" aria-label="Guia em vídeo">
@@ -638,11 +638,11 @@ const guiasBody = `<section class="relative"><div class="jd-container">
         <li><b>03</b><span>Teste com o chat simulado do app antes de entrar ao vivo.</span></li>
         <li><b>04</b><span>Entre na live, mostre o comando e deixe o chat jogar.</span></li>
       </ol>
-      <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap"><a class="jd-btn jd-btn-primary" href="baixar.html">Baixar o app</a><button type="button" class="jd-btn jd-btn-outline" data-modal-close>Fechar</button></div>
+      <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap"><a class="jd-btn jd-btn-primary" href="download.html">Baixar o app</a><button type="button" class="jd-btn jd-btn-outline" data-modal-close>Fechar</button></div>
     </div>
   </div>
 </div>`;
-page({file:'guias.html', title:'Guias — J. DablazeX', desc:'Tutoriais passo a passo dos jogos interativos da J. DablazeX para TikTok.', active:'guias', body:guiasBody});
+page({file:'guides.html', title:'Guias — J. DablazeX', desc:'Tutoriais passo a passo dos jogos interativos da J. DablazeX para TikTok.', active:'guides', body:guiasBody});
 
 // ---------- 404 ----------
 page({file:'404.html', title:'Página não encontrada — J. DablazeX', desc:'Esta página não existe ou foi movida.', active:'home', body:`<section class="relative"><div class="jd-container">
@@ -653,7 +653,7 @@ page({file:'404.html', title:'Página não encontrada — J. DablazeX', desc:'Es
     <p data-reveal style="margin:16px auto 0;max-width:30rem;font-size:17px;line-height:1.65;color:var(--muted)">Esta página não existe (ou saiu do ar no meio do jogo). Volte para a página inicial e entre na próxima live.</p>
     <div data-reveal style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
       <a href="index.html" class="jd-btn jd-btn-primary">Voltar ao início</a>
-      <a href="jogos.html" class="jd-btn jd-btn-outline">Ver o catálogo</a>
+      <a href="games.html" class="jd-btn jd-btn-outline">Ver o catálogo</a>
     </div>
   </div>
 </div></section>`});
@@ -674,15 +674,15 @@ const buyModal = `<div class="jd-modal" data-buy-modal role="dialog" aria-modal=
     </div>
   </div>
 </div>`;
-for(const f of fs.readdirSync(ROOT).filter(x=>x.endsWith('.html')).concat(fs.readdirSync(path.join(ROOT,'jogos')).map(x=>'jogos/'+x))){
+for(const f of fs.readdirSync(ROOT).filter(x=>x.endsWith('.html')).concat(fs.readdirSync(path.join(ROOT,'games')).map(x=>'games/'+x))){
   const fp = path.join(ROOT,f); let h = fs.readFileSync(fp,'utf8');
   if(!h.includes('data-buy-modal')) h = h.replace('</body>', buyModal + '</body>');
   // detail pages: fix asset paths inside header/footer (../base already handles css/js, but nav links are relative to root)
-  if(f.startsWith('jogos/')){
-    h = h.replaceAll('href="index.html"','href="../index.html"').replaceAll('href="jogos.html"','href="../jogos.html"')
-         .replaceAll('href="live.html','href="../live.html').replaceAll('href="baixar.html','href="../baixar.html')
-         .replaceAll('href="precos.html','href="../precos.html').replaceAll('href="guias.html','href="../guias.html')
-         .replaceAll('href="suporte.html','href="../suporte.html').replaceAll('href="jogos/','href="../jogos/')
+  if(f.startsWith('games/')){
+    h = h.replaceAll('href="index.html"','href="../index.html"').replaceAll('href="games.html"','href="../games.html"')
+         .replaceAll('href="live.html','href="../live.html').replaceAll('href="download.html','href="../download.html')
+         .replaceAll('href="pricing.html','href="../pricing.html').replaceAll('href="guides.html','href="../guides.html')
+         .replaceAll('href="support.html','href="../support.html').replaceAll('href="games/','href="../games/')
          .replaceAll('src="assets/','src="../assets/').replaceAll('href="assets/','href="../assets/');
   }
   fs.writeFileSync(fp,h);

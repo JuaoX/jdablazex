@@ -2,7 +2,7 @@ const fs=require('fs'), path=require('path');
 const ROOT=path.join(__dirname,'..');
 let files=[];
 for(const f of fs.readdirSync(ROOT).filter(x=>x.endsWith('.html'))) files.push(f);
-for(const f of fs.readdirSync(path.join(ROOT,'jogos'))) files.push('jogos/'+f);
+for(const f of fs.readdirSync(path.join(ROOT,'games'))) files.push('games/'+f);
 let broken=[], issues=[];
 for(const f of files){
   const html=fs.readFileSync(path.join(ROOT,f),'utf8');
@@ -23,7 +23,7 @@ for(const f of files){
   const ids=[...html.matchAll(/ id="([^"]+)"/g)].map(m=>m[1]);
   const dup=ids.filter((v,i)=>ids.indexOf(v)!==i);
   if(dup.length) issues.push(f+' dup ids: '+[...new Set(dup)].join(','));
-  if(f.startsWith('jogos/') && (html.includes('href="index.html"')||html.includes('src="assets/'))) issues.push(f+' has root-relative path leak');
+  if(f.startsWith('games/') && (html.includes('href="index.html"')||html.includes('src="assets/'))) issues.push(f+' has root-relative path leak');
 }
 console.log('FILES',files.length);
 console.log('BROKEN LINKS',broken.length); broken.slice(0,40).forEach(b=>console.log(' ',b));

@@ -8,8 +8,8 @@
 
 <h1 align="center">J. DablazeX</h1>
 
-<p align="center"><strong>Uma nova forma de viver de lives.</strong><br>
-Jogos interativos para o TikTok. Seu público comenta, curte e presenteia.</p>
+<p align="center"><strong>A new way to make a living from livestreams.</strong><br>
+Interactive games for TikTok — your audience comments, likes and sends gifts.</p>
 
 <p align="center">
   <a href="https://jdablazex.pages.dev"><img src="https://img.shields.io/website?url=https%3A%2F%2Fjdablazex.pages.dev&label=jdablazex.pages.dev&logo=cloudflare&logoColor=white&color=brightgreen" alt="Live site"></a>
@@ -25,7 +25,7 @@ Interactive games for TikTok LIVE. Creators install one app, pick a game and go 
 
 BeatX · GiftX · SpinX · QuizX · BattleX · RaceX · TapX · GoalX · EmojiX · FlipX · SmashX · DuelX · LuckyX · ArenaX · MazeX · DropX · WordX · Live Anything
 
-Plans from R$ 19/mo (single game) to R$ 249/mo (Studio, all games). See [precos.html](precos.html).
+Plans from R$ 19/mo (single game) to R$ 249/mo (Studio, all games). See [pricing.html](pricing.html).
 
 ## Preview
 
@@ -40,8 +40,8 @@ Static site — semantic HTML5, CSS design-system layer, vanilla JavaScript. No 
 ## Structure
 
 ```text
-index.html · jogos.html · live.html · precos.html · baixar.html · guias.html · suporte.html · 404.html
-jogos/        18 game detail pages
+index.html · games.html · live.html · pricing.html · download.html · guides.html · support.html · 404.html
+games/        18 game detail pages
 assets/       css/ · js/ · fonts/ · games/ (SVG art) · logo/ (brand)
 scripts/      build-site · verify-links · process-logos · capture-screenshot
 docs/         BRAND.md · DEPLOYMENT.md
