@@ -75,7 +75,7 @@ function header(active){
   return `<nav id="site-nav" class="sticky top-0 left-0 z-50 w-full border-b border-line bg-bg/95 backdrop-blur-sm">
   <div class="flex min-h-12 items-stretch justify-between">
     <div class="flex min-w-0 items-stretch">
-      <a class="jd-navlogo flex items-center gap-2.5 border-r border-line px-4 hover:opacity-70 sm:px-5" href="index.html" aria-label="J. DablazeX — Início"><span class="jd-navlogo-stack" aria-hidden="true"><img src="assets/logo/jd-navbar-mark.png" alt=""/><img class="themed-logo" src="assets/logo/jd-navbar-word.png" alt=""/></span></a>
+      <a class="jd-navlogo flex items-center gap-2.5 border-r border-line px-4 hover:opacity-70 sm:px-5" href="index.html" aria-label="J. DablazeX — Início"><span class="jd-navlogo-stack" aria-hidden="true"><img class="jd-navbar-mark" src="assets/logo/jd-navbar-mark.png" alt=""/><img class="themed-logo" src="assets/logo/jd-navbar-word.png" alt=""/></span></a>
       <nav aria-label="Principal" class="hidden min-w-0 items-stretch lg:flex"><ul class="flex h-full flex-wrap items-stretch" dir="ltr">
         <li class="flex items-stretch">${navLink('index.html','Home',active==='home')}</li>
         <li class="relative flex items-stretch">${dropBtn('live','Live')}
@@ -200,7 +200,7 @@ function head(title,desc,base=''){
 <meta property="og:image" content="${base}assets/logo/og-tile.png"/><meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="${base}assets/logo/og-tile.png"/>
 <link rel="icon" href="${base}assets/logo/favicon-64.png"/><link rel="apple-touch-icon" href="${base}assets/logo/apple-touch-icon.png"/><link rel="manifest" href="${base}site.webmanifest"/>
-<link rel="stylesheet" href="${base}assets/css/design-system.css"/><link rel="stylesheet" href="${base}assets/css/jdablazex.css?v=2"/>
+<link rel="stylesheet" href="${base}assets/css/design-system.css"/><link rel="stylesheet" href="${base}assets/css/jdablazex.css?v=3"/>
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('jd-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.setAttribute('data-rm','');}catch(e){}</script>
 </head>`;
 }

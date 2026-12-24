@@ -135,6 +135,12 @@ html.js [data-draw-tick].is-drawn {
    underneath uses .themed-logo (dark on light, white on dark). */
 .jd-navlogo .jd-navlogo-stack { position: relative; flex: none; display: block; height: 24px; aspect-ratio: 1080 / 139; }
 .jd-navlogo .jd-navlogo-stack img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+/* Light theme only: deepen the blue JD/X tones (gradient preserved) */
+.jd-navlogo .jd-navbar-mark { filter: brightness(0.68) saturate(1.4) contrast(1.05); }
+:root[data-theme="dark"] .jd-navlogo .jd-navbar-mark { filter: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .jd-navlogo .jd-navbar-mark { filter: none; }
+}
 .jd-foot-lock img { filter: drop-shadow(0 1px 8px rgba(20, 90, 120, 0.35)); }
 .jd-navlogo { padding-left: 18px; padding-right: 18px; }
 
