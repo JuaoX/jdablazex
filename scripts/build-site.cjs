@@ -75,7 +75,7 @@ function header(active){
   return `<nav id="site-nav" class="sticky top-0 left-0 z-50 w-full border-b border-line bg-bg/95 backdrop-blur-sm">
   <div class="flex min-h-12 items-stretch justify-between">
     <div class="flex min-w-0 items-stretch">
-      <a class="jd-navlogo flex items-center gap-2.5 border-r border-line px-4 hover:opacity-70 sm:px-5" href="index.html" aria-label="J. DablazeX — Início"><img alt="J. DablazeX" src="assets/logo/jd-navbar-logo.png" class="jd-navbar-logo"/></a>
+      <a class="jd-navlogo flex items-center gap-2.5 border-r border-line px-4 hover:opacity-70 sm:px-5" href="index.html" aria-label="J. DablazeX — Início"><span class="jd-navlogo-stack" aria-hidden="true"><img src="assets/logo/jd-navbar-mark.png" alt=""/><img class="themed-logo" src="assets/logo/jd-navbar-word.png" alt=""/></span></a>
       <nav aria-label="Principal" class="hidden min-w-0 items-stretch lg:flex"><ul class="flex h-full flex-wrap items-stretch" dir="ltr">
         <li class="flex items-stretch">${navLink('index.html','Home',active==='home')}</li>
         <li class="relative flex items-stretch">${dropBtn('live','Live')}

@@ -83,6 +83,24 @@ write(`${OUT}/jd-navbar-logo.png`, navSmall);
 /* Black silhouette of the same lockup for light backgrounds (README, press). */
 write(`${OUT}/jd-navbar-logo-black.png`, recolor(navSmall, 16, 16, 20));
 
+/* Split layers for the navbar: blue JD + orbital X stay blue in BOTH themes;
+   the white "J. Dablaze" wordmark layer adapts via the themed-logo filter. */
+{
+  const mark = new PNG({ width: navSmall.width, height: navSmall.height });
+  const word = new PNG({ width: navSmall.width, height: navSmall.height });
+  for (let i = 0; i < navSmall.width * navSmall.height; i++) {
+    const si = i * 4, a = navSmall.data[si + 3];
+    if (a < 10) continue;
+    const r = navSmall.data[si], g = navSmall.data[si + 1], b = navSmall.data[si + 2];
+    const isBlue = b > r + 14;
+    const isWhite = r > 165 && g > 165 && b > 165;
+    const target = isBlue ? mark : (isWhite ? word : (b >= r ? mark : word));
+    target.data[si] = r; target.data[si + 1] = g; target.data[si + 2] = b; target.data[si + 3] = a;
+  }
+  write(`${OUT}/jd-navbar-mark.png`, mark);
+  write(`${OUT}/jd-navbar-word.png`, word);
+}
+
 /* 2) JD monogram (blue gradient artwork, left part of the lockup). */
 const jdBox = bbox(transparent, hasArt, Math.floor(transparent.width * 0.295));
 const jdCrop = crop(transparent, jdBox, 6);
