@@ -200,7 +200,7 @@ function head(title,desc,base=''){
 <meta property="og:image" content="${base}assets/logo/og-tile.png"/><meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="${base}assets/logo/og-tile.png"/>
 <link rel="icon" href="${base}assets/logo/favicon-64.png"/><link rel="apple-touch-icon" href="${base}assets/logo/apple-touch-icon.png"/><link rel="manifest" href="${base}site.webmanifest"/>
-<link rel="stylesheet" href="${base}assets/css/design-system.css"/><link rel="stylesheet" href="${base}assets/css/jdablazex.css"/>
+<link rel="stylesheet" href="${base}assets/css/design-system.css"/><link rel="stylesheet" href="${base}assets/css/jdablazex.css?v=2"/>
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('jd-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.setAttribute('data-rm','');}catch(e){}</script>
 </head>`;
 }
