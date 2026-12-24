@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Navbar brand lockup updated to the orbital X artwork; default JD monogram now uses the blue gradient artwork
+- Hero headline updated to "Uma nova forma de viver de lives" with shorter supporting copy
+
+### Removed
+
+- Hero center wordmark
+
 ### Planned
 
 - Real checkout integration (Pix/card) for games and plans

@@ -1,10 +1,6 @@
 # Dependencies
 node_modules/
 
-# Local research / reverse-engineering workspace (not part of the product)
-rea/
-analysis/
-
 # Cloudflare / Wrangler local state
 .wrangler/
 .dev.vars
