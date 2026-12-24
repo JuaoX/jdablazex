@@ -75,7 +75,7 @@ function header(active){
   return `<nav id="site-nav" class="sticky top-0 left-0 z-50 w-full border-b border-line bg-bg/95 backdrop-blur-sm">
   <div class="flex min-h-12 items-stretch justify-between">
     <div class="flex min-w-0 items-stretch">
-      <a class="jd-navlogo flex items-center gap-2.5 border-r border-line px-4 hover:opacity-70 sm:px-5" href="index.html" aria-label="J. DablazeX — Início"><img alt="J. DablazeX" src="assets/logo/jd-navbar-logo.png" class="themed-logo"/></a>
+      <a class="jd-navlogo flex items-center gap-2.5 border-r border-line px-4 hover:opacity-70 sm:px-5" href="index.html" aria-label="J. DablazeX — Início"><img alt="J. DablazeX" src="assets/logo/jd-navbar-logo.png" class="jd-navbar-logo"/></a>
       <nav aria-label="Principal" class="hidden min-w-0 items-stretch lg:flex"><ul class="flex h-full flex-wrap items-stretch" dir="ltr">
         <li class="flex items-stretch">${navLink('index.html','Home',active==='home')}</li>
         <li class="relative flex items-stretch">${dropBtn('live','Live')}
@@ -134,7 +134,7 @@ function footer(){
   <div style="max-width:1280px;margin-inline:auto;border-inline:1px solid var(--line)" class="relative">
     <div class="jd-foot-grid">
       <div>
-        <div class="jd-foot-lock"><img src="assets/logo/jd-monogram-white.png" alt="" class="themed-logo"/><b>J. DablazeX</b></div>
+        <div class="jd-foot-lock"><img src="assets/logo/jd-monogram.png" alt=""/><b>J. DablazeX</b></div>
         <p style="margin-top:16px;max-width:320px;color:var(--muted);line-height:1.6">Jogos interativos para lives no TikTok: o chat comenta, curte e presenteia — e a live inteira joga junto.</p>
         <a class="jd-link-u" href="mailto:contato@jdablazex.com.br" style="display:inline-block;margin-top:14px">contato@jdablazex.com.br</a>
         <div class="jd-share" style="margin-top:20px">
@@ -214,7 +214,7 @@ function page({file,title,desc,active,base='',body}){
 
 // ---------- INDEX ----------
 const orbitIcons = G.slice(0,12).map(g=>`<a class="jd-orbit-icon" data-orbit="${g.slug}" data-name="${g.name}" data-price="R$ ${g.price}/mês" href="jogos/${g.slug}.html" style="--s:${54+(g.i*7)%36}px" aria-label="Jogar ${g.name}"><img src="assets/games/${g.slug}-icon.svg" alt="${g.name}"/></a>`).join('');
-const word = 'ABLAZEX'.split('').map((c,i)=>`<span class="wm-letter" data-wm style="transition-delay:${i*60}ms">${c}</span>`).join('');
+
 const hudSections = [['hero','Home'],['apps','Jogos'],['lineup','Catálogo'],['principles','Como funciona'],['studio','Live'],['start','Começar']];
 
 const indexBody = `
@@ -224,12 +224,8 @@ const indexBody = `
     <div class="pointer-events-none relative z-40 mx-auto flex w-full flex-1 flex-col items-center justify-center px-6 md:px-10" style="max-width:1280px;padding-top:144px;padding-bottom:144px" >
       <div data-reveal-group class="relative flex w-full flex-col items-center text-center" style="max-width:42rem">
         <div aria-hidden="true" class="absolute" style="inset:-88px -128px;background:radial-gradient(closest-side, color-mix(in srgb, var(--bg) 78%, transparent), transparent)"></div>
-        <div class="jd-wordmark-wrap pointer-events-none">
-          <div class="jd-wordmark-blur" aria-hidden="true"></div>
-          <div role="img" aria-label="J. DablazeX" class="jd-wordmark"><img class="themed-logo wm-letter jd-wm-logo" data-wm src="assets/logo/jd-monogram-white.png" alt="" style="height:.66em;width:auto;margin-right:.08em;vertical-align:baseline"/>${word}</div>
-        </div>
-        <h1 data-reveal class="relative font-display font-medium text-ink-strong" style="margin-top:32px;font-size:clamp(30px,4vw,36px);line-height:1.05;letter-spacing:-.03em">Jogos que transformam live em jogo.</h1>
-        <p data-reveal class="relative" style="margin-top:16px;max-width:28rem;font-size:18px;line-height:1.625;color:var(--muted)">A J. DablazeX cria jogos interativos para o TikTok: o chat comenta, curte e presenteia — e a live inteira joga junto.</p>
+        <h1 data-reveal class="relative font-display font-medium text-ink-strong" style="font-size:clamp(34px,5vw,52px);line-height:1.08;letter-spacing:-.03em;max-width:34rem;margin-inline:auto;text-wrap:balance">Uma nova forma de viver de lives</h1>
+        <p data-reveal class="relative" style="margin-top:20px;max-width:36rem;font-size:18px;line-height:1.625;color:var(--muted)">Jogos interativos para o TikTok. Seu público comenta, curte e presenteia. Uma oportunidade de gerar renda sem sair de casa.</p>
         <div data-reveal class="pointer-events-auto relative flex w-full justify-center" style="margin-top:28px">
           <div class="flex flex-col gap-3 w-full items-center text-center sm:max-w-none" style="max-width:24rem">
             <div class="flex flex-col gap-3 max-sm:*:w-full sm:flex-row sm:flex-wrap sm:items-start sm:justify-center">
@@ -354,7 +350,7 @@ const indexBody = `
     </div>
   </div>
 </section>`;
-page({file:'index.html', title:'J. DablazeX — Jogos interativos para lives no TikTok', desc:'Dezoito jogos interativos para o TikTok: ritmo, roleta, duelos e sorteios onde o chat joga junto.', active:'home', body:indexBody});
+page({file:'index.html', title:'J. DablazeX — Uma nova forma de viver de lives', desc:'Jogos interativos para o TikTok. Seu público comenta, curte e presenteia. Uma oportunidade de gerar renda sem sair de casa.', active:'home', body:indexBody});
 
 // ---------- JOGOS / CATÁLOGO ----------
 const jogosBody = `<section class="relative"><div class="jd-container">
@@ -652,7 +648,7 @@ page({file:'guias.html', title:'Guias — J. DablazeX', desc:'Tutoriais passo a 
 page({file:'404.html', title:'Página não encontrada — J. DablazeX', desc:'Esta página não existe ou foi movida.', active:'home', body:`<section class="relative"><div class="jd-container">
   ${eyebrow('404','Não encontrado','J. DablazeX')}
   <div class="px-6 py-20 text-center md:px-10 md:py-28">
-    <img data-reveal src="assets/logo/jd-monogram-white.png" alt="J. DablazeX" class="themed-logo" style="height:72px;width:auto;margin-inline:auto"/>
+    <img data-reveal src="assets/logo/jd-monogram.png" alt="J. DablazeX" style="height:72px;width:auto;margin-inline:auto"/>
     <h1 data-reveal class="jd-h1" style="margin-top:32px;font-size:clamp(38px,7vw,64px)">Fora da live.</h1>
     <p data-reveal style="margin:16px auto 0;max-width:30rem;font-size:17px;line-height:1.65;color:var(--muted)">Esta página não existe (ou saiu do ar no meio do jogo). Volte para a página inicial e entre na próxima live.</p>
     <div data-reveal style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center">

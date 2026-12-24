@@ -131,6 +131,13 @@ html.js [data-draw-tick].is-drawn {
    -------------------------------------------------------------------------- */
 #site-nav { z-index: 50; }
 .jd-navlogo img { height: 24px; width: auto; max-width: none; }
+/* Orbital navbar lockup: monochrome silhouette on light, full color on dark */
+.jd-navbar-logo { filter: brightness(0); }
+:root[data-theme="dark"] .jd-navbar-logo { filter: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .jd-navbar-logo { filter: none; }
+}
+.jd-foot-lock img { filter: drop-shadow(0 1px 8px rgba(20, 90, 120, 0.35)); }
 .jd-navlogo { padding-left: 18px; padding-right: 18px; }
 
 .jd-drop { position: relative; display: flex; align-items: stretch; }
