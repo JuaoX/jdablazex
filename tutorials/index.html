@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="theme-color" content="#f2f1ee"/>
+<title>Tutorials — J. DablazeX</title>
+<meta name="description" content="Video walkthroughs for J. DablazeX Live Studio: connect TikTok LIVE, map gift and comment triggers, add 1080p overlays in OBS and host all eighteen live games."/>
+<link rel="canonical" href="https://jdablazex.com/tutorials/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="J. DablazeX"/>
+<meta property="og:title" content="Tutorials — J. DablazeX"/>
+<meta property="og:description" content="Video walkthroughs for J. DablazeX Live Studio: connect TikTok LIVE, map gift and comment triggers, add 1080p overlays in OBS and host all eighteen live games."/>
+<meta property="og:url" content="https://jdablazex.com/tutorials/"/>
+<meta property="og:image" content="https://jdablazex.com/assets/logo/og-tile.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Tutorials — J. DablazeX"/>
+<meta name="twitter:description" content="Video walkthroughs for J. DablazeX Live Studio: connect TikTok LIVE, map gift and comment triggers, add 1080p overlays in OBS and host all eighteen live games."/>
+<meta name="twitter:image" content="https://jdablazex.com/assets/logo/og-tile.png"/>
+<link rel="icon" type="image/png" href="/assets/logo/favicon-64.png"/>
+<link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="stylesheet" href="/assets/css/design-system.css"/>
+<link rel="stylesheet" href="/assets/css/jdablazex.css"/>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('jd-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.setAttribute('data-rm','');}catch(e){}</script>
+</head>
+<body data-page="tutorials">
+<div class="site-snow-module__MW5R5W__snow" aria-hidden="true" data-site-snow="true" style="--snow-top: 3rem">
+  <div class="site-snow-module__MW5R5W__gutter" data-snow-gutter></div>
+  <div class="site-snow-module__MW5R5W__gutter" data-snow-gutter></div>
+</div>
+<nav id="site-nav" class="sticky top-0 left-0 z-50 w-full border-b border-line bg-bg/95 backdrop-blur-sm" aria-label="Site">
+  <div class="flex min-h-12 items-stretch justify-between">
+    <div class="flex min-w-0 items-stretch">
+      <a class="jd-navlogo flex items-center gap-2.5 border-r border-line px-4 hover:opacity-70 sm:px-5" href="/" aria-label="J. DablazeX — Home"><span class="jd-navlogo-stack" aria-hidden="true"><img class="jd-navbar-mark" src="/assets/logo/jd-navbar-mark.png" alt=""/><img class="themed-logo" src="/assets/logo/jd-navbar-word.png" alt=""/></span></a>
+      <nav aria-label="Main" class="hidden min-w-0 items-stretch lg:flex">
+        <ul class="flex h-full flex-wrap items-stretch">
+          <li class="flex items-stretch"><a href="/" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Home</span></a></li>
+          <li class="relative flex items-stretch"><div class="jd-drop" data-drop>
+        <button type="button" data-drop-trigger aria-expanded="false" aria-haspopup="true" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink focus:outline-none"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Studio<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide h-3 w-3" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+        <div class="jd-drop-panel" role="menu">
+          <a class="jd-drop-item" role="menuitem" href="/studio/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg></span><span><strong>Overview</strong><small>The control room for TikTok LIVE</small></span></a>
+          <a class="jd-drop-item" role="menuitem" href="/download/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg></span><span><strong>Download</strong><small>Live Studio for Windows</small></span></a>
+          <a class="jd-drop-item" role="menuitem" href="/pricing/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></span><span><strong>Pricing</strong><small>Plans and live event credits</small></span></a>
+          <a class="jd-drop-item" role="menuitem" href="/tutorials/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg></span><span><strong>Tutorials</strong><small>Set up your first live game</small></span></a>
+          <div class="jd-drop-foot"><span>Live Studio</span><a href="/pricing/">See pricing</a></div>
+        </div>
+      </div></li>
+          <li class="relative flex items-stretch"><div class="jd-drop" data-drop>
+        <button type="button" data-drop-trigger aria-expanded="false" aria-haspopup="true" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink focus:outline-none"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Resources<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide h-3 w-3" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+        <div class="jd-drop-panel" role="menu">
+          <a class="jd-drop-item" role="menuitem" href="/wiki/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg></span><span><strong>Wiki</strong><small>Triggers, overlays and billing docs</small></span></a>
+          <a class="jd-drop-item" role="menuitem" href="/tutorials/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg></span><span><strong>Tutorials</strong><small>Step-by-step setup videos</small></span></a>
+          <a class="jd-drop-item" role="menuitem" href="/news/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg></span><span><strong>News</strong><small>Release notes and live recaps</small></span></a>
+          <a class="jd-drop-item" role="menuitem" href="/faq/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><span><strong>FAQ</strong><small>Common questions answered</small></span></a>
+          <a class="jd-drop-item" role="menuitem" href="/press-kit/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span><span><strong>Press Kit</strong><small>Logos, colors and boilerplate</small></span></a>
+          <div class="jd-drop-foot"><span>Resources</span><a href="/support/">Talk to us</a></div>
+        </div>
+      </div></li>
+          <li class="flex items-stretch"><a href="/wiki/" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Wiki</span></a></li>
+          <li class="flex items-stretch"><a href="/support/" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Support</span></a></li>
+          <li class="flex items-stretch ml-1.5 border-l border-line pl-1.5"><a href="/apps/" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Live Games</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="flex shrink-0 items-stretch">
+      <div class="hidden items-stretch md:flex">
+        <a href="/pricing/" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Pricing</span></a>
+        <a href="https://discord.gg/jdablazex" target="_blank" rel="noopener noreferrer" aria-label="Join the J. DablazeX Discord" title="Join the J. DablazeX Discord" class="flex w-12 items-center justify-center border-l border-line text-muted hover:bg-invert-bg hover:text-invert-fg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path></svg></a>
+        <button type="button" data-theme-toggle aria-label="Switch to dark theme" class="invert-block flex w-12 items-center justify-center border-l border-line text-muted hover:text-invert-fg"><span data-theme-icon class="flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-moon h-4 w-4" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span></button>
+        <a href="/download/" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 py-2 text-[11px] h-full border-l border-line px-5" data-cta>Launch Live</a>
+      </div>
+      <div class="flex items-stretch md:hidden">
+        <button type="button" data-theme-toggle aria-label="Switch to dark theme" class="invert-block flex w-12 items-center justify-center border-l border-line text-muted hover:text-invert-fg"><span data-theme-icon class="flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-moon h-4 w-4" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span></button>
+      </div>
+      <div class="flex items-stretch lg:hidden">
+        <button type="button" data-mobile-toggle aria-expanded="false" aria-controls="mobile-nav" class="flex w-12 items-center justify-center border-l border-line text-muted hover:bg-invert-bg hover:text-invert-fg"><span class="sr-only">Open main menu</span><span data-menu-icon class="flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu h-5 w-5" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></span></button>
+      </div>
+    </div>
+  </div>
+  <div id="mobile-nav" hidden>
+  <div class="mnav-inner">
+    <a class="mnav-row" href="/"><span>Home</span></a>
+    <p class="mnav-label">Studio</p>
+    <a class="mnav-row mnav-sub" href="/studio/"><span>Overview</span></a>
+    <a class="mnav-row mnav-sub" href="/download/"><span>Download</span></a>
+    <a class="mnav-row mnav-sub" href="/pricing/"><span>Pricing</span></a>
+    <a class="mnav-row mnav-sub is-active" href="/tutorials/"><span>Tutorials</span></a>
+    <p class="mnav-label">Resources</p>
+    <a class="mnav-row mnav-sub" href="/wiki/"><span>Wiki</span></a>
+    <a class="mnav-row mnav-sub" href="/news/"><span>News</span></a>
+    <a class="mnav-row mnav-sub" href="/faq/"><span>FAQ</span></a>
+    <a class="mnav-row mnav-sub" href="/press-kit/"><span>Press Kit</span></a>
+    <a class="mnav-row mnav-sub" href="/support/"><span>Support</span></a>
+    <div class="mnav-border">
+      <a class="mnav-row" href="/apps/"><span>Live Games</span></a>
+      <a class="mnav-row" href="/studio/"><span>Live Studio</span></a>
+      <a class="mnav-row" href="/pricing/"><span>Pricing</span></a>
+      <a class="mnav-row" href="/support/"><span>Support</span></a>
+    </div>
+    <a class="mnav-launch" href="/download/">Download Live Studio</a>
+    <div class="mnav-split"><a href="/apps/">Live Games</a><a href="https://discord.gg/jdablazex" target="_blank" rel="noopener noreferrer">Discord</a></div>
+  </div>
+</div>
+</nav>
+<main id="main">
+<section id="tutorials" data-label="Tutorials" class="relative">
+  <span aria-hidden="true" data-draw-rule="true" class="absolute inset-x-0 top-0 h-px origin-left bg-line"></span>
+  <div class="relative mx-auto max-w-[1280px] border-x border-line">
+    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -left-[6px]"></span>
+    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -right-[5px]"></span>
+  <div data-reveal="true" class="jd-eyebrow">
+  <div class="jd-eyebrow-inner">
+    <p class="hud-label text-muted"><span class="text-faint">01</span><span aria-hidden="true" class="mx-2 text-faint">/</span>Tutorials</p>
+    <p class="hud-label hidden text-faint sm:block">Video walkthroughs</p>
+  </div>
+</div>
+  <div class="px-6 py-14 md:px-10 md:py-20">
+    <h1 data-reveal="true" class="max-w-3xl font-display text-4xl font-medium leading-[1.02] tracking-[-0.035em] text-ink-strong sm:text-5xl md:text-6xl">Learn the <span class="font-serif italic font-normal">game</span>.</h1>
+    <p data-reveal="true" class="mt-5 max-w-xl text-lg leading-relaxed text-muted">Short, practical walkthroughs for Live Studio, triggers, overlays and the eighteen live games.</p>
+  </div>
+  </div>
+</section>
+<section id="articles" data-label="Library" class="relative  z-[2]">
+  <span aria-hidden="true" data-draw-rule="true" class="absolute inset-x-0 top-0 h-px origin-left bg-line"></span>
+  <div class="relative mx-auto max-w-[1280px] border-x border-line">
+    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -left-[6px]"></span>
+    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -right-[5px]"></span>
+  <div data-reveal="true" class="jd-eyebrow">
+  <div class="jd-eyebrow-inner">
+    <p class="hud-label text-muted"><span class="text-faint">02</span><span aria-hidden="true" class="mx-2 text-faint">/</span>Library</p>
+    <p class="hud-label hidden text-faint sm:block">Filter by category</p>
+  </div>
+</div>
+  <div data-tuts>
+    <div class="jd-toolbar">
+      <div class="flex w-fit flex-wrap items-center gap-2" role="group" aria-label="Filter tutorials">
+        <button type="button" class="jd-chip is-active" data-tut-filter data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="jd-chip" data-tut-filter data-filter="basics" aria-pressed="false">Basics</button>
+        <button type="button" class="jd-chip" data-tut-filter data-filter="triggers" aria-pressed="false">Triggers</button>
+        <button type="button" class="jd-chip" data-tut-filter data-filter="overlays" aria-pressed="false">Overlays</button>
+        <button type="button" class="jd-chip" data-tut-filter data-filter="games" aria-pressed="false">Games</button>
+        <button type="button" class="jd-chip" data-tut-filter data-filter="billing" aria-pressed="false">Billing</button>
+      </div>
+      <input type="search" class="jd-input" data-tut-search placeholder="Search tutorials" aria-label="Search tutorials"/>
+      <p class="jd-count hud-label hidden text-faint sm:block"><span data-tut-count>15</span> tutorials</p>
+    </div>
+    <div class="jd-tuts">
+    <button type="button" class="jd-tut" data-tut="Install Live Studio on Windows" data-tut-desc="Download the installer, get past SmartScreen and open the control room for the first time." data-tut-img="/assets/images/apps/giftx/setup.png" data-tut-tag="Basics" data-tut-dur="2 min" data-tut-steps="[&quot;Download LiveStudio-Setup.exe from the download page.&quot;,&quot;Run the installer and wait for the progress bar to finish.&quot;,&quot;If Windows SmartScreen appears, choose More info, then Run anyway.&quot;,&quot;Open Live Studio from the Start menu or the desktop shortcut.&quot;,&quot;Sign in with your TikTok account when prompted.&quot;]" data-filter="basics" data-tags="basics Install Live Studio on Windows" aria-label="Play tutorial: Install Live Studio on Windows">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Basics</span>
+        <span class="hud-label text-faint">01</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/giftx/setup.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">2 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Install Live Studio on Windows</h3>
+          <p>Download the installer, get past SmartScreen and open the control room for the first time.</p>
+        </div>
+        <span class="jd-tut-tag">Basics</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Connect TikTok LIVE to Live Studio" data-tut-desc="Link your TikTok account once so Live Studio can hear gifts, likes, comments and follows in real time." data-tut-img="/assets/images/apps/live-anything/setup.png" data-tut-tag="Basics" data-tut-dur="4 min" data-tut-steps="[&quot;Open Live Studio and select Connect TikTok LIVE.&quot;,&quot;Sign in on the TikTok authorization page that opens in your browser.&quot;,&quot;Approve LIVE event access. No stream key is needed.&quot;,&quot;Return to Live Studio and wait for the green Connected indicator.&quot;,&quot;Go LIVE from your usual streaming app and watch the event feed fill up.&quot;]" data-filter="basics" data-tags="basics Connect TikTok LIVE to Live Studio" aria-label="Play tutorial: Connect TikTok LIVE to Live Studio">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Basics</span>
+        <span class="hud-label text-faint">02</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/live-anything/setup.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">4 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Connect TikTok LIVE to Live Studio</h3>
+          <p>Link your TikTok account once so Live Studio can hear gifts, likes, comments and follows in real time.</p>
+        </div>
+        <span class="jd-tut-tag">Basics</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Run your first test event" data-tut-desc="Rehearse a round with simulated gifts, likes and comments before you go near a real broadcast." data-tut-img="/assets/images/apps/live-anything/live.png" data-tut-tag="Basics" data-tut-dur="3 min" data-tut-steps="[&quot;Pick any game and press Launch Live.&quot;,&quot;Open the Test events panel on the right side of the preview.&quot;,&quot;Click Send gift, Send like burst or Send comment to fire a fake event.&quot;,&quot;Watch the overlay react and adjust mappings if needed.&quot;,&quot;Test events never cost live event credits.&quot;]" data-filter="basics" data-tags="basics Run your first test event" aria-label="Play tutorial: Run your first test event">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Basics</span>
+        <span class="hud-label text-faint">03</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/live-anything/live.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">3 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Run your first test event</h3>
+          <p>Rehearse a round with simulated gifts, likes and comments before you go near a real broadcast.</p>
+        </div>
+        <span class="jd-tut-tag">Basics</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Map gifts to game triggers" data-tut-desc="Tell Live Studio which gift does what — from a single rose to a full combo streak." data-tut-img="/assets/images/apps/beatx/setup.png" data-tut-tag="Triggers" data-tut-dur="5 min" data-tut-steps="[&quot;Open the game you want to configure and choose Triggers.&quot;,&quot;Select Add mapping and pick a gift from the TikTok LIVE catalog.&quot;,&quot;Choose the action the gift should fire, such as drop note or spin wheel.&quot;,&quot;Repeat for every gift you want to include. Unmapped gifts fall back to the default rule.&quot;,&quot;Save and run a test event to confirm the reaction.&quot;]" data-filter="triggers" data-tags="triggers Map gifts to game triggers" aria-label="Play tutorial: Map gifts to game triggers">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Triggers</span>
+        <span class="hud-label text-faint">04</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/beatx/setup.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">5 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Map gifts to game triggers</h3>
+          <p>Tell Live Studio which gift does what — from a single rose to a full combo streak.</p>
+        </div>
+        <span class="jd-tut-tag">Triggers</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Turn likes into a crowd meter" data-tut-desc="Bundle like bursts into steady pulses so the chat can push a meter without flooding the overlay." data-tut-img="/assets/images/apps/tapx/setup.png" data-tut-tag="Triggers" data-tut-dur="4 min" data-tut-steps="[&quot;Open Triggers and select the Likes tab.&quot;,&quot;Set the burst size — 25 likes per pulse works for most rooms.&quot;,&quot;Choose the meter or effect the pulse should feed.&quot;,&quot;Set a cap so a runaway like streak cannot lag your scene.&quot;,&quot;Save and test with the Send like burst button.&quot;]" data-filter="triggers" data-tags="triggers Turn likes into a crowd meter" aria-label="Play tutorial: Turn likes into a crowd meter">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Triggers</span>
+        <span class="hud-label text-faint">05</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/tapx/setup.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">4 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Turn likes into a crowd meter</h3>
+          <p>Bundle like bursts into steady pulses so the chat can push a meter without flooding the overlay.</p>
+        </div>
+        <span class="jd-tut-tag">Triggers</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Use comment commands to start rounds" data-tut-desc="Let viewers type a word to join, vote or trigger the next game." data-tut-img="/assets/images/apps/quizx/setup.png" data-tut-tag="Triggers" data-tut-dur="4 min" data-tut-steps="[&quot;Open Triggers and switch to Comments.&quot;,&quot;Add a command such as !join or !vote and pick the action.&quot;,&quot;Set a cooldown so one viewer cannot spam the command.&quot;,&quot;Optionally require a follow to use the command.&quot;,&quot;Save and test with the Send comment button.&quot;]" data-filter="triggers" data-tags="triggers Use comment commands to start rounds" aria-label="Play tutorial: Use comment commands to start rounds">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Triggers</span>
+        <span class="hud-label text-faint">06</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/quizx/setup.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">4 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Use comment commands to start rounds</h3>
+          <p>Let viewers type a word to join, vote or trigger the next game.</p>
+        </div>
+        <span class="jd-tut-tag">Triggers</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Build a multi-game playlist" data-tut-desc="Queue several games in one session and let Live Studio switch between them on a timer or a gift." data-tut-img="/assets/images/apps/arenax/setup.png" data-tut-tag="Triggers" data-tut-dur="6 min" data-tut-steps="[&quot;Open Playlists in the left sidebar and choose New playlist.&quot;,&quot;Add the games you want, then drag them into the order you like.&quot;,&quot;Set each game to advance after a round count, a timer or a specific gift.&quot;,&quot;Turn on loop playlist if the show should run all night.&quot;,&quot;Press Launch Playlist and copy the overlay URL into your streaming app.&quot;]" data-filter="triggers" data-tags="triggers Build a multi-game playlist" aria-label="Play tutorial: Build a multi-game playlist">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Triggers</span>
+        <span class="hud-label text-faint">07</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/arenax/setup.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">6 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Build a multi-game playlist</h3>
+          <p>Queue several games in one session and let Live Studio switch between them on a timer or a gift.</p>
+        </div>
+        <span class="jd-tut-tag">Triggers</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Add a browser source in OBS" data-tut-desc="Drop a transparent 1080p game overlay above your camera in four clicks." data-tut-img="/assets/images/apps/spinx/setup.png" data-tut-tag="Overlays" data-tut-dur="3 min" data-tut-steps="[&quot;In OBS, select Sources and click the plus button.&quot;,&quot;Choose Browser and name the source, for example SpinX Overlay.&quot;,&quot;Paste the overlay URL shown in Live Studio.&quot;,&quot;Set Width to 1920 and Height to 1080. Leave Custom CSS empty.&quot;,&quot;Place the source above your camera and start a test event.&quot;]" data-filter="overlays" data-tags="overlays Add a browser source in OBS" aria-label="Play tutorial: Add a browser source in OBS">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Overlays</span>
+        <span class="hud-label text-faint">08</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/spinx/setup.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">3 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Add a browser source in OBS</h3>
+          <p>Drop a transparent 1080p game overlay above your camera in four clicks.</p>
+        </div>
+        <span class="jd-tut-tag">Overlays</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Add a browser source in TikTok Live Studio" data-tut-desc="Use the overlay inside TikTok’s own streaming app — no second encoder needed." data-tut-img="/assets/images/apps/dropx/setup.png" data-tut-tag="Overlays" data-tut-dur="3 min" data-tut-steps="[&quot;Open your scene in TikTok Live Studio and choose Add source.&quot;,&quot;Pick Browser from the list of sources.&quot;,&quot;Paste the overlay URL from Live Studio.&quot;,&quot;Set the size to 1920 by 1080 and confirm transparency.&quot;,&quot;Put the browser source above your camera layer.&quot;]" data-filter="overlays" data-tags="overlays Add a browser source in TikTok Live Studio" aria-label="Play tutorial: Add a browser source in TikTok Live Studio">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Overlays</span>
+        <span class="hud-label text-faint">09</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/dropx/setup.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">3 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Add a browser source in TikTok Live Studio</h3>
+          <p>Use the overlay inside TikTok’s own streaming app — no second encoder needed.</p>
+        </div>
+        <span class="jd-tut-tag">Overlays</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Host your first BeatX night" data-tut-desc="Set a track queue, map two gifts and let the chat drive the setlist." data-tut-img="/assets/images/apps/beatx/hero.png" data-tut-tag="Games" data-tut-dur="5 min" data-tut-steps="[&quot;Launch BeatX from Live Studio.&quot;,&quot;Open the track queue and add the songs or loops you want in rotation.&quot;,&quot;Map a small gift to a single note and a bigger gift to a full combo.&quot;,&quot;Copy the overlay URL into OBS or TikTok Live Studio.&quot;,&quot;Send a few test gifts, then go LIVE and let the chat drop the beat.&quot;]" data-filter="games" data-tags="games Host your first BeatX night" aria-label="Play tutorial: Host your first BeatX night">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Games</span>
+        <span class="hud-label text-faint">10</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/beatx/hero.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">5 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Host your first BeatX night</h3>
+          <p>Set a track queue, map two gifts and let the chat drive the setlist.</p>
+        </div>
+        <span class="jd-tut-tag">Games</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Run a SpinX prize wheel round" data-tut-desc="Add slots, weights and prize labels so every spin stays fair and easy to read." data-tut-img="/assets/images/apps/spinx/hero.png" data-tut-tag="Games" data-tut-dur="4 min" data-tut-steps="[&quot;Launch SpinX and open the wheel editor.&quot;,&quot;Add six to twelve slots with short prize labels.&quot;,&quot;Adjust the weight of each slot and pick which gifts grant a spin.&quot;,&quot;Set the spin timer so the wheel resets between rounds.&quot;,&quot;Test two or three spins before going live.&quot;]" data-filter="games" data-tags="games Run a SpinX prize wheel round" aria-label="Play tutorial: Run a SpinX prize wheel round">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Games</span>
+        <span class="hud-label text-faint">11</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/spinx/hero.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">4 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Run a SpinX prize wheel round</h3>
+          <p>Add slots, weights and prize labels so every spin stays fair and easy to read.</p>
+        </div>
+        <span class="jd-tut-tag">Games</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Host a QuizX trivia night" data-tut-desc="Load questions, pick a round length and let viewers answer with comments or gifts." data-tut-img="/assets/images/apps/quizx/hero.png" data-tut-tag="Games" data-tut-dur="6 min" data-tut-steps="[&quot;Launch QuizX and choose a question pack or add your own.&quot;,&quot;Set how long each question stays on screen.&quot;,&quot;Decide whether viewers answer with comments or gift choices.&quot;,&quot;Turn on leaderboard at the end of each round.&quot;,&quot;Preview in test mode, then launch the quiz on LIVE.&quot;]" data-filter="games" data-tags="games Host a QuizX trivia night" aria-label="Play tutorial: Host a QuizX trivia night">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Games</span>
+        <span class="hud-label text-faint">12</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/quizx/hero.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">6 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Host a QuizX trivia night</h3>
+          <p>Load questions, pick a round length and let viewers answer with comments or gifts.</p>
+        </div>
+        <span class="jd-tut-tag">Games</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Start a 1v1 with BattleX" data-tut-desc="Give two viewers a side and let gifts and likes swing the health bars." data-tut-img="/assets/images/apps/battlex/hero.png" data-tut-tag="Games" data-tut-dur="5 min" data-tut-steps="[&quot;Launch BattleX and select the round length.&quot;,&quot;Set the entry gift or let the first two comments join.&quot;,&quot;Choose how much damage each gift deals to the opposing side.&quot;,&quot;Add a sudden-death window for the final ten seconds.&quot;,&quot;Test one round, then launch and let the chat pick sides.&quot;]" data-filter="games" data-tags="games Start a 1v1 with BattleX" aria-label="Play tutorial: Start a 1v1 with BattleX">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Games</span>
+        <span class="hud-label text-faint">13</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/battlex/hero.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">5 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Start a 1v1 with BattleX</h3>
+          <p>Give two viewers a side and let gifts and likes swing the health bars.</p>
+        </div>
+        <span class="jd-tut-tag">Games</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Understand live event credits" data-tut-desc="See exactly what counts as a credit and how to keep a busy stream under control." data-tut-img="/assets/images/apps/luckyx/live.png" data-tut-tag="Billing" data-tut-dur="3 min" data-tut-steps="[&quot;Open Account and choose Usage to see the live counter.&quot;,&quot;One credit is counted per gift, like burst, comment command or follow sent to a game.&quot;,&quot;Browsing overlays and test events never use credits.&quot;,&quot;Set a monthly limit if you want a safety net.&quot;,&quot;Top up with a one-time credit pack whenever you need more.&quot;]" data-filter="billing" data-tags="billing Understand live event credits" aria-label="Play tutorial: Understand live event credits">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Billing</span>
+        <span class="hud-label text-faint">14</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/luckyx/live.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">3 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Understand live event credits</h3>
+          <p>See exactly what counts as a credit and how to keep a busy stream under control.</p>
+        </div>
+        <span class="jd-tut-tag">Billing</span>
+      </div>
+    </button>
+    <button type="button" class="jd-tut" data-tut="Choose between Starter, Pro, Max and Agency" data-tut-desc="A quick tour of seats, credits and features so you only pay for what your show needs." data-tut-img="/assets/images/apps/arenax/hero.png" data-tut-tag="Billing" data-tut-dur="4 min" data-tut-steps="[&quot;Compare monthly credit allowances on the pricing page.&quot;,&quot;Starter is free with 200 credits and one seat.&quot;,&quot;Pro adds 5,000 credits, custom mapping and unlimited themes.&quot;,&quot;Max brings three seats and custom branding for teams.&quot;,&quot;Agency adds ten seats, client sub-accounts and invoicing. Switch or cancel anytime.&quot;]" data-filter="billing" data-tags="billing Choose between Starter, Pro, Max and Agency" aria-label="Play tutorial: Choose between Starter, Pro, Max and Agency">
+      <div class="jd-tut-meta">
+        <span class="hud-label text-muted">Billing</span>
+        <span class="hud-label text-faint">15</span>
+      </div>
+      <div class="jd-tut-thumb">
+        <img src="/assets/images/apps/arenax/hero.png" alt="" loading="lazy" decoding="async"/>
+        <span class="jd-tut-watch"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch</span>
+        <span class="jd-tut-dur">4 min</span>
+      </div>
+      <div class="jd-tut-body">
+        <div>
+          <h3>Choose between Starter, Pro, Max and Agency</h3>
+          <p>A quick tour of seats, credits and features so you only pay for what your show needs.</p>
+        </div>
+        <span class="jd-tut-tag">Billing</span>
+      </div>
+    </button>
+    </div>
+    <div class="jd-empty" data-tut-empty hidden>No tutorials match your search. Try another keyword or category.</div>
+  </div>
+  </div>
+</section>
+<section id="start" data-label="Get started" class="relative">
+  <span aria-hidden="true" data-draw-rule="true" class="absolute inset-x-0 top-0 h-px origin-left bg-line"></span>
+  <div class="relative mx-auto max-w-[1280px] border-x border-line">
+    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -left-[6px]"></span>
+    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -right-[5px]"></span>
+  <div class="flex flex-col items-center px-6 py-20 text-center md:py-28">
+    <p class="hud-label text-faint">Free to start · Windows</p>
+    <h2 data-reveal="true" class="mt-6 max-w-4xl font-display text-5xl font-medium leading-[0.98] tracking-[-0.04em] text-ink-strong sm:text-6xl md:text-7xl">Ready to try it <span class="text-(--app-ink,var(--accent-ink))">live</span>?</h2>
+    <p class="mt-6 max-w-xl text-lg leading-relaxed text-muted">Download Live Studio, follow a tutorial and run your first interactive game tonight. Setup takes minutes, not hours.</p>
+    <div class="mt-10 flex flex-wrap items-center justify-center gap-3"><a href="/download/" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 h-12 px-6 text-[11px]" data-cta><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg>Download Live Studio</a><a href="/wiki/" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap transition-colors duration-150 invert-block border border-line-strong bg-bg text-ink hover:border-transparent h-12 px-6 text-[11px]" data-cta><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>Read the wiki</a></div>
+  </div>
+  </div>
+</section>
+<div class="jd-modal" data-tut-modal role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="tut-modal-title">
+  <div class="jd-modal-back" data-modal-back></div>
+  <div class="jd-modal-card">
+    <div class="jd-modal-head">
+      <p class="hud-label text-faint" data-tut-meta></p>
+      <button type="button" class="jd-modal-x" data-modal-close aria-label="Close tutorial"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="jd-modal-video">
+      <img data-tut-hero src="/assets/images/apps/beatx/hero.png" alt=""/>
+      <div class="jd-modal-play"><span class="ring"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg></span><span class="hud-label">Walkthrough preview</span></div>
+    </div>
+    <div class="jd-modal-body">
+      <h2 id="tut-modal-title" data-tut-title></h2>
+      <p class="mt-3 leading-relaxed text-muted" data-tut-desc></p>
+      <p class="hud-label mt-8 text-faint">Step by step</p>
+      <ol data-tut-steps></ol>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="border-t border-line">
+  <div class="mx-auto max-w-[1280px] border-x border-line">
+    <div class="grid gap-px bg-line md:grid-cols-4 lg:grid-cols-[2fr_1fr_1fr_1fr_1fr]">
+      <div class="bg-bg p-6 md:col-span-4 md:p-10 lg:col-span-1">
+        <div class="jd-foot-lock"><img src="/assets/logo/jd-tile-256.png" alt="" width="26" height="26"/><b>J. DablazeX</b></div>
+        <p class="mt-4 max-w-xs leading-relaxed text-muted">Interactive games for TikTok LIVE. Eighteen live games and one desktop control room, built for creators who go live every night.</p>
+        <a href="mailto:hello@jdablazex.com" class="hud-label mt-6 inline-block text-faint hover:text-ink">hello@jdablazex.com</a>
+      </div>
+      <nav aria-label="Live Studio" class="bg-bg p-6 md:p-8">
+        <p class="hud-label text-faint">Live Studio</p>
+        <ul class="mt-4 flex flex-col gap-2.5">
+          <li><a class="text-muted hover:text-ink" href="/studio/">Overview</a></li>
+          <li><a class="text-muted hover:text-ink" href="/download/">Download</a></li>
+          <li><a class="text-muted hover:text-ink" href="/pricing/">Pricing</a></li>
+          <li><a class="text-muted hover:text-ink" href="/tutorials/">Tutorials</a></li>
+          <li><a class="text-muted hover:text-ink" href="/wiki/">Wiki</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Live Games" class="bg-bg p-6 md:p-8">
+        <p class="hud-label text-faint">Live Games</p>
+        <ul class="mt-4 flex flex-col gap-2.5">
+          <li><a class="text-muted hover:text-ink" href="/apps/">All Live Games</a></li>
+          <li><a class="text-muted hover:text-ink" href="/apps/beatx/">BeatX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/giftx/">GiftX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/spinx/">SpinX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/quizx/">QuizX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/battlex/">BattleX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/racex/">RaceX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/tapx/">TapX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/goalx/">GoalX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/emojix/">EmojiX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/flipx/">FlipX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/smashx/">SmashX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/duelx/">DuelX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/luckyx/">LuckyX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/arenax/">ArenaX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/mazex/">MazeX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/dropx/">DropX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/wordx/">WordX</a></li>
+            <li><a class="text-muted hover:text-ink" href="/apps/live-anything/">Live Anything</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Resources" class="bg-bg p-6 md:p-8">
+        <p class="hud-label text-faint">Resources</p>
+        <ul class="mt-4 flex flex-col gap-2.5">
+          <li><a class="text-muted hover:text-ink" href="/tutorials/">Tutorials</a></li>
+          <li><a class="text-muted hover:text-ink" href="/news/">News</a></li>
+          <li><a class="text-muted hover:text-ink" href="/faq/">FAQ</a></li>
+          <li><a class="text-muted hover:text-ink" href="/press-kit/">Press Kit</a></li>
+          <li><a class="text-muted hover:text-ink" href="/support/">Support</a></li>
+          <li><a class="text-muted hover:text-ink" href="/wiki/">Wiki</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Community" class="bg-bg p-6 md:p-8">
+        <p class="hud-label text-faint">Community</p>
+        <ul class="mt-4 flex flex-col gap-2.5">
+          <li><a href="https://discord.gg/jdablazex" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink">Discord</a></li>
+          <li><a href="https://github.com/jdablazex" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink">GitHub</a></li>
+          <li><a href="https://www.youtube.com/@jdablazex" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink">YouTube</a></li>
+          <li><a href="https://www.instagram.com/jdablazex" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@jdablazex" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink">TikTok</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="jd-foot-base">
+      <p class="hud-label text-faint">© 2026 J. DablazeX</p>
+      <p class="hud-label text-faint">Free live games, built to play</p>
+    </div>
+  </div>
+</footer>
+<div class="jd-edgeblur" data-edgeblur aria-hidden="true"><div class="top"></div><div class="bottom"></div></div>
+<div class="jd-rail" data-rail role="scrollbar" aria-controls="main" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Page scroll">
+  <div class="jd-rail-fade"></div>
+  <div class="jd-rail-ticks" data-rail-ticks></div>
+  <div class="jd-rail-band" data-rail-band aria-hidden="true"><div class="fill"></div><div class="edge t"></div><div class="edge b"></div><div class="ghost"></div></div>
+  <div class="jd-needle" data-needle aria-hidden="true"><span class="jd-needle-readout" data-needle-readout>0%</span></div>
+</div>
+<nav class="jd-labels" data-labels aria-label="Page sections"></nav>
+<div class="jd-copy-toast" data-toast role="status" aria-live="polite"></div>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

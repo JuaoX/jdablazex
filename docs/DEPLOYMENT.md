@@ -2,9 +2,9 @@
 
 Production is hosted for free on **Cloudflare Pages** and published at:
 
-> **https://jdablazex.pages.dev**
+> **https://jdablazex.com** (Pages subdomain: **https://jdablazex.pages.dev**)
 
-The Pages project name is `jdablazex` — the subdomain is derived from it, so the project must be created with exactly that name (see step 2). If `jdablazex.pages.dev` is ever taken at creation time, stop and ask the maintainer before picking another name.
+The Pages project name is `jdablazex` — the `jdablazex.pages.dev` subdomain is derived from it, so the project must be created with exactly that name (see step 2).
 
 ## Option A — Git integration (recommended, zero secrets)
 
@@ -21,7 +21,7 @@ The Pages project name is `jdablazex` — the subdomain is derived from it, so t
    | Build output directory | `/` |
 
 4. Deploy. Every push to `main` becomes a production deployment; branches/PRs get preview subdomains (`<branch>.jdablazex.pages.dev`).
-5. Verify `https://jdablazex.pages.dev` returns 200 and the hero, catalog and plans render in light and dark themes.
+5. Verify `https://jdablazex.com` returns 200 and the hero, games, pricing and studio pages render in light and dark themes.
 
 ## Option B — Wrangler CLI (same project, manual deploys)
 
@@ -39,13 +39,18 @@ npx wrangler pages deploy . --project-name jdablazex
 |------|---------|
 | `wrangler.toml` | Pages project name + output directory |
 | `_headers` | Security headers (`nosniff`, `Referrer-Policy`, `Permissions-Policy`, `X-Frame-Options`) and cache rules for `/assets/*` |
+| `_redirects` | 301s from legacy Portuguese URLs, old flat `.html` routes and old game pages to the new directory routes |
 | `robots.txt` | Crawl rules + sitemap reference |
-| `sitemap.xml` | All public URLs (update `lastmod` on release) |
+| `sitemap.xml` | All public URLs (regenerate with `node scripts/generate-sitemap.cjs`) |
 | `site.webmanifest` | PWA name/icons/theme colors |
 
-## Custom domain (optional, later)
+## Routes
 
-If a proprietary domain is purchased later: Cloudflare dashboard → Pages project → *Custom domains* → *Set up a custom domain*, then point DNS as instructed. `jdablazex.pages.dev` keeps working meanwhile.
+Every page is a directory with an `index.html`, so URLs have trailing slashes: `/apps/`, `/apps/beatx/`, `/studio/`, `/pricing/`, `/download/`, `/support/`, `/tutorials/`, `/faq/`, `/news/`, `/press-kit/`, `/wiki/`. Cloudflare Pages resolves these automatically and serves `404.html` for unknown paths.
+
+## Custom domain
+
+Cloudflare dashboard → Pages project `jdablazex` → *Custom domains* → *Set up a custom domain* → add `jdablazex.com` and `www.jdablazex.com`. Canonical URLs, `sitemap.xml` and Open Graph tags all point at `https://jdablazex.com`.
 
 ## Rollback
 

@@ -6,7 +6,7 @@ Thank you for helping improve J. DablazeX. This document follows the conventions
 
 1. Be respectful — see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 2. Keep changes focused: one concern per pull request.
-3. The site content is **pt-BR**; code, file names, commits and docs are **English**.
+3. The site content is **English**; code, file names, commits and docs are **English** too.
 4. Never commit secrets, API tokens or `.env*` files (see `.gitignore`).
 5. Run `node scripts/verify-links.cjs` before opening a PR — CI runs the same check.
 
@@ -17,7 +17,8 @@ git checkout main
 git pull
 git checkout -b feat/quizx-ranking   # branch naming below
 # ...make your changes...
-node scripts/build-site.cjs          # if you touched the generator or templates
+node scripts/site/gen-home.cjs        # regenerate the pages you touched (see README)
+node scripts/generate-sitemap.cjs
 node scripts/verify-links.cjs
 git add -A
 git commit -m "feat(quizx): live ranking on the overlay"   # Conventional Commit

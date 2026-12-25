@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Support & FAQ (website)
-    url: https://jdablazex.pages.dev/support.html
-    about: Common questions about games, plans and checkout
+    url: https://jdablazex.com/support/
+    about: Common questions about Live Studio, games, plans and credits
   - name: Security reporting
-    url: https://github.com/JuaoX/jdablazex/blob/main/SECURITY.md
+    url: https://github.com/jdablazex/jdablazex/blob/main/SECURITY.md
     about: Please do not open public issues for vulnerabilities — report privately by e-mail

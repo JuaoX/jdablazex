@@ -1,7 +1,38 @@
-# Legacy pt-BR page URLs -> English paths (Cloudflare Pages redirects)
-/jogos.html /games.html 301
-/jogos/* /games/:splat 301
-/precos.html /pricing.html 301
-/baixar.html /download.html 301
-/guias.html /guides.html 301
-/suporte.html /support.html 301
+# Cloudflare Pages redirects for J. DablazeX
+# Legacy Portuguese URLs -> English routes
+/jogos.html /apps/ 301
+/jogos/* /apps/ 301
+/precos.html /pricing/ 301
+/baixar.html /download/ 301
+/guias.html /tutorials/ 301
+/suporte.html /support/ 301
+
+# Legacy flat URLs -> new directory routes
+/games.html /apps/ 301
+/games /apps/ 301
+/live.html /studio/ 301
+/pricing.html /pricing/ 301
+/download.html /download/ 301
+/guides.html /tutorials/ 301
+/support.html /support/ 301
+
+# Legacy game pages -> new game pages (specific rules first)
+/games/beatx.html /apps/beatx/ 301
+/games/giftx.html /apps/giftx/ 301
+/games/spinx.html /apps/spinx/ 301
+/games/quizx.html /apps/quizx/ 301
+/games/battlex.html /apps/battlex/ 301
+/games/racex.html /apps/racex/ 301
+/games/tapx.html /apps/tapx/ 301
+/games/goalx.html /apps/goalx/ 301
+/games/emojix.html /apps/emojix/ 301
+/games/flipx.html /apps/flipx/ 301
+/games/smashx.html /apps/smashx/ 301
+/games/duelx.html /apps/duelx/ 301
+/games/luckyx.html /apps/luckyx/ 301
+/games/arenax.html /apps/arenax/ 301
+/games/mazex.html /apps/mazex/ 301
+/games/dropx.html /apps/dropx/ 301
+/games/wordx.html /apps/wordx/ 301
+/games/live-anything.html /apps/live-anything/ 301
+/games/:slug /apps/:slug/ 301

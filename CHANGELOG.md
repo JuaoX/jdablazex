@@ -7,20 +7,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Planned
+
+- Real checkout integration for plans and credit packs
+- Public installer download for Live Studio (Windows build)
+
+## [2.0.0] - 2026-12-24
+
+### Added
+
+- Full redesign mirroring the getartcraft.com layout, motion and design system, adapted to sell TikTok LIVE interactive games
+- English directory routes: `/`, `/apps/`, `/apps/<slug>/` (18), `/studio/`, `/pricing/`, `/download/`, `/tutorials/`, `/faq/`, `/news/`, `/press-kit/`, `/wiki/` and `404.html`
+- **Live Studio** desktop control room: event feed, trigger mapping, 1080p browser-source overlays, test mode, multi-game playlists and live event credits
+- Pricing plans: Starter (free), Pro, Max and Agency with monthly/yearly toggle and credit packs
+- Tutorials library with category filters, live search and a tutorial modal player
+- Searchable Wiki, FAQ accordion, News & release notes, Press Kit with logo/game-icon downloads, colors, typography and boilerplate
+- Custom game artwork: glyph icons plus hero, setup and live mock screenshots for all 18 games in `assets/images/apps/`
+- New brand assets from the white JD monogram: navbar mark and wordmark, app tiles, favicon, Apple touch icon and Open Graph card
+- Orbit hero canvas with concentric elliptical rings tied to each game's color, parallax orbit icons, live Studio float cards and vocabulary marquee
+
 ### Changed
 
-- Navbar brand lockup updated to the orbital X artwork; default JD monogram now uses the blue gradient artwork
-- Hero headline updated with shorter supporting copy
+- All copy translated and rewritten in English with `hello@jdablazex.com`, Discord `discord.gg/jdablazex`, GitHub `github.com/jdablazex` and `@jdablazex` socials
+- Assets served from absolute root paths; light/dark theme bootstrap inline in every page
+- `sitemap.xml`, `robots.txt`, `_redirects`, `_headers`, `site.webmanifest` and `wrangler.toml` updated for the new routes and `jdablazex.com`
+- `scripts/verify-links.cjs` and CI validate the new routes, assets, anchors, IDs and metadata
 
 ### Removed
 
-- Hero center wordmark
-
-### Planned
-
-- Real checkout integration (Pix/card) for games and plans
-- Published app installers (Windows, macOS, Linux)
-- Official TikTok handle and social links
+- Legacy Portuguese flat pages (`games.html`, `live.html`, `guides.html`, `pricing.html`, `support.html`, `download.html`), `games/` detail pages, `assets/games/` SVGs and the old `scripts/build-site.cjs` generator
 
 ## [1.0.0] - 2026-12-23
 
@@ -37,5 +52,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Professional repository structure: English README, `CONTRIBUTING.md` (Conventional Commits + branch naming), `SECURITY.md`, `CODE_OF_CONDUCT.md`, GitHub issue/PR templates and a CI link-validation workflow
 - `scripts/build-site.cjs` generator, `scripts/verify-links.cjs` validator and `scripts/process-logos.cjs` brand-asset pipeline
 
-[Unreleased]: https://github.com/JuaoX/jdablazex/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/JuaoX/jdablazex/releases/tag/v1.0.0
+[Unreleased]: https://github.com/jdablazex/jdablazex/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/jdablazex/jdablazex/compare/v1.0.0...v2.0.0
+[1.0.0]: https://github.com/jdablazex/jdablazex/releases/tag/v1.0.0

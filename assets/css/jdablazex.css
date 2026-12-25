@@ -657,6 +657,38 @@ html.js [data-draw-tick].is-drawn {
 .jd-app-figure .tickbox { position: absolute; width: 11px; height: 11px; opacity: 0.6; }
 .jd-gallery-grid { display: grid; gap: 1px; background: var(--line); border-top: 1px solid var(--line); }
 @media (min-width: 900px) { .jd-gallery-grid { grid-template-columns: 1fr 1fr; } }
+/* Small utility shims not present in the compiled sheet */
+.gap-x-5 { column-gap: 1.25rem; }
+.flex-none { flex: none; }
+.jd-gallery-grid .jd-shot-wide { grid-column: 1 / -1; }
+
+/* Studio / wiki / content helpers */
+.jd-studio-hero .jd-wordmark-wrap { max-width: 880px; }
+.jd-studio-hero .jd-wordmark { font-size: clamp(34px, 10.4cqw, 90px); }
+.jd-wiki-grid { display: grid; gap: 1px; background: var(--line); border-top: 1px solid var(--line); }
+@media (min-width: 900px) { .jd-wiki-grid { grid-template-columns: 1fr 1fr; } }
+.jd-wiki-card { display: flex; flex-direction: column; background: var(--bg); padding: 28px 24px; }
+@media (min-width: 768px) { .jd-wiki-card { padding: 32px; } }
+.jd-wiki-card[hidden] { display: none; }
+.jd-wiki-card h3 { font-family: var(--font-display); font-weight: 620; font-stretch: 118%; font-size: 24px; line-height: 1.12; letter-spacing: -0.02em; color: var(--ink-strong); }
+.jd-wiki-card p { margin-top: 10px; font-size: 15px; line-height: 1.65; color: var(--muted); }
+.jd-wiki-card p b { color: var(--ink); font-weight: 600; }
+.jd-code { display: block; margin-top: 14px; padding: 12px 14px; border: 1px solid var(--line); background: var(--bg-sunken); font-family: var(--font-mono); font-size: 12px; line-height: 1.55; color: var(--ink); overflow-x: auto; white-space: pre-wrap; }
+.jd-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 16px 24px; border-bottom: 1px solid var(--line); }
+@media (min-width: 768px) { .jd-toolbar { padding-inline: 40px; } }
+.jd-toolbar .jd-input { flex: 1 1 220px; max-width: 340px; }
+.jd-toolbar .jd-count { margin-left: auto; }
+.jd-empty { padding: 44px 24px; text-align: center; color: var(--muted); font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; }
+.jd-empty[hidden] { display: none; }
+.jd-post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.jd-post-card ul { margin-top: 14px; display: flex; flex-direction: column; gap: 6px; }
+.jd-post-card ul li { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.jd-post-card ul li::before { content: "+"; color: var(--accent-ink); font-family: var(--font-mono); font-size: 12px; margin-top: 1px; }
+.jd-copy-block { border: 1px solid var(--line); background: var(--bg-sunken); padding: 18px; font-size: 15px; line-height: 1.65; color: var(--ink); }
+.jd-plan-card .jd-plan-feature + .jd-plan-feature { margin-top: 0; }
+ul.jd-plan-list { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.jd-swatch .chip { color: #fff; }
+.jd-tut-meta { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
 .jd-shot { background: var(--bg); display: flex; flex-direction: column; }
 .jd-shot .frame { position: relative; aspect-ratio: 16 / 10; width: 100%; overflow: hidden; background: var(--bg-sunken); }
 .jd-shot .frame img { position: absolute; inset: 0; height: 100%; width: 100%; object-fit: cover; transition: transform 0.5s ease; }
@@ -770,10 +802,11 @@ html.js [data-draw-tick].is-drawn {
 /* --------------------------------------------------------------------------
    FAQ
    -------------------------------------------------------------------------- */
-.jd-faq-grid { display: grid; gap: 1px; background: var(--line); border-top: 1px solid var(--line); align-items: start; }
+.jd-faq-grid { display: grid; gap: 1px; background: var(--line); border-top: 1px solid var(--line); }
 @media (min-width: 900px) { .jd-faq-grid { grid-template-columns: 1fr 1fr; } }
-.jd-faq-col { display: flex; flex-direction: column; gap: 1px; background: var(--line); }
+.jd-faq-col { display: flex; flex-direction: column; background: var(--bg); }
 .jd-faq-item { background: var(--bg); }
+.jd-faq-item + .jd-faq-item { border-top: 1px solid var(--line); }
 .jd-faq-q { display: flex; width: 100%; align-items: flex-start; gap: 16px; border: 0; background: var(--bg); padding: 24px; text-align: left; color: var(--ink); cursor: pointer; transition: background-color 0.15s ease; }
 @media (min-width: 900px) { .jd-faq-q { padding: 26px 32px; } }
 .jd-faq-q:hover { background: var(--bg-raised); }
@@ -795,6 +828,7 @@ html.js [data-draw-tick].is-drawn {
 .jd-feature-post { display: grid; gap: 1px; background: var(--line); border-top: 1px solid var(--line); }
 @media (min-width: 960px) { .jd-feature-post { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
 .jd-post-art { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--bg-sunken); }
+@media (min-width: 960px) { .jd-feature-post .jd-post-art { aspect-ratio: auto; min-height: 420px; } }
 .jd-post-art img { position: absolute; inset: 0; height: 100%; width: 100%; object-fit: cover; }
 .jd-post-body { display: flex; flex-direction: column; justify-content: center; background: var(--bg); padding: 28px 24px; }
 @media (min-width: 768px) { .jd-post-body { padding: 40px; } }
@@ -951,3 +985,41 @@ html { scroll-behavior: smooth; }
 [data-catalog] > a[hidden] { display: none; }
 .jd-float-card { transform: translate(-50%, -50%); }
 @media (max-width: 767px) { .jd-float-card { display: none; } }
+
+/* Lineup card media zoom + misc generator helpers */
+.jd-lineup-img { transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.group:hover .jd-lineup-img, a:hover > .jd-lineup-img { transform: scale(1.03); }
+.jd-plan-card { position: relative; display: flex; flex-direction: column; }
+.jd-float-icon { display: flex; height: 44px; width: 44px; align-items: center; justify-content: center; border: 1px solid var(--line); background: var(--bg); color: var(--app-ink, var(--accent-ink)); }
+@media (max-width: 420px) { .jd-orbit-icon { opacity: 0.92; } }
+
+/* --------------------------------------------------------------------------
+   Content pages: tutorials, FAQ, news, press kit, wiki, studio
+   -------------------------------------------------------------------------- */
+.jd-tut { font-family: var(--font-body); }
+.jd-post-body ul { margin-top: 14px; display: flex; flex-direction: column; gap: 6px; }
+.jd-post-body ul li { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.jd-post-body ul li::before { content: "+"; color: var(--accent-ink); font-family: var(--font-mono); font-size: 12px; margin-top: 1px; }
+
+.jd-asset-grid { display: grid; gap: 12px; padding: 24px; }
+@media (min-width: 768px) { .jd-asset-grid { grid-template-columns: 1fr 1fr; padding: 28px 40px 40px; } }
+.jd-asset-card strong { display: block; font-family: var(--font-display); font-weight: 620; font-stretch: 118%; font-size: 18px; letter-spacing: -0.02em; line-height: 1.12; color: inherit; }
+.jd-asset-card small { display: block; margin-top: 3px; }
+.jd-asset-card .dl { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 6px; }
+
+.jd-type-row { display: grid; gap: 10px; padding: 24px; border-top: 1px solid var(--line); }
+@media (min-width: 900px) { .jd-type-row { grid-template-columns: 220px minmax(0, 1fr); gap: 24px; align-items: center; padding: 28px 40px; } }
+.jd-type-sample-display { font-family: var(--font-display); font-weight: 700; font-stretch: 125%; font-size: clamp(26px, 3.4vw, 42px); line-height: 1; letter-spacing: -0.03em; color: var(--ink-strong); }
+.jd-type-sample-body { font-family: var(--font-body); font-size: 19px; line-height: 1.5; color: var(--ink); }
+.jd-type-sample-serif { font-family: var(--font-serif); font-style: italic; font-size: clamp(28px, 3vw, 40px); line-height: 1.05; color: var(--ink-strong); }
+.jd-type-sample-mono { font-family: var(--font-mono); font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); line-height: 1.7; }
+
+.jd-boilerplates { display: flex; flex-direction: column; gap: 1px; background: var(--line); border-top: 1px solid var(--line); }
+.jd-boilerplate { background: var(--bg); padding: 24px; }
+@media (min-width: 768px) { .jd-boilerplate { padding: 28px 40px 32px; } }
+.jd-boilerplate-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-bottom: 14px; }
+.jd-copy-block { white-space: pre-wrap; }
+
+.jd-subhead { padding: 48px 24px 16px; }
+@media (min-width: 768px) { .jd-subhead { padding: 64px 40px 16px; } }
+.jd-studio-hero-inner { position: relative; display: flex; min-height: calc(100svh - 3rem); flex-direction: column; }

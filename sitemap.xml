@@ -1,151 +1,175 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jdablazex.pages.dev/</loc>
+    <loc>https://jdablazex.com/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games.html</loc>
+    <loc>https://jdablazex.com/apps/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/pricing.html</loc>
+    <loc>https://jdablazex.com/studio/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/live.html</loc>
+    <loc>https://jdablazex.com/pricing/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jdablazex.com/download/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/download.html</loc>
+    <loc>https://jdablazex.com/tutorials/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/guides.html</loc>
+    <loc>https://jdablazex.com/wiki/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jdablazex.com/faq/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/support.html</loc>
+    <loc>https://jdablazex.com/news/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jdablazex.com/support/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/beatx.html</loc>
+    <loc>https://jdablazex.com/press-kit/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jdablazex.com/apps/arenax/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/giftx.html</loc>
+    <loc>https://jdablazex.com/apps/battlex/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/spinx.html</loc>
+    <loc>https://jdablazex.com/apps/beatx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/quizx.html</loc>
+    <loc>https://jdablazex.com/apps/dropx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/battlex.html</loc>
+    <loc>https://jdablazex.com/apps/duelx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/racex.html</loc>
+    <loc>https://jdablazex.com/apps/emojix/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/tapx.html</loc>
+    <loc>https://jdablazex.com/apps/flipx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/goalx.html</loc>
+    <loc>https://jdablazex.com/apps/giftx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/emojix.html</loc>
+    <loc>https://jdablazex.com/apps/goalx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/flipx.html</loc>
+    <loc>https://jdablazex.com/apps/live-anything/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/smashx.html</loc>
+    <loc>https://jdablazex.com/apps/luckyx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/duelx.html</loc>
+    <loc>https://jdablazex.com/apps/mazex/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/luckyx.html</loc>
+    <loc>https://jdablazex.com/apps/quizx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/arenax.html</loc>
+    <loc>https://jdablazex.com/apps/racex/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/mazex.html</loc>
+    <loc>https://jdablazex.com/apps/smashx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/dropx.html</loc>
+    <loc>https://jdablazex.com/apps/spinx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/wordx.html</loc>
+    <loc>https://jdablazex.com/apps/tapx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jdablazex.pages.dev/games/live-anything.html</loc>
+    <loc>https://jdablazex.com/apps/wordx/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

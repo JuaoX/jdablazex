@@ -4,5 +4,5 @@ name = "jdablazex"
 pages_build_output_dir = "."
 compatibility_date = "2026-01-01"
 
-# Production URL: https://jdablazex.pages.dev
+# Production URL: https://jdablazex.com
 # Deploy with: npx wrangler pages deploy .

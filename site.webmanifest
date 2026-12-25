@@ -1,22 +1,22 @@
 {
-  "name": "J. DablazeX — Jogos interativos para lives no TikTok",
+  "name": "J. DablazeX — Interactive games for TikTok LIVE",
   "short_name": "J. DablazeX",
-  "description": "Dezoito jogos interativos para o TikTok: o chat comenta, curte e presenteia — e a live inteira joga junto.",
-  "lang": "pt-BR",
-  "start_url": "/index.html",
+  "description": "Live Studio and eighteen interactive games for TikTok LIVE. Gifts, likes, comments and follows drive every round while you host the show.",
+  "lang": "en",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "theme_color": "#f2f1ee",
   "background_color": "#0b0b0c",
   "icons": [
     {
-      "src": "assets/logo/jd-tile-192.png",
+      "src": "/assets/logo/jd-tile-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/logo/jd-tile-512.png",
+      "src": "/assets/logo/jd-tile-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
