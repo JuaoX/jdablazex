@@ -46,11 +46,11 @@ npx wrangler pages deploy . --project-name jdablazex
 
 ## Routes
 
-Every page is a directory with an `index.html`, so URLs have trailing slashes: `/apps/`, `/apps/beatx/`, `/studio/`, `/pricing/`, `/download/`, `/support/`, `/tutorials/`, `/faq/`, `/news/`, `/press-kit/`, `/wiki/`. Cloudflare Pages resolves these automatically and serves `404.html` for unknown paths.
+The site is a single page (`index.html` at the root → `https://jdablazex.pages.dev/`). Legacy routes redirect to `/` via `_redirects`.
 
 ## Custom domain
 
-Cloudflare dashboard → Pages project `jdablazex` → *Custom domains* → *Set up a custom domain* → add `jdablazex.com` and `www.jdablazex.com`. Canonical URLs, `sitemap.xml` and Open Graph tags all point at `https://jdablazex.com`.
+Cloudflare dashboard → Pages project `jdablazex` → *Custom domains* → *Set up a custom domain*. Canonical URLs, `sitemap.xml` and Open Graph tags point at `https://jdablazex.pages.dev`; update them together if a custom domain is connected later.
 
 ## Rollback
 

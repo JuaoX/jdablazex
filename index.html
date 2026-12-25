@@ -1,847 +1,403 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta name="theme-color" content="#f2f1ee"/>
-<title>J. DablazeX — Interactive games for TikTok LIVE</title>
-<meta name="description" content="J. DablazeX builds Live Studio and eighteen interactive games for TikTok LIVE. Turn gifts, likes, comments and follows into playable moments with overlays for OBS."/>
-<link rel="canonical" href="https://jdablazex.com/"/>
+<meta name="theme-color" content="#f2f1ee" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)"/>
+<title>J. DablazeX</title>
+<meta name="description" content="Jogos interativos para o TikTok. Seu público comenta, curte e presenteia. Uma oportunidade de gerar renda sem sair de casa."/>
+<link rel="canonical" href="https://jdablazex.pages.dev/"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="J. DablazeX"/>
-<meta property="og:title" content="J. DablazeX — Interactive games for TikTok LIVE"/>
-<meta property="og:description" content="J. DablazeX builds Live Studio and eighteen interactive games for TikTok LIVE. Turn gifts, likes, comments and follows into playable moments with overlays for OBS."/>
-<meta property="og:url" content="https://jdablazex.com/"/>
-<meta property="og:image" content="https://jdablazex.com/assets/logo/og-tile.png"/>
+<meta property="og:title" content="J. DablazeX — Uma nova forma de viver de lives"/>
+<meta property="og:description" content="Jogos interativos para o TikTok. Seu público comenta, curte e presenteia. Uma oportunidade de gerar renda sem sair de casa."/>
+<meta property="og:url" content="https://jdablazex.pages.dev/"/>
+<meta property="og:image" content="https://jdablazex.pages.dev/assets/logo/og-tile.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="J. DablazeX — Interactive games for TikTok LIVE"/>
-<meta name="twitter:description" content="J. DablazeX builds Live Studio and eighteen interactive games for TikTok LIVE. Turn gifts, likes, comments and follows into playable moments with overlays for OBS."/>
-<meta name="twitter:image" content="https://jdablazex.com/assets/logo/og-tile.png"/>
+<meta name="twitter:title" content="J. DablazeX — Uma nova forma de viver de lives"/>
+<meta name="twitter:description" content="Jogos interativos para o TikTok. Seu público comenta, curte e presenteia. Uma oportunidade de gerar renda sem sair de casa."/>
+<meta name="twitter:image" content="https://jdablazex.pages.dev/assets/logo/og-tile.png"/>
 <link rel="icon" type="image/png" href="/assets/logo/favicon-64.png"/>
 <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png"/>
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="stylesheet" href="/assets/css/design-system.css"/>
-<link rel="stylesheet" href="/assets/css/jdablazex.css"/>
+<link rel="stylesheet" href="/assets/css/jdablazex.css?v=4"/>
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('jd-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.setAttribute('data-rm','');}catch(e){}</script>
 </head>
-<body data-page="home">
-<div class="site-snow-module__MW5R5W__snow" aria-hidden="true" data-site-snow="true" style="--snow-top: 3rem">
+<body>
+<div class="site-snow-module__MW5R5W__snow" aria-hidden="true" style="--snow-top: 3rem">
   <div class="site-snow-module__MW5R5W__gutter" data-snow-gutter></div>
   <div class="site-snow-module__MW5R5W__gutter" data-snow-gutter></div>
 </div>
-<nav id="site-nav" class="sticky top-0 left-0 z-50 w-full border-b border-line bg-bg/95 backdrop-blur-sm" aria-label="Site">
+<nav id="site-nav" class="sticky top-0 left-0 z-50 w-full border-b border-line bg-bg/95 backdrop-blur-sm" aria-label="Principal">
   <div class="flex min-h-12 items-stretch justify-between">
     <div class="flex min-w-0 items-stretch">
-      <a class="jd-navlogo flex items-center gap-2.5 border-r border-line px-4 hover:opacity-70 sm:px-5" href="/" aria-label="J. DablazeX — Home"><span class="jd-navlogo-stack" aria-hidden="true"><img class="jd-navbar-mark" src="/assets/logo/jd-navbar-mark.png" alt=""/><img class="themed-logo" src="/assets/logo/jd-navbar-word.png" alt=""/></span></a>
-      <nav aria-label="Main" class="hidden min-w-0 items-stretch lg:flex">
+      <a class="jd-navlogo flex items-center gap-2.5 border-r border-line px-4 hover:opacity-70 sm:px-5" href="#inicio" aria-label="J. DablazeX — Início"><span class="jd-navlogo-stack" aria-hidden="true"><img class="jd-navbar-mark" src="/assets/logo/jd-navbar-mark.png" alt=""/><img class="themed-logo" src="/assets/logo/jd-navbar-word.png" alt=""/></span></a>
+      <nav aria-label="Menu principal" class="hidden min-w-0 items-stretch lg:flex">
         <ul class="flex h-full flex-wrap items-stretch">
-          <li class="flex items-stretch"><a href="/" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-ink" aria-current="page"><span class="flex items-center gap-1.5 px-1.5 py-0.5 bg-invert-bg text-invert-fg">Home</span></a></li>
-          <li class="relative flex items-stretch"><div class="jd-drop" data-drop>
-        <button type="button" data-drop-trigger aria-expanded="false" aria-haspopup="true" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink focus:outline-none"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Studio<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide h-3 w-3" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
-        <div class="jd-drop-panel" role="menu">
-          <a class="jd-drop-item" role="menuitem" href="/studio/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg></span><span><strong>Overview</strong><small>The control room for TikTok LIVE</small></span></a>
-          <a class="jd-drop-item" role="menuitem" href="/download/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg></span><span><strong>Download</strong><small>Live Studio for Windows</small></span></a>
-          <a class="jd-drop-item" role="menuitem" href="/pricing/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></span><span><strong>Pricing</strong><small>Plans and live event credits</small></span></a>
-          <a class="jd-drop-item" role="menuitem" href="/tutorials/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg></span><span><strong>Tutorials</strong><small>Set up your first live game</small></span></a>
-          <div class="jd-drop-foot"><span>Live Studio</span><a href="/pricing/">See pricing</a></div>
-        </div>
-      </div></li>
-          <li class="relative flex items-stretch"><div class="jd-drop" data-drop>
-        <button type="button" data-drop-trigger aria-expanded="false" aria-haspopup="true" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink focus:outline-none"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Resources<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide h-3 w-3" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
-        <div class="jd-drop-panel" role="menu">
-          <a class="jd-drop-item" role="menuitem" href="/wiki/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg></span><span><strong>Wiki</strong><small>Triggers, overlays and billing docs</small></span></a>
-          <a class="jd-drop-item" role="menuitem" href="/tutorials/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><polygon points="6 3 20 12 6 21 6 3"/></svg></span><span><strong>Tutorials</strong><small>Step-by-step setup videos</small></span></a>
-          <a class="jd-drop-item" role="menuitem" href="/news/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg></span><span><strong>News</strong><small>Release notes and live recaps</small></span></a>
-          <a class="jd-drop-item" role="menuitem" href="/faq/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><span><strong>FAQ</strong><small>Common questions answered</small></span></a>
-          <a class="jd-drop-item" role="menuitem" href="/press-kit/"><span class="jd-drop-ic"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span><span><strong>Press Kit</strong><small>Logos, colors and boilerplate</small></span></a>
-          <div class="jd-drop-foot"><span>Resources</span><a href="/support/">Talk to us</a></div>
-        </div>
-      </div></li>
-          <li class="flex items-stretch"><a href="/wiki/" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Wiki</span></a></li>
-          <li class="flex items-stretch"><a href="/support/" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Support</span></a></li>
-          <li class="flex items-stretch ml-1.5 border-l border-line pl-1.5"><a href="/apps/" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Live Games</span></a></li>
+          <li class="flex items-stretch"><a href="#inicio" class="group flex h-full items-center px-3 hud-label whitespace-nowrap text-ink" aria-current="page"><span class="flex items-center gap-1.5 px-2 py-1 bg-invert-bg text-invert-fg">Início</span></a></li>
+          <li class="flex items-stretch"><a href="#catalogo" class="group flex h-full items-center px-3 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-2 py-1 group-hover:bg-invert-bg group-hover:text-invert-fg">Catálogo</span></a></li>
         </ul>
       </nav>
     </div>
     <div class="flex shrink-0 items-stretch">
       <div class="hidden items-stretch md:flex">
-        <a href="/pricing/" class="group flex h-full items-center px-2.5 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-1.5 py-0.5 group-hover:bg-invert-bg group-hover:text-invert-fg">Pricing</span></a>
-        <a href="https://discord.gg/jdablazex" target="_blank" rel="noopener noreferrer" aria-label="Join the J. DablazeX Discord" title="Join the J. DablazeX Discord" class="flex w-12 items-center justify-center border-l border-line text-muted hover:bg-invert-bg hover:text-invert-fg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path></svg></a>
-        <button type="button" data-theme-toggle aria-label="Switch to dark theme" class="invert-block flex w-12 items-center justify-center border-l border-line text-muted hover:text-invert-fg"><span data-theme-icon class="flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-moon h-4 w-4" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span></button>
-        <a href="/download/" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 py-2 text-[11px] h-full border-l border-line px-5" data-cta>Launch Live</a>
+        <button type="button" data-theme-toggle aria-label="Alternar tema" class="invert-block flex items-center justify-center text-muted hover:text-invert-fg w-12 border-l border-line"><span data-theme-icon><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-moon h-4 w-4" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span></button>
+        <a href="#catalogo" data-cta class="jd-nav-cta inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 py-2 h-full border-l border-line px-5">Ver Jogos</a>
       </div>
       <div class="flex items-stretch md:hidden">
-        <button type="button" data-theme-toggle aria-label="Switch to dark theme" class="invert-block flex w-12 items-center justify-center border-l border-line text-muted hover:text-invert-fg"><span data-theme-icon class="flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-moon h-4 w-4" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span></button>
+        <button type="button" data-theme-toggle aria-label="Alternar tema" class="invert-block flex items-center justify-center text-muted hover:text-invert-fg w-12 border-l border-line"><span data-theme-icon><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-moon h-4 w-4" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span></button>
       </div>
       <div class="flex items-stretch lg:hidden">
-        <button type="button" data-mobile-toggle aria-expanded="false" aria-controls="mobile-nav" class="flex w-12 items-center justify-center border-l border-line text-muted hover:bg-invert-bg hover:text-invert-fg"><span class="sr-only">Open main menu</span><span data-menu-icon class="flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu h-5 w-5" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></span></button>
+        <button type="button" data-mobile-toggle aria-expanded="false" aria-controls="mobile-nav" class="flex w-12 items-center justify-center border-l border-line text-muted hover:bg-invert-bg hover:text-invert-fg"><span class="sr-only">Abrir menu principal</span><span data-menu-icon><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu h-5 w-5" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></span></button>
       </div>
     </div>
   </div>
   <div id="mobile-nav" hidden>
-  <div class="mnav-inner">
-    <a class="mnav-row is-active" href="/"><span>Home</span></a>
-    <p class="mnav-label">Studio</p>
-    <a class="mnav-row mnav-sub" href="/studio/"><span>Overview</span></a>
-    <a class="mnav-row mnav-sub" href="/download/"><span>Download</span></a>
-    <a class="mnav-row mnav-sub" href="/pricing/"><span>Pricing</span></a>
-    <a class="mnav-row mnav-sub" href="/tutorials/"><span>Tutorials</span></a>
-    <p class="mnav-label">Resources</p>
-    <a class="mnav-row mnav-sub" href="/wiki/"><span>Wiki</span></a>
-    <a class="mnav-row mnav-sub" href="/news/"><span>News</span></a>
-    <a class="mnav-row mnav-sub" href="/faq/"><span>FAQ</span></a>
-    <a class="mnav-row mnav-sub" href="/press-kit/"><span>Press Kit</span></a>
-    <a class="mnav-row mnav-sub" href="/support/"><span>Support</span></a>
-    <div class="mnav-border">
-      <a class="mnav-row" href="/apps/"><span>Live Games</span></a>
-      <a class="mnav-row" href="/studio/"><span>Live Studio</span></a>
-      <a class="mnav-row" href="/pricing/"><span>Pricing</span></a>
-      <a class="mnav-row" href="/support/"><span>Support</span></a>
+    <div class="mnav-inner">
+      <a class="mnav-row is-active" href="#inicio"><span>Início</span></a>
+      <a class="mnav-row" href="#catalogo"><span>Catálogo</span></a>
+      <a class="mnav-launch" href="#catalogo">Ver Jogos</a>
     </div>
-    <a class="mnav-launch" href="/download/">Download Live Studio</a>
-    <div class="mnav-split"><a href="/apps/">Live Games</a><a href="https://discord.gg/jdablazex" target="_blank" rel="noopener noreferrer">Discord</a></div>
   </div>
-</div>
 </nav>
 <main id="main">
-<section id="hero" data-label="Home" class="relative">
-  <div class="relative flex min-h-[calc(100svh-3rem)] flex-col">
-    <div class="jd-hero-stage" data-hero-stage aria-hidden="true">
-      <canvas class="jd-hero-canvas" data-hero-canvas></canvas>
-      <div class="jd-orbit-layer" data-orbit-layer>
-        <a class="jd-orbit-icon app-beatx" data-orbit="beatx" data-name="BeatX" data-meta="Rhythm &amp; music · Live now" href="/apps/beatx/" style="--s:72px;--c:#7c5cff" aria-label="Play BeatX"><img src="/assets/images/apps/beatx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-giftx" data-orbit="giftx" data-name="GiftX" data-meta="Gift battles · Live now" href="/apps/giftx/" style="--s:80px;--c:#ff3d81" aria-label="Play GiftX"><img src="/assets/images/apps/giftx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-spinx" data-orbit="spinx" data-name="SpinX" data-meta="Lucky wheel &amp; draws · Live now" href="/apps/spinx/" style="--s:88px;--c:#ffb020" aria-label="Play SpinX"><img src="/assets/images/apps/spinx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-quizx" data-orbit="quizx" data-name="QuizX" data-meta="Live trivia · Live now" href="/apps/quizx/" style="--s:96px;--c:#2f7bf5" aria-label="Play QuizX"><img src="/assets/images/apps/quizx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-battlex" data-orbit="battlex" data-name="BattleX" data-meta="Team battles · Live now" href="/apps/battlex/" style="--s:104px;--c:#e5484d" aria-label="Play BattleX"><img src="/assets/images/apps/battlex/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-racex" data-orbit="racex" data-name="RaceX" data-meta="Live racing · Beta" href="/apps/racex/" style="--s:70px;--c:#ff7a1a" aria-label="Play RaceX"><img src="/assets/images/apps/racex/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-tapx" data-orbit="tapx" data-name="TapX" data-meta="Tap battles · Live now" href="/apps/tapx/" style="--s:78px;--c:#12b5cb" aria-label="Play TapX"><img src="/assets/images/apps/tapx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-goalx" data-orbit="goalx" data-name="GoalX" data-meta="Goal bars · Live now" href="/apps/goalx/" style="--s:86px;--c:#2ebd5c" aria-label="Play GoalX"><img src="/assets/images/apps/goalx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-emojix" data-orbit="emojix" data-name="EmojiX" data-meta="Polls &amp; reactions · Live now" href="/apps/emojix/" style="--s:94px;--c:#f5c518" aria-label="Play EmojiX"><img src="/assets/images/apps/emojix/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-flipx" data-orbit="flipx" data-name="FlipX" data-meta="Memory &amp; card match · Beta" href="/apps/flipx/" style="--s:74px;--c:#5b5bd6" aria-label="Play FlipX"><img src="/assets/images/apps/flipx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-smashx" data-orbit="smashx" data-name="SmashX" data-meta="Arcade smash · Beta" href="/apps/smashx/" style="--s:82px;--c:#e93d82" aria-label="Play SmashX"><img src="/assets/images/apps/smashx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-duelx" data-orbit="duelx" data-name="DuelX" data-meta="1v1 duels · New" href="/apps/duelx/" style="--s:90px;--c:#9b5cff" aria-label="Play DuelX"><img src="/assets/images/apps/duelx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-luckyx" data-orbit="luckyx" data-name="LuckyX" data-meta="Slots &amp; lucky reels · Beta" href="/apps/luckyx/" style="--s:98px;--c:#0ca678" aria-label="Play LuckyX"><img src="/assets/images/apps/luckyx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-arenax" data-orbit="arenax" data-name="ArenaX" data-meta="Arena survival · New" href="/apps/arenax/" style="--s:72px;--c:#0d8a8a" aria-label="Play ArenaX"><img src="/assets/images/apps/arenax/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-mazex" data-orbit="mazex" data-name="MazeX" data-meta="Maze runner · New" href="/apps/mazex/" style="--s:80px;--c:#84cc16" aria-label="Play MazeX"><img src="/assets/images/apps/mazex/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-dropx" data-orbit="dropx" data-name="DropX" data-meta="Gift rain · Beta" href="/apps/dropx/" style="--s:88px;--c:#38bdf8" aria-label="Play DropX"><img src="/assets/images/apps/dropx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-wordx" data-orbit="wordx" data-name="WordX" data-meta="Word &amp; guessing · Beta" href="/apps/wordx/" style="--s:96px;--c:#b5762b" aria-label="Play WordX"><img src="/assets/images/apps/wordx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
-        <a class="jd-orbit-icon app-live-anything" data-orbit="live-anything" data-name="Live Anything" data-meta="Custom live formats · New" href="/apps/live-anything/" style="--s:76px;--c:#334155" aria-label="Play Live Anything"><img src="/assets/images/apps/live-anything/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></a>
+  <section id="inicio" class="relative">
+    <div class="relative flex flex-col" style="min-height:calc(100svh - 3rem)">
+      <div class="jd-hero-stage" data-hero-stage aria-hidden="true">
+        <canvas class="jd-hero-canvas" data-hero-canvas></canvas>
+        <div class="jd-orbit-layer" data-orbit-layer><span class="jd-orbit-icon app-beatx" data-orbit="beatx" data-name="BeatX" data-meta="Ritmo & música" style="--s:70px;--c:#7c5cff" aria-hidden="true"><img src="/assets/images/apps/beatx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-giftx" data-orbit="giftx" data-name="GiftX" data-meta="Presentes & efeitos" style="--s:78px;--c:#ff3d81" aria-hidden="true"><img src="/assets/images/apps/giftx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-spinx" data-orbit="spinx" data-name="SpinX" data-meta="Roleta da sorte" style="--s:86px;--c:#ffb020" aria-hidden="true"><img src="/assets/images/apps/spinx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-quizx" data-orbit="quizx" data-name="QuizX" data-meta="Quiz da live" style="--s:94px;--c:#2f7bf5" aria-hidden="true"><img src="/assets/images/apps/quizx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-battlex" data-orbit="battlex" data-name="BattleX" data-meta="Duelo de times" style="--s:102px;--c:#e5484d" aria-hidden="true"><img src="/assets/images/apps/battlex/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-racex" data-orbit="racex" data-name="RaceX" data-meta="Corrida dos comentários" style="--s:74px;--c:#ff7a1a" aria-hidden="true"><img src="/assets/images/apps/racex/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-tapx" data-orbit="tapx" data-name="TapX" data-meta="Toque rápido" style="--s:82px;--c:#12b5cb" aria-hidden="true"><img src="/assets/images/apps/tapx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-goalx" data-orbit="goalx" data-name="GoalX" data-meta="Futebol da live" style="--s:90px;--c:#2ebd5c" aria-hidden="true"><img src="/assets/images/apps/goalx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-emojix" data-orbit="emojix" data-name="EmojiX" data-meta="Adivinha o emoji" style="--s:98px;--c:#f5c518" aria-hidden="true"><img src="/assets/images/apps/emojix/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-flipx" data-orbit="flipx" data-name="FlipX" data-meta="Jogo da memória" style="--s:70px;--c:#5b5bd6" aria-hidden="true"><img src="/assets/images/apps/flipx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-smashx" data-orbit="smashx" data-name="SmashX" data-meta="Quebra-blocos" style="--s:78px;--c:#e93d82" aria-hidden="true"><img src="/assets/images/apps/smashx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-duelx" data-orbit="duelx" data-name="DuelX" data-meta="Duelo 1x1" style="--s:86px;--c:#9b5cff" aria-hidden="true"><img src="/assets/images/apps/duelx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-luckyx" data-orbit="luckyx" data-name="LuckyX" data-meta="Sorteios ao vivo" style="--s:94px;--c:#0ca678" aria-hidden="true"><img src="/assets/images/apps/luckyx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-arenax" data-orbit="arenax" data-name="ArenaX" data-meta="Arena de curtidas" style="--s:102px;--c:#0d8a8a" aria-hidden="true"><img src="/assets/images/apps/arenax/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-mazex" data-orbit="mazex" data-name="MazeX" data-meta="Labirinto ao vivo" style="--s:74px;--c:#84cc16" aria-hidden="true"><img src="/assets/images/apps/mazex/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-dropx" data-orbit="dropx" data-name="DropX" data-meta="Queda premiada" style="--s:82px;--c:#38bdf8" aria-hidden="true"><img src="/assets/images/apps/dropx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-wordx" data-orbit="wordx" data-name="WordX" data-meta="Palavra secreta" style="--s:90px;--c:#b5762b" aria-hidden="true"><img src="/assets/images/apps/wordx/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span><span class="jd-orbit-icon app-live-anything" data-orbit="live-anything" data-name="Live Anything" data-meta="Crie seu jogo" style="--s:98px;--c:#334155" aria-hidden="true"><img src="/assets/images/apps/live-anything/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span></div>
+        <div class="jd-orbit-tip" data-orbit-tip></div>
       </div>
-      <div class="jd-orbit-tip" data-orbit-tip></div>
-    </div>
-    <div class="jd-hero pointer-events-none relative z-40 mx-auto flex w-full max-w-[1280px] flex-1 flex-col items-center justify-center px-6 py-36 md:px-10 md:py-10">
-      <div data-reveal-group="true" class="relative flex w-full max-w-2xl flex-col items-center text-center">
-        <div aria-hidden="true" class="absolute" style="inset: -88px -128px; background: radial-gradient(closest-side, color-mix(in srgb, var(--bg) 78%, transparent), transparent); opacity: 1"></div>
-        <div class="jd-wordmark-wrap pointer-events-none relative z-40 w-full" style="container-type: inline-size">
-          <div aria-hidden="true" class="jd-wordmark-blur absolute -inset-x-[6%] -inset-y-[34%]"></div>
-          <div role="img" aria-label="DABLAZEX" class="jd-wordmark relative"><span aria-hidden="true" data-wm class="wm-letter">D</span><span aria-hidden="true" data-wm class="wm-letter">A</span><span aria-hidden="true" data-wm class="wm-letter">B</span><span aria-hidden="true" data-wm class="wm-letter">L</span><span aria-hidden="true" data-wm class="wm-letter">A</span><span aria-hidden="true" data-wm class="wm-letter">Z</span><span aria-hidden="true" data-wm class="wm-letter">E</span><span aria-hidden="true" data-wm class="wm-letter">X</span></div>
-        </div>
-        <h1 data-reveal="true" class="relative mt-8 max-w-2xl font-display text-3xl font-medium leading-[1.05] tracking-[-0.03em] text-ink-strong sm:text-4xl">Interactive games for <span class="font-serif italic font-normal">TikTok LIVE</span>.</h1>
-        <p data-reveal="true" class="relative mt-4 max-w-md text-lg leading-relaxed text-muted">J. DablazeX builds Live Studio and eighteen live games, free to start. Gifts, likes, comments and follows drive every round while you host the show.</p>
-        <div data-reveal="true" class="jd-hero-cta-row pointer-events-auto relative mt-7 flex w-full justify-center">
-          <div class="flex w-full max-w-sm flex-col items-center gap-3 text-center sm:max-w-none">
-            <div class="jd-hero-cta-row flex w-full flex-col gap-3 max-sm:*:w-full sm:flex-row sm:flex-wrap sm:items-start sm:justify-center">
-              <a href="/download/" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 h-12 px-6 text-[11px]" data-cta><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg>Download Live Studio</a>
-              <a href="/apps/" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap transition-colors duration-150 invert-block border border-line-strong bg-bg text-ink hover:border-transparent h-12 px-6 text-[11px]" data-cta><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>Explore Live Games</a>
-            </div>
-            <div class="flex flex-col items-center gap-2">
-              <span class="hud-label min-h-4 text-faint">For Windows · Installer (64-bit)</span>
-              <a href="/download/" class="text-sm text-muted underline hover:text-ink">All downloads</a>
-            </div>
-          </div>
-        </div>
-        <p data-reveal="true" class="jd-hero-copy pointer-events-auto relative mt-5 text-balance leading-relaxed text-muted">Want the full control room? <a class="text-ink underline decoration-line-strong underline-offset-4 hover:decoration-current" href="/studio/">See Live Studio</a>.</p>
-        <div data-reveal="true" class="pointer-events-auto relative mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-          <a href="https://github.com/jdablazex" target="_blank" rel="noopener noreferrer" class="hud-label flex items-center gap-1.5 text-faint hover:text-ink"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-3.5 w-3.5"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>Built in the open on GitHub</a>
-          <p class="hud-label text-faint">TikTok LIVE · Gifts · Likes · Comments</p>
-          <p class="hud-label text-faint">Free to start</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<section id="apps" data-label="Live Games" class="relative">
-  <span aria-hidden="true" data-draw-rule="true" class="absolute inset-x-0 top-0 h-px origin-left bg-line"></span>
-  <div class="relative mx-auto max-w-[1280px] border-x border-line">
-    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -left-[6px]"></span>
-    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -right-[5px]"></span>
-  <div data-reveal="true" class="jd-eyebrow">
-  <div class="jd-eyebrow-inner">
-    <p class="hud-label text-muted"><span class="text-faint">01</span><span aria-hidden="true" class="mx-2 text-faint">/</span>Live Games</p>
-    <p class="hud-label hidden text-faint sm:block">Eighteen games · Built for TikTok LIVE</p>
-  </div>
-</div>
-  <div class="px-6 py-14 md:px-10 md:py-20 xl:flex xl:items-center xl:justify-between xl:gap-12">
-    <div class="min-w-0">
-      <h2 data-reveal="true" class="max-w-3xl font-display text-4xl font-medium leading-[1.02] tracking-[-0.035em] text-ink-strong sm:text-5xl md:text-6xl">Eighteen games. <span class="whitespace-nowrap">One <span class="text-(--app-ink,var(--accent-ink))">live</span>.</span></h2>
-      <p data-reveal="true" class="mt-5 max-w-xl text-lg leading-relaxed text-muted">BeatX, GiftX, SpinX, QuizX, BattleX and thirteen more: interactive games that turn TikTok LIVE gifts, likes, comments and follows into playable moments. Every one of them runs inside Live Studio with an overlay you can drop straight into OBS.</p>
-      <div data-reveal="true" class="mt-8">
-        <div class="flex flex-col gap-3">
-          <div class="flex w-full flex-col gap-3 max-sm:*:w-full sm:flex-row sm:flex-wrap sm:items-start">
-            <a href="/download/" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 h-12 px-6 text-[11px]" data-cta><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true" ><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg>Download Live Studio</a>
-            <a href="https://discord.gg/jdablazex" target="_blank" rel="noopener noreferrer" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap transition-colors duration-150 invert-block border border-line-strong bg-bg text-ink hover:border-transparent h-12 px-6 text-[11px]" data-cta><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path></svg>Join the Discord</a>
-            <a href="https://github.com/jdablazex" target="_blank" rel="noopener noreferrer" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap transition-colors duration-150 invert-block border border-line-strong bg-bg text-ink hover:border-transparent h-12 px-6 text-[11px]" data-cta><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>Browse on GitHub</a>
-          </div>
-          <div class="flex flex-col items-start gap-2">
-            <span class="hud-label min-h-4 text-faint">For Windows · Installer (64-bit)</span>
-            <a href="/download/" class="text-sm text-muted underline hover:text-ink">All downloads</a>
+      <div class="jd-hero pointer-events-none relative z-40 mx-auto flex w-full max-w-[1280px] flex-1 flex-col items-center justify-center px-6 py-36 md:px-10 md:py-10">
+        <div class="relative flex w-full max-w-2xl flex-col items-center text-center">
+          <div aria-hidden="true" class="absolute" style="inset: -88px -128px; background: radial-gradient(closest-side, color-mix(in srgb, var(--bg) 78%, transparent), transparent)"></div>
+          <h1 data-reveal="true" class="relative font-display font-medium text-ink-strong" style="font-size:clamp(36px,5.5vw,56px);line-height:1.06;letter-spacing:-.03em;max-width:36rem;margin-inline:auto;text-wrap:balance">Uma nova forma de viver de lives</h1>
+          <p data-reveal="true" class="relative text-lg leading-relaxed text-muted" style="margin-top:20px;max-width:36rem">Jogos interativos para o TikTok. Seu público comenta, curte e presenteia. Uma oportunidade de gerar renda sem sair de casa.</p>
+          <div data-reveal="true" class="jd-hero-cta-row pointer-events-auto relative flex w-full justify-center" style="margin-top:32px">
+            <a href="#catalogo" data-cta class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 h-12 px-7 text-[13px]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>Ver Catálogo</a>
           </div>
         </div>
       </div>
-      <p data-reveal="true" class="mt-4 max-w-xl leading-relaxed text-muted"><span class="text-ink">Recommended:</span> Live Studio installs every game below, connects your TikTok LIVE and keeps all eighteen overlays up to date. Each game also has its own page and setup guide. <a href="/studio/" class="text-ink underline decoration-line-strong underline-offset-4 hover:decoration-current">Learn more</a></p>
-      <div class="jd-share">
-  <span>Share</span>
-  <button type="button" data-copy="url" data-copy-msg="Link copied"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5" aria-hidden="true" ><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span>Copy link</span></button>
-  <a href="https://x.com/intent/post?text=Eighteen%20live%20games%20for%20TikTok%20LIVE%20from%20J.%20DablazeX&amp;url=https%3A%2F%2Fjdablazex.com%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on X">X</a>
-  <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fjdablazex.com%2F&amp;title=Eighteen%20live%20games%20for%20TikTok%20LIVE%20from%20J.%20DablazeX" target="_blank" rel="noopener noreferrer" aria-label="Share on Reddit">Reddit</a>
-  <a href="https://bsky.app/intent/compose?text=Eighteen%20live%20games%20for%20TikTok%20LIVE%20from%20J.%20DablazeX%20https%3A%2F%2Fjdablazex.com%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Bluesky">Bluesky</a>
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjdablazex.com%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn">LinkedIn</a>
-</div>
     </div>
-    <nav aria-label="Live Games" data-reveal="true" class="mt-12 flex w-81 flex-wrap justify-center gap-x-3 gap-y-6 sm:w-145 sm:gap-x-5 lg:w-220 xl:mt-0 xl:w-145 xl:shrink-0">
-      <a class="group flex w-18 flex-col items-center gap-2 app-beatx" href="/apps/beatx/" aria-label="BeatX — Rhythm &amp; music"><img src="/assets/images/apps/beatx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">BeatX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-giftx" href="/apps/giftx/" aria-label="GiftX — Gift battles"><img src="/assets/images/apps/giftx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">GiftX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-spinx" href="/apps/spinx/" aria-label="SpinX — Lucky wheel &amp; draws"><img src="/assets/images/apps/spinx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">SpinX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-quizx" href="/apps/quizx/" aria-label="QuizX — Live trivia"><img src="/assets/images/apps/quizx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">QuizX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-battlex" href="/apps/battlex/" aria-label="BattleX — Team battles"><img src="/assets/images/apps/battlex/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">BattleX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-racex" href="/apps/racex/" aria-label="RaceX — Live racing"><img src="/assets/images/apps/racex/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">RaceX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-tapx" href="/apps/tapx/" aria-label="TapX — Tap battles"><img src="/assets/images/apps/tapx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">TapX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-goalx" href="/apps/goalx/" aria-label="GoalX — Goal bars"><img src="/assets/images/apps/goalx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">GoalX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-emojix" href="/apps/emojix/" aria-label="EmojiX — Polls &amp; reactions"><img src="/assets/images/apps/emojix/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">EmojiX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-flipx" href="/apps/flipx/" aria-label="FlipX — Memory &amp; card match"><img src="/assets/images/apps/flipx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">FlipX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-smashx" href="/apps/smashx/" aria-label="SmashX — Arcade smash"><img src="/assets/images/apps/smashx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">SmashX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-duelx" href="/apps/duelx/" aria-label="DuelX — 1v1 duels"><img src="/assets/images/apps/duelx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">DuelX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-luckyx" href="/apps/luckyx/" aria-label="LuckyX — Slots &amp; lucky reels"><img src="/assets/images/apps/luckyx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">LuckyX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-arenax" href="/apps/arenax/" aria-label="ArenaX — Arena survival"><img src="/assets/images/apps/arenax/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">ArenaX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-mazex" href="/apps/mazex/" aria-label="MazeX — Maze runner"><img src="/assets/images/apps/mazex/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">MazeX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-dropx" href="/apps/dropx/" aria-label="DropX — Gift rain"><img src="/assets/images/apps/dropx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">DropX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-wordx" href="/apps/wordx/" aria-label="WordX — Word &amp; guessing"><img src="/assets/images/apps/wordx/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">WordX</span></a>
-          <a class="group flex w-18 flex-col items-center gap-2 app-live-anything" href="/apps/live-anything/" aria-label="Live Anything — Custom live formats"><img src="/assets/images/apps/live-anything/icon.png" alt="" width="256" height="256" loading="eager" decoding="async" class="shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] h-14 w-14 transition-transform duration-300 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20"/><span class="text-xs font-medium text-muted group-hover:text-(--app-ink)">Live Anything</span></a>
-    </nav>
-  </div>
-  </div>
-</section>
-<section id="lineup" data-label="The lineup" class="relative">
-  <span aria-hidden="true" data-draw-rule="true" class="absolute inset-x-0 top-0 h-px origin-left bg-line"></span>
-  <div class="relative mx-auto max-w-[1280px] border-x border-line">
-    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -left-[6px]"></span>
-    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -right-[5px]"></span>
-  <div data-reveal="true" class="jd-eyebrow">
-  <div class="jd-eyebrow-inner">
-    <p class="hud-label text-muted"><span class="text-faint">02</span><span aria-hidden="true" class="mx-2 text-faint">/</span>The lineup</p>
-    <p class="hud-label hidden text-faint sm:block">Pick a game to explore</p>
-  </div>
-</div>
-  <div data-reveal-group="true" class="grid gap-px bg-line sm:grid-cols-2 xl:grid-cols-4">
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-beatx" href="/apps/beatx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">01</span>
-    <p class="hud-label truncate text-faint">Rhythm &amp; music</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/beatx/hero.png" alt="BeatX live preview: a gift-triggered note highway, crowd meter and queued track list in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/beatx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Beat<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">A rhythm game the chat plays with gifts. Every track is a new round.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Live now</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore BeatX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-giftx" href="/apps/giftx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">02</span>
-    <p class="hud-label truncate text-faint">Gift battles</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/giftx/hero.png" alt="GiftX live preview: red and blue teams battling on gift-powered score bars in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/giftx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Gift<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">Gift-triggered battles where the chat picks sides and the meter does the rest.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Live now</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Shares</span>
-        <span class="jd-badge jd-badge-status">Follows</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore GiftX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-spinx" href="/apps/spinx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">03</span>
-    <p class="hud-label truncate text-faint">Lucky wheel &amp; draws</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/spinx/hero.png" alt="SpinX live preview: a colorful prize wheel mid-spin with queued spins in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/spinx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Spin<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">A live lucky wheel that spins on gifts, likes and comments.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Live now</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-status">Shares</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore SpinX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-quizx" href="/apps/quizx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">04</span>
-    <p class="hud-label truncate text-faint">Live trivia</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/quizx/hero.png" alt="QuizX live preview: a trivia question with A/B/C/D answer bars and timer in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/quizx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Quiz<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">Live trivia rounds with chat voting, streaks and a very loud scoreboard.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Live now</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore QuizX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-battlex" href="/apps/battlex/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">05</span>
-    <p class="hud-label truncate text-faint">Team battles</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/battlex/hero.png" alt="BattleX live preview: four-team score bars and a power-play alert in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/battlex/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Battle<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">Team-vs-team showdowns that turn gifts into points and points into bragging rights.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Live now</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Follows</span>
-        <span class="jd-badge jd-badge-status">Shares</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore BattleX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-racex" href="/apps/racex/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">06</span>
-    <p class="hud-label truncate text-faint">Live racing</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/racex/hero.png" alt="RaceX live preview: eight neon runners mid-race with boost bars in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/racex/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Race<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">A lane racer where every gift and like pushes a runner toward the finish.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Beta</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-status">Shares</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore RaceX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-tapx" href="/apps/tapx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">07</span>
-    <p class="hud-label truncate text-faint">Tap battles</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/tapx/hero.png" alt="TapX live preview: huge tap counter, timer ring and top tappers in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/tapx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Tap<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">Fast tap battles with a shared counter, a timer and zero chill.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Live now</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-status">Taps</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore TapX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-goalx" href="/apps/goalx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">08</span>
-    <p class="hud-label truncate text-faint">Goal bars</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/goalx/hero.png" alt="GoalX live preview: three colorful goal bars filling with gifts, likes and follows in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/goalx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Goal<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">Fillable goal bars for gifts, likes and follows. Set it, share it, hit it.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Live now</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-status">Follows</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore GoalX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-emojix" href="/apps/emojix/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">09</span>
-    <p class="hud-label truncate text-faint">Polls &amp; reactions</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/emojix/hero.png" alt="EmojiX live preview: an emoji poll with live percentage bars and reaction bursts in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/emojix/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Emoji<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">Polls and reaction battles. The chat votes with emojis, the screen reacts live.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Live now</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore EmojiX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-flipx" href="/apps/flipx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">10</span>
-    <p class="hud-label truncate text-faint">Memory &amp; card match</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/flipx/hero.png" alt="FlipX live preview: a memory card board with flipped pairs and chat calls in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/flipx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Flip<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">A memory card match where the chat flips cards on comments and gifts.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Beta</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Shares</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore FlipX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-smashx" href="/apps/smashx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">11</span>
-    <p class="hud-label truncate text-faint">Arcade smash</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/smashx/hero.png" alt="SmashX live preview: arcade targets popping up with combo counter and hammer in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/smashx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Smash<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">Whack-a-mole arcade chaos with combos, hammers and bonus rounds.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Beta</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-status">Taps</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore SmashX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-duelx" href="/apps/duelx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">12</span>
-    <p class="hud-label truncate text-faint">1v1 duels</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/duelx/hero.png" alt="DuelX live preview: two duelists facing off with round timer and attack feed in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/duelx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Duel<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">1v1 duels with timed rounds, queued challengers and a live winner banner.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">New</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-status">Shares</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore DuelX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-luckyx" href="/apps/luckyx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">13</span>
-    <p class="hud-label truncate text-faint">Slots &amp; lucky reels</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/luckyx/hero.png" alt="LuckyX live preview: three-reel slot machine mid-spin with jackpot counter in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/luckyx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Lucky<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">A slot-machine style reel game with gift spins, jackpots and bonus picks.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Beta</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore LuckyX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-arenax" href="/apps/arenax/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">14</span>
-    <p class="hud-label truncate text-faint">Arena survival</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/arenax/hero.png" alt="ArenaX live preview: avatars battling inside a shrinking circle with hazard zones in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/arenax/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Arena<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">A shrinking arena survival game. Last player standing takes the crown.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">New</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore ArenaX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-mazex" href="/apps/mazex/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">15</span>
-    <p class="hud-label truncate text-faint">Maze runner</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/mazex/hero.png" alt="MazeX live preview: a neon maze with a runner, path choices and a timer in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/mazex/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Maze<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">Guide a runner through mazes by choosing paths with comments and gifts.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">New</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Shares</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore MazeX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-dropx" href="/apps/dropx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">16</span>
-    <p class="hud-label truncate text-faint">Gift rain</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/dropx/hero.png" alt="DropX live preview: raining gift drops and hearts with streak counter in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/dropx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Drop<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">A gift rain mini-game. Catch falling drops to build streaks and unlock perks.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Beta</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-status">Follows</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore DropX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-wordx" href="/apps/wordx/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">17</span>
-    <p class="hud-label truncate text-faint">Word &amp; guessing</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/wordx/hero.png" alt="WordX live preview: letter tiles, clue card and guess feed in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/wordx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Word<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
-    <p class="mt-3 leading-relaxed text-muted">Hangman-style word guessing where the chat suggests letters and steals the round.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">Beta</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore WordX<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <a data-reveal="true" class="group relative flex h-full flex-col bg-bg app-live-anything" href="/apps/live-anything/">
-  <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 bg-(--app) transition-transform duration-300 group-hover:scale-x-100"></span>
-  <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
-    <span class="hud-label bg-(--app) px-2 py-1 font-bold text-black">18</span>
-    <p class="hud-label truncate text-faint">Custom live formats</p>
-  </div>
-  <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
-    <img src="/assets/images/apps/live-anything/hero.png" alt="Live Anything live preview: a custom game flow wired with gifts, comments and timers in Live Studio" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
-  </div>
-  <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
-    <img src="/assets/images/apps/live-anything/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
-    <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong"><span class="text-(--app-ink,var(--accent-ink))">Live</span> Anything</span></h3>
-    <p class="mt-3 leading-relaxed text-muted">Bring your own format. We wire the triggers, overlays and rules with you.</p>
-    <div class="mt-6 flex flex-wrap gap-1.5">
-      <span class="jd-badge jd-badge-status">New</span>
-        <span class="jd-badge jd-badge-status">Gifts</span>
-        <span class="jd-badge jd-badge-status">Likes</span>
-        <span class="jd-badge jd-badge-status">Comments</span>
-        <span class="jd-badge jd-badge-status">Shares</span>
-        <span class="jd-badge jd-badge-plain">Web · OBS</span>
-    </div>
-    <span class="hud-label mt-auto flex items-center gap-1.5 pt-6 text-muted group-hover:text-ink">Explore Live Anything<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" ><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-  </div>
-</a>
-    <div data-reveal="true" class="flex flex-col gap-8 bg-bg p-6 sm:col-span-2 md:flex-row md:items-end md:justify-between md:p-8 xl:flex-col xl:items-start">
-      <div>
-        <p class="hud-label text-faint">Next up</p>
-        <h3 class="mt-4 font-display text-3xl font-medium leading-[1.05] tracking-[-0.03em] text-ink-strong">More games <span class="text-(--app-ink,var(--accent-ink))">on the way</span>.</h3>
-        <p class="mt-3 max-w-xl leading-relaxed text-muted">Tell us what to build next, test early builds and follow development with the team in the J. DablazeX Discord.</p>
+  </section>
+
+  <section id="catalogo" class="relative">
+    <span aria-hidden="true" data-draw-rule="true" class="absolute inset-x-0 top-0 h-px origin-left bg-line"></span>
+    <div class="relative mx-auto max-w-[1280px] border-x border-line">
+      <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -left-[6px]"></span>
+      <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -right-[5px]"></span>
+      <div class="jd-eyebrow">
+        <div class="jd-eyebrow-inner">
+          <p class="hud-label text-muted"><span class="text-faint">01</span><span aria-hidden="true" class="mx-2 text-faint">/</span>Catálogo</p>
+          <p class="hud-label hidden text-faint sm:block">Dezoito jogos · TikTok LIVE</p>
+        </div>
       </div>
-      <a href="https://discord.gg/jdablazex" target="_blank" rel="noopener noreferrer" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 h-12 px-6 text-[11px] mt-auto shrink-0 self-start md:mt-0 md:self-auto xl:mt-auto xl:self-start" data-cta><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path></svg>Join Discord</a>
+      <div class="px-6 py-14 md:px-10 md:py-16">
+        <h2 data-reveal="true" class="font-display font-medium text-ink-strong" style="font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.03em">Dezoito jogos. <span class="whitespace-nowrap">Uma <span class="text-(--app-ink,var(--accent-ink))">live</span>.</span></h2>
+        <p data-reveal="true" class="text-lg leading-relaxed text-muted" style="margin-top:16px;max-width:34rem">Escolha um jogo para a sua próxima transmissão.</p>
+      </div>
+      <div class="grid gap-px bg-line sm:grid-cols-2 xl:grid-cols-4" style="border-top:1px solid var(--line)">
+        <article data-reveal="true" style="--rd:0ms" class="group relative flex h-full flex-col bg-bg app-beatx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">01</span>
+      <p class="hud-label truncate text-faint">Ritmo & música</p>
     </div>
-  </div>
-  </div>
-</section>
-<section id="principles" data-label="Principles" class="relative  z-[2]">
-  <span aria-hidden="true" data-draw-rule="true" class="absolute inset-x-0 top-0 h-px origin-left bg-line"></span>
-  <div class="relative mx-auto max-w-[1280px] border-x border-line">
-    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -left-[6px]"></span>
-    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -right-[5px]"></span>
-  <div data-reveal="true" class="jd-eyebrow">
-  <div class="jd-eyebrow-inner">
-    <p class="hud-label text-muted"><span class="text-faint">03</span><span aria-hidden="true" class="mx-2 text-faint">/</span>Principles</p>
-    <p class="hud-label hidden text-faint sm:block">Shared by every game</p>
-  </div>
-</div>
-  <div class="px-6 py-14 md:px-10 md:py-20">
-    <h2 data-reveal="true" class="max-w-3xl font-display text-4xl font-medium leading-[1.02] tracking-[-0.035em] text-ink-strong sm:text-5xl md:text-6xl">Built the <span class="text-(--app-ink,var(--accent-ink))">easy</span> way.</h2>
-    <p data-reveal="true" class="mt-5 max-w-xl text-lg leading-relaxed text-muted">Every live game follows the same rules: fast to set up, friendly to your account and ready to run from the first gift to the last like.</p>
-  </div>
-  <ol data-reveal-group="true" class="jd-principles-grid">
-    <li data-reveal="true" class="bg-bg p-6 md:p-8">
-    <div class="flex items-center justify-between gap-4">
-      <span class="jd-cell-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true" ><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>
-      <p class="hud-label text-faint">01</p>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/beatx/hero.png" alt="BeatX — Ritmo & música" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
     </div>
-    <h3 class="mt-6 font-display text-2xl font-medium tracking-[-0.02em] text-ink-strong">Plays on the LIVE you already have</h3>
-    <p class="mt-2 leading-relaxed text-muted">Connect your TikTok account once in Live Studio. No streaming keys, no extra browser tabs and no OBS plugin to babysit.</p>
-  </li>
-    <li data-reveal="true" class="bg-bg p-6 md:p-8">
-    <div class="flex items-center justify-between gap-4">
-      <span class="jd-cell-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true" ><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M2 17h2"/><path d="M20 17h2"/><path d="M2 7h2"/><path d="M20 7h2"/><path d="M7 2v2"/><path d="M17 2v2"/><path d="M7 20v2"/><path d="M17 20v2"/></svg></span>
-      <p class="hud-label text-faint">02</p>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/beatx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Beat<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Bata no ritmo da live e segure o combo: taps no beat valem pontos e multiplicadores.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
     </div>
-    <h3 class="mt-6 font-display text-2xl font-medium tracking-[-0.02em] text-ink-strong">One control room for every game</h3>
-    <p class="mt-2 leading-relaxed text-muted">Live Studio listens for gifts, likes, comments and follows, then routes each trigger to whichever game is on screen.</p>
-  </li>
-    <li data-reveal="true" class="bg-bg p-6 md:p-8">
-    <div class="flex items-center justify-between gap-4">
-      <span class="jd-cell-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true" ><rect width="20" height="16" x="2" y="4" rx="2"/><path d="M6 8h.01"/><path d="M10 8h.01"/><path d="M14 8h.01"/><path d="M18 8h.01"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/><path d="M7 16h10"/></svg></span>
-      <p class="hud-label text-faint">03</p>
+  </article><article data-reveal="true" style="--rd:70ms" class="group relative flex h-full flex-col bg-bg app-giftx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">02</span>
+      <p class="hud-label truncate text-faint">Presentes & efeitos</p>
     </div>
-    <h3 class="mt-6 font-display text-2xl font-medium tracking-[-0.02em] text-ink-strong">Set up in minutes</h3>
-    <p class="mt-2 leading-relaxed text-muted">Pick a game, map a few triggers, drop the overlay into OBS or TikTok Live Studio and go live the same night.</p>
-  </li>
-    <li data-reveal="true" class="bg-bg p-6 md:p-8">
-    <div class="flex items-center justify-between gap-4">
-      <span class="jd-cell-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true" ><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
-      <p class="hud-label text-faint">04</p>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/giftx/hero.png" alt="GiftX — Presentes & efeitos" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
     </div>
-    <h3 class="mt-6 font-display text-2xl font-medium tracking-[-0.02em] text-ink-strong">Overlays that fit your scene</h3>
-    <p class="mt-2 leading-relaxed text-muted">Transparent, browser-source-ready overlays at 1080p, with a theme color and layout for every game in the lineup.</p>
-  </li>
-    <li data-reveal="true" class="bg-bg p-6 md:p-8">
-    <div class="flex items-center justify-between gap-4">
-      <span class="jd-cell-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true" ><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
-      <p class="hud-label text-faint">05</p>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/giftx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Gift<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Cada presente dispara um efeito na tela e soma pontos para quem presenteou.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
     </div>
-    <h3 class="mt-6 font-display text-2xl font-medium tracking-[-0.02em] text-ink-strong">Built to run all night</h3>
-    <p class="mt-2 leading-relaxed text-muted">A lightweight engine with automatic reconnects and local saves, so a three-hour stream never turns into a crash report.</p>
-  </li>
-    <li data-reveal="true" class="bg-bg p-6 md:p-8">
-    <div class="flex items-center justify-between gap-4">
-      <span class="jd-cell-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true" ><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
-      <p class="hud-label text-faint">06</p>
+  </article><article data-reveal="true" style="--rd:140ms" class="group relative flex h-full flex-col bg-bg app-spinx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#101014">03</span>
+      <p class="hud-label truncate text-faint">Roleta da sorte</p>
     </div>
-    <h3 class="mt-6 font-display text-2xl font-medium tracking-[-0.02em] text-ink-strong">Free to start, fair to scale</h3>
-    <p class="mt-2 leading-relaxed text-muted">Every game is free to play with your community. Upgrade only when you need more live event credits, extra games or agency seats.</p>
-  </li>
-  </ol>
-  </div>
-</section>
-<section id="studio" data-label="Live Studio" class="relative">
-  <span aria-hidden="true" data-draw-rule="true" class="absolute inset-x-0 top-0 h-px origin-left bg-line"></span>
-  <div class="relative mx-auto max-w-[1280px] border-x border-line">
-    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -left-[6px]"></span>
-    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -right-[5px]"></span>
-  <div data-reveal="true" class="jd-eyebrow">
-  <div class="jd-eyebrow-inner">
-    <p class="hud-label text-muted"><span class="text-faint">04</span><span aria-hidden="true" class="mx-2 text-faint">/</span>Live Studio</p>
-    <p class="hud-label hidden text-faint sm:block">Your control room</p>
-  </div>
-</div>
-  <div class="flex flex-col items-center bg-bg-sunken px-6 py-16 text-center md:px-10 md:py-24">
-    <p data-reveal="true" class="hud-label text-accent-ink">Also from J. DablazeX</p>
-    <h2 data-reveal="true" class="mt-6 max-w-3xl text-balance font-display text-4xl font-medium leading-[1.02] tracking-[-0.035em] text-ink-strong sm:text-5xl md:text-6xl">The control room for <span class="font-serif italic font-normal">interactive games</span> live on TikTok.</h2>
-    <p data-reveal="true" class="mt-5 max-w-xl text-lg leading-relaxed text-muted">Live Studio connects to your TikTok LIVE, watches for gifts, likes, comments and follows, and fires the right trigger into whichever game you have on screen. One small desktop app, eighteen games, zero wiring.</p>
-    <div data-reveal="true" class="mt-8 flex flex-wrap items-center justify-center gap-3">
-      <a href="/studio/" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 h-12 px-6 text-[11px]" data-cta>Explore the studio</a>
-      <a href="/download/" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap transition-colors duration-150 invert-block border border-line-strong bg-bg text-ink hover:border-transparent h-12 px-6 text-[11px]" data-cta>Launch Live Studio</a>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/spinx/hero.png" alt="SpinX — Roleta da sorte" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
     </div>
-  </div>
-  </div>
-</section>
-<section id="start" data-label="Get started" class="relative">
-  <span aria-hidden="true" data-draw-rule="true" class="absolute inset-x-0 top-0 h-px origin-left bg-line"></span>
-  <div class="relative mx-auto max-w-[1280px] border-x border-line">
-    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -left-[6px]"></span>
-    <span aria-hidden="true" data-draw-tick="true" class="tick tick-half z-[31] -top-[5px] -right-[5px]"></span>
-  <div class="flex flex-col items-center px-6 py-20 text-center md:py-28">
-    <p class="hud-label text-faint">Free to start · Windows</p>
-    <h2 data-reveal="true" class="mt-6 max-w-4xl font-display text-5xl font-medium leading-[0.98] tracking-[-0.04em] text-ink-strong sm:text-6xl md:text-7xl">Build it <span class="text-(--app-ink,var(--accent-ink))">with us</span>.</h2>
-    <p class="mt-6 max-w-xl text-lg leading-relaxed text-muted">Early builds, new game drops, roadmaps and the people behind J. DablazeX all live in the Discord. Bring your ideas and host the next big night.</p>
-    <div class="mt-10 flex flex-wrap items-center justify-center gap-3"><a href="https://discord.gg/jdablazex" target="_blank" rel="noopener noreferrer" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 h-12 px-6 text-[11px]" data-cta><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-4 w-4"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path></svg>Join the Discord</a><a href="/download/" class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap transition-colors duration-150 invert-block border border-line-strong bg-bg text-ink hover:border-transparent h-12 px-6 text-[11px]" data-cta>Download Live Studio</a></div>
-  </div>
-  </div>
-</section>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/spinx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Spin<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">A roleta gira com os comentários e decide prêmios, desafios e reviravoltas.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:210ms" class="group relative flex h-full flex-col bg-bg app-quizx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">04</span>
+      <p class="hud-label truncate text-faint">Quiz da live</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/quizx/hero.png" alt="QuizX — Quiz da live" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/quizx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Quiz<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Perguntas para o chat responder digitando 1, 2, 3 ou 4. Placar e ranking ao vivo.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:0ms" class="group relative flex h-full flex-col bg-bg app-battlex">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">05</span>
+      <p class="hud-label truncate text-faint">Duelo de times</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/battlex/hero.png" alt="BattleX — Duelo de times" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/battlex/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Battle<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Times A e B disputam ponto a ponto com curtidas, comentários e presentes.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:70ms" class="group relative flex h-full flex-col bg-bg app-racex">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#101014">06</span>
+      <p class="hud-label truncate text-faint">Corrida dos comentários</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/racex/hero.png" alt="RaceX — Corrida dos comentários" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/racex/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Race<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Cada comentário empurra um corredor. Quem cruza a linha primeiro vence.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:140ms" class="group relative flex h-full flex-col bg-bg app-tapx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">07</span>
+      <p class="hud-label truncate text-faint">Toque rápido</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/tapx/hero.png" alt="TapX — Toque rápido" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/tapx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Tap<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Mini-duelos de reflexo: toque mais rápido que o rival e leve a rodada.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:210ms" class="group relative flex h-full flex-col bg-bg app-goalx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">08</span>
+      <p class="hud-label truncate text-faint">Futebol da live</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/goalx/hero.png" alt="GoalX — Futebol da live" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/goalx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Goal<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Chute a gol com toque ou presente. O goleiro é o chat inteiro.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:0ms" class="group relative flex h-full flex-col bg-bg app-emojix">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#101014">09</span>
+      <p class="hud-label truncate text-faint">Adivinha o emoji</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/emojix/hero.png" alt="EmojiX — Adivinha o emoji" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/emojix/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Emoji<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Sequências de emojis viram desafios para o chat decifrar antes do tempo acabar.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:70ms" class="group relative flex h-full flex-col bg-bg app-flipx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">10</span>
+      <p class="hud-label truncate text-faint">Jogo da memória</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/flipx/hero.png" alt="FlipX — Jogo da memória" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/flipx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Flip<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Cartas viram com os palpites do chat. Encontre os pares e monte sua sequência.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:140ms" class="group relative flex h-full flex-col bg-bg app-smashx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">11</span>
+      <p class="hud-label truncate text-faint">Quebra-blocos</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/smashx/hero.png" alt="SmashX — Quebra-blocos" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/smashx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Smash<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Presentes destroem blocos, liberam power-ups e abrem o próximo nível.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:210ms" class="group relative flex h-full flex-col bg-bg app-duelx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">12</span>
+      <p class="hud-label truncate text-faint">Duelo 1x1</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/duelx/hero.png" alt="DuelX — Duelo 1x1" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/duelx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Duel<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Dois duelistas, tela dividida e uma disputa direta decidida pelo público.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:0ms" class="group relative flex h-full flex-col bg-bg app-luckyx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">13</span>
+      <p class="hud-label truncate text-faint">Sorteios ao vivo</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/luckyx/hero.png" alt="LuckyX — Sorteios ao vivo" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/luckyx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Lucky<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Sorteio transparente entre quem comentou, com animação e resultado na tela.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:70ms" class="group relative flex h-full flex-col bg-bg app-arenax">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">14</span>
+      <p class="hud-label truncate text-faint">Arena de curtidas</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/arenax/hero.png" alt="ArenaX — Arena de curtidas" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/arenax/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Arena<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Curtidas enchem a energia da arena e liberam bônus e reviravoltas.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:140ms" class="group relative flex h-full flex-col bg-bg app-mazex">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#101014">15</span>
+      <p class="hud-label truncate text-faint">Labirinto ao vivo</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/mazex/hero.png" alt="MazeX — Labirinto ao vivo" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/mazex/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Maze<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">O chat guia o personagem comentando as direções, sala por sala.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:210ms" class="group relative flex h-full flex-col bg-bg app-dropx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#101014">16</span>
+      <p class="hud-label truncate text-faint">Queda premiada</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/dropx/hero.png" alt="DropX — Queda premiada" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/dropx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Drop<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Peças caem e se acumulam. Presentes mudam a gravidade e salvam a partida.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:0ms" class="group relative flex h-full flex-col bg-bg app-wordx">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">17</span>
+      <p class="hud-label truncate text-faint">Palavra secreta</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/wordx/hero.png" alt="WordX — Palavra secreta" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/wordx/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em] text-ink-strong">Word<span class="text-(--app-ink,var(--accent-ink))">X</span></span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Letras são reveladas a cada palpite. Descubra a palavra antes de acabar.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article><article data-reveal="true" style="--rd:70ms" class="group relative flex h-full flex-col bg-bg app-live-anything">
+    <span aria-hidden="true" class="absolute inset-x-0 top-0 z-10 h-0.5 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100" style="background:var(--app)"></span>
+    <div class="flex items-center justify-between gap-4 border-b border-line px-6 py-3">
+      <span class="hud-label px-2 py-1 font-bold" style="background:var(--app);color:#fff">18</span>
+      <p class="hud-label truncate text-faint">Crie seu jogo</p>
+    </div>
+    <div class="relative aspect-[16/10] overflow-hidden border-b border-line bg-bg-sunken">
+      <img src="/assets/images/apps/live-anything/hero.png" alt="Live Anything — Crie seu jogo" loading="lazy" decoding="async" class="jd-lineup-img h-full w-full object-cover"/>
+    </div>
+    <div class="flex flex-1 flex-col px-6 pb-6 md:px-8 md:pb-8">
+      <img src="/assets/images/apps/live-anything/icon.png" alt="" width="256" height="256" loading="lazy" decoding="async" class="relative -mt-9 h-18 w-18 shrink-0 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] transition-transform duration-300 ease-out group-hover:-translate-y-1"/>
+      <h3 class="mt-4 leading-none"><span class="font-display text-3xl font-medium tracking-[-0.03em]" style="color:var(--app-ink,var(--accent-ink))">Live Anything</span></h3>
+      <p class="mt-3 leading-relaxed text-muted">Monte regras, efeitos e desafios do seu jeito para a sua live.</p>
+      <div class="mt-6 flex flex-wrap gap-1.5"><span class="jd-badge jd-badge-status">TikTok LIVE</span></div>
+    </div>
+  </article>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="border-t border-line">
-  <div class="mx-auto max-w-[1280px] border-x border-line">
-    <div class="grid gap-px bg-line md:grid-cols-4 lg:grid-cols-[2fr_1fr_1fr_1fr_1fr]">
-      <div class="bg-bg p-6 md:col-span-4 md:p-10 lg:col-span-1">
-        <div class="jd-foot-lock"><img src="/assets/logo/jd-tile-256.png" alt="" width="26" height="26"/><b>J. DablazeX</b></div>
-        <p class="mt-4 max-w-xs leading-relaxed text-muted">Interactive games for TikTok LIVE. Eighteen live games and one desktop control room, built for creators who go live every night.</p>
-        <a href="mailto:hello@jdablazex.com" class="hud-label mt-6 inline-block text-faint hover:text-ink">hello@jdablazex.com</a>
+<footer class="border-t border-line" style="background:var(--bg)">
+  <div style="max-width:1280px;margin-inline:auto;border-inline:1px solid var(--line)" class="relative">
+    <div class="jd-foot-grid">
+      <div>
+        <div class="jd-foot-lock"><img src="/assets/logo/jd-monogram.png" alt=""/><b>J. DablazeX</b></div>
+        <p style="margin-top:16px;max-width:320px;color:var(--muted);line-height:1.6">Jogos interativos para o TikTok. Seu público comenta, curte e presenteia.</p>
+        <a class="jd-link-u" href="mailto:contato@jdablazex.com.br" style="display:inline-block;margin-top:14px">contato@jdablazex.com.br</a>
       </div>
-      <nav aria-label="Live Studio" class="bg-bg p-6 md:p-8">
-        <p class="hud-label text-faint">Live Studio</p>
-        <ul class="mt-4 flex flex-col gap-2.5">
-          <li><a class="text-muted hover:text-ink" href="/studio/">Overview</a></li>
-          <li><a class="text-muted hover:text-ink" href="/download/">Download</a></li>
-          <li><a class="text-muted hover:text-ink" href="/pricing/">Pricing</a></li>
-          <li><a class="text-muted hover:text-ink" href="/tutorials/">Tutorials</a></li>
-          <li><a class="text-muted hover:text-ink" href="/wiki/">Wiki</a></li>
-        </ul>
+      <nav aria-label="Navegação">
+        <p class="hud-label" style="color:var(--faint)">Navegação</p>
+        <a href="#inicio">Início</a>
+        <a href="#catalogo">Catálogo</a>
       </nav>
-      <nav aria-label="Live Games" class="bg-bg p-6 md:p-8">
-        <p class="hud-label text-faint">Live Games</p>
-        <ul class="mt-4 flex flex-col gap-2.5">
-          <li><a class="text-muted hover:text-ink" href="/apps/">All Live Games</a></li>
-          <li><a class="text-muted hover:text-ink" href="/apps/beatx/">BeatX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/giftx/">GiftX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/spinx/">SpinX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/quizx/">QuizX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/battlex/">BattleX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/racex/">RaceX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/tapx/">TapX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/goalx/">GoalX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/emojix/">EmojiX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/flipx/">FlipX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/smashx/">SmashX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/duelx/">DuelX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/luckyx/">LuckyX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/arenax/">ArenaX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/mazex/">MazeX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/dropx/">DropX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/wordx/">WordX</a></li>
-            <li><a class="text-muted hover:text-ink" href="/apps/live-anything/">Live Anything</a></li>
-        </ul>
-      </nav>
-      <nav aria-label="Resources" class="bg-bg p-6 md:p-8">
-        <p class="hud-label text-faint">Resources</p>
-        <ul class="mt-4 flex flex-col gap-2.5">
-          <li><a class="text-muted hover:text-ink" href="/tutorials/">Tutorials</a></li>
-          <li><a class="text-muted hover:text-ink" href="/news/">News</a></li>
-          <li><a class="text-muted hover:text-ink" href="/faq/">FAQ</a></li>
-          <li><a class="text-muted hover:text-ink" href="/press-kit/">Press Kit</a></li>
-          <li><a class="text-muted hover:text-ink" href="/support/">Support</a></li>
-          <li><a class="text-muted hover:text-ink" href="/wiki/">Wiki</a></li>
-        </ul>
-      </nav>
-      <nav aria-label="Community" class="bg-bg p-6 md:p-8">
-        <p class="hud-label text-faint">Community</p>
-        <ul class="mt-4 flex flex-col gap-2.5">
-          <li><a href="https://discord.gg/jdablazex" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink">Discord</a></li>
-          <li><a href="https://github.com/jdablazex" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink">GitHub</a></li>
-          <li><a href="https://www.youtube.com/@jdablazex" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink">YouTube</a></li>
-          <li><a href="https://www.instagram.com/jdablazex" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink">Instagram</a></li>
-          <li><a href="https://www.tiktok.com/@jdablazex" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink">TikTok</a></li>
-        </ul>
+      <nav aria-label="Contato">
+        <p class="hud-label" style="color:var(--faint)">Contato</p>
+        <a href="mailto:contato@jdablazex.com.br">contato@jdablazex.com.br</a>
       </nav>
     </div>
     <div class="jd-foot-base">
-      <p class="hud-label text-faint">© 2026 J. DablazeX</p>
-      <p class="hud-label text-faint">Free live games, built to play</p>
+      <p class="hud-label" style="color:var(--faint)">© 2026 J. DablazeX</p>
+      <p class="hud-label" style="color:var(--faint)">Feito para lives no TikTok</p>
     </div>
   </div>
 </footer>
-<div class="jd-edgeblur" data-edgeblur aria-hidden="true"><div class="top"></div><div class="bottom"></div></div>
-<div class="jd-rail" data-rail role="scrollbar" aria-controls="main" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Page scroll">
-  <div class="jd-rail-fade"></div>
-  <div class="jd-rail-ticks" data-rail-ticks></div>
-  <div class="jd-rail-band" data-rail-band aria-hidden="true"><div class="fill"></div><div class="edge t"></div><div class="edge b"></div><div class="ghost"></div></div>
-  <div class="jd-needle" data-needle aria-hidden="true"><span class="jd-needle-readout" data-needle-readout>0%</span></div>
-</div>
-<nav class="jd-labels" data-labels aria-label="Page sections"></nav>
-<div class="jd-copy-toast" data-toast role="status" aria-live="polite"></div>
 <script src="/assets/js/site.js" defer></script>
 </body>
 </html>

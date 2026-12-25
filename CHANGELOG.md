@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Site reduced to a single page: hero presentation, games catalog and footer; in-page anchor navigation only
+- Larger top-menu type and buttons; hero keeps a single catalog CTA
+- Repository pages, folders and metadata standardized in English
+
+### Removed
+
+- All sub-pages and per-game pages; legacy URLs redirect to `/`
+- Pricing, downloads, guides, support, studio, news, wiki, FAQ and press-kit routes
+- TikTok outbound links, right rail ruler, section labels and purchase modal
+
 ### Planned
 
 - Real checkout integration for plans and credit packs

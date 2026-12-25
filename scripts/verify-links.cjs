@@ -77,7 +77,7 @@ for (const file of files) {
   /* metadata */
   if (!/<title>[^<]+<\/title>/.test(html)) issues.push(`${name}: missing <title>`);
   if (!/<meta name="description" content="[^"]+"/.test(html)) issues.push(`${name}: missing meta description`);
-  if (!/<link rel="canonical" href="https:\/\/jdablazex\.com\//.test(html)) issues.push(`${name}: missing canonical`);
+  if (!/<link rel="canonical" href="https:\/\/jdablazex\.pages\.dev\//.test(html)) issues.push(`${name}: missing canonical`);
   if (!html.includes('assets/js/site.js')) issues.push(`${name}: missing site.js`);
   if (!html.includes('jdablazex.css') || !html.includes('design-system.css')) issues.push(`${name}: missing stylesheet`);
   if (!html.includes('jd-theme')) issues.push(`${name}: missing theme bootstrap`);

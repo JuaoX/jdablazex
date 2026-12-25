@@ -36,4 +36,4 @@ Each game has its own accent defined as `.app-<slug>` in `assets/css/jdablazex.c
 
 ## Rules
 
-Never stretch, recolor, rotate or add effects to the marks. Keep clear space around the logo equal to at least half the tile height. The full press kit lives at `/press-kit/` on the site.
+Never stretch, recolor, rotate or add effects to the marks. Keep clear space around the logo equal to at least half the tile height.

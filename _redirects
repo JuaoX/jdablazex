@@ -1,38 +1,28 @@
-# Cloudflare Pages redirects for J. DablazeX
-# Legacy Portuguese URLs -> English routes
-/jogos.html /apps/ 301
-/jogos/* /apps/ 301
-/precos.html /pricing/ 301
-/baixar.html /download/ 301
-/guias.html /tutorials/ 301
-/suporte.html /support/ 301
-
-# Legacy flat URLs -> new directory routes
-/games.html /apps/ 301
-/games /apps/ 301
-/live.html /studio/ 301
-/pricing.html /pricing/ 301
-/download.html /download/ 301
-/guides.html /tutorials/ 301
-/support.html /support/ 301
-
-# Legacy game pages -> new game pages (specific rules first)
-/games/beatx.html /apps/beatx/ 301
-/games/giftx.html /apps/giftx/ 301
-/games/spinx.html /apps/spinx/ 301
-/games/quizx.html /apps/quizx/ 301
-/games/battlex.html /apps/battlex/ 301
-/games/racex.html /apps/racex/ 301
-/games/tapx.html /apps/tapx/ 301
-/games/goalx.html /apps/goalx/ 301
-/games/emojix.html /apps/emojix/ 301
-/games/flipx.html /apps/flipx/ 301
-/games/smashx.html /apps/smashx/ 301
-/games/duelx.html /apps/duelx/ 301
-/games/luckyx.html /apps/luckyx/ 301
-/games/arenax.html /apps/arenax/ 301
-/games/mazex.html /apps/mazex/ 301
-/games/dropx.html /apps/dropx/ 301
-/games/wordx.html /apps/wordx/ 301
-/games/live-anything.html /apps/live-anything/ 301
-/games/:slug /apps/:slug/ 301
+# Single-page site: legacy routes redirect to the home page
+/apps/*            / 301
+/apps              / 301
+/download/*        / 301
+/download          / 301
+/faq/*             / 301
+/faq               / 301
+/news/*            / 301
+/news              / 301
+/press-kit/*       / 301
+/press-kit         / 301
+/pricing/*         / 301
+/pricing           / 301
+/studio/*          / 301
+/studio            / 301
+/support/*         / 301
+/support           / 301
+/tutorials/*       / 301
+/tutorials         / 301
+/wiki/*            / 301
+/wiki              / 301
+/jogos.html        / 301
+/jogos/*           / 301
+/games.html        / 301
+/precos.html       / 301
+/baixar.html       / 301
+/guias.html        / 301
+/suporte.html      / 301

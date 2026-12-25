@@ -28,22 +28,11 @@ jobs:
       - name: Check required files exist
         run: |
           test -f index.html
-          test -f 404.html
           test -f robots.txt
           test -f sitemap.xml
           test -f site.webmanifest
           test -f _redirects
           test -f _headers
-          test -f apps/index.html
-          test -f studio/index.html
-          test -f pricing/index.html
-          test -f download/index.html
-          test -f support/index.html
-          test -f tutorials/index.html
-          test -f faq/index.html
-          test -f news/index.html
-          test -f press-kit/index.html
-          test -f wiki/index.html
           test -f assets/logo/jd-navbar-mark.png
           test -f assets/logo/jd-navbar-word.png
           test -f assets/logo/jd-tile-512.png
@@ -51,6 +40,7 @@ jobs:
           test -f assets/css/design-system.css
           test -f assets/css/jdablazex.css
           for slug in beatx giftx spinx quizx battlex racex tapx goalx emojix flipx smashx duelx luckyx arenax mazex dropx wordx live-anything; do
-            test -f "apps/$slug/index.html"
+            test -f "assets/images/apps/$slug/hero.png"
+            test -f "assets/images/apps/$slug/icon.png"
           done
           echo "All required files present."
