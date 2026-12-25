@@ -82,7 +82,7 @@ const html = `<!DOCTYPE html>
 <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png"/>
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="stylesheet" href="/assets/css/design-system.css"/>
-<link rel="stylesheet" href="/assets/css/jdablazex.css?v=4"/>
+<link rel="stylesheet" href="/assets/css/jdablazex.css?v=5"/>
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('jd-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.setAttribute('data-rm','');}catch(e){}</script>
 </head>
 <body>
@@ -97,7 +97,7 @@ const html = `<!DOCTYPE html>
       <nav aria-label="Menu principal" class="hidden min-w-0 items-stretch lg:flex">
         <ul class="flex h-full flex-wrap items-stretch">
           <li class="flex items-stretch"><a href="#inicio" class="group flex h-full items-center px-3 hud-label whitespace-nowrap text-ink" aria-current="page"><span class="flex items-center gap-1.5 px-2 py-1 bg-invert-bg text-invert-fg">Início</span></a></li>
-          <li class="flex items-stretch"><a href="#catalogo" class="group flex h-full items-center px-3 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-2 py-1 group-hover:bg-invert-bg group-hover:text-invert-fg">Catálogo</span></a></li>
+          <li class="flex items-stretch"><a href="#catalogo" class="group flex h-full items-center px-3 hud-label whitespace-nowrap text-muted hover:text-ink"><span class="flex items-center gap-1.5 px-2 py-1 group-hover:bg-invert-bg group-hover:text-invert-fg">Catálogo de Jogos</span></a></li>
         </ul>
       </nav>
     </div>
@@ -117,7 +117,7 @@ const html = `<!DOCTYPE html>
   <div id="mobile-nav" hidden>
     <div class="mnav-inner">
       <a class="mnav-row is-active" href="#inicio"><span>Início</span></a>
-      <a class="mnav-row" href="#catalogo"><span>Catálogo</span></a>
+      <a class="mnav-row" href="#catalogo"><span>Catálogo de Jogos</span></a>
       <a class="mnav-launch" href="#catalogo">Ver Jogos</a>
     </div>
   </div>
@@ -136,7 +136,7 @@ const html = `<!DOCTYPE html>
           <h1 data-reveal="true" class="relative font-display font-medium text-ink-strong" style="font-size:clamp(36px,5.5vw,56px);line-height:1.06;letter-spacing:-.03em;max-width:36rem;margin-inline:auto;text-wrap:balance">Uma nova forma de viver de lives</h1>
           <p data-reveal="true" class="relative text-lg leading-relaxed text-muted" style="margin-top:20px;max-width:36rem">Jogos interativos para o TikTok. Seu público comenta, curte e presenteia. Uma oportunidade de gerar renda sem sair de casa.</p>
           <div data-reveal="true" class="jd-hero-cta-row pointer-events-auto relative flex w-full justify-center" style="margin-top:32px">
-            <a href="#catalogo" data-cta class="inline-flex w-fit items-center justify-center gap-2 rounded-none font-mono font-bold uppercase tracking-[0.12em] whitespace-nowrap duration-150 bg-invert-bg text-invert-fg transition-opacity hover:opacity-80 h-12 px-7 text-[13px]">${gridIco}Ver Catálogo</a>
+            <a href="#catalogo" data-cta class="jd-btn jd-btn-primary jd-hero-cta">${gridIco}Ver Catálogo</a>
           </div>
         </div>
       </div>

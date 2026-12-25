@@ -454,3 +454,6 @@ html { scroll-behavior: smooth; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .jd-foot-lock img { filter: drop-shadow(0 1px 8px rgba(20, 90, 120, 0.35)); }
 }
+
+/* Hero CTA (Download-Launcher style: tall, wide, bold mono) */
+.jd-hero-cta { height: 52px; padding-inline: 44px; font-size: 13px; gap: 12px; }
