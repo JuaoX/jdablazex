@@ -21,9 +21,9 @@ Interactive games for TikTok — your audience comments, likes and sends gifts.<
 
 One page: presentation + games catalog + footer. In-page navigation only (the screen scrolls). Static HTML/CSS/JS, no build step required to browse, hosted free on Cloudflare Pages.
 
-## Games (18)
+## Games
 
-BeatX · GiftX · SpinX · QuizX · BattleX · RaceX · TapX · GoalX · EmojiX · FlipX · SmashX · DuelX · LuckyX · ArenaX · MazeX · DropX · WordX · Live Anything
+Coming soon — a new game is on the way. The catalog section on the home page is ready for it (`GAMES` in `scripts/build-site.cjs`).
 
 ## Preview
 
@@ -38,7 +38,7 @@ index.html          # the whole site: hero (#inicio) + catalog (#catalogo) + foo
 assets/css/         design-system.css · jdablazex.css
 assets/js/          site.js
 assets/fonts/       self-hosted variable fonts
-assets/images/apps/ <slug>/hero.png + icon.png (18 games)
+assets/images/apps/ <slug>/hero.png + icon.png (per game, added with each release)
 assets/logo/        brand assets (see docs/BRAND.md)
 scripts/            build-site.cjs · verify-links.cjs · generate-sitemap.cjs
 ```

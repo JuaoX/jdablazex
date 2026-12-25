@@ -177,105 +177,8 @@ html.js [data-draw-tick].is-drawn {
 }
 .jd-hero-stage.is-ready { opacity: 1; }
 .jd-hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.jd-orbit-layer { position: absolute; inset: 0; z-index: 2; }
-.jd-orbit-icon {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: var(--s, 72px);
-  height: var(--s, 72px);
-  margin-left: calc(var(--s, 72px) / -2);
-  margin-top: calc(var(--s, 72px) / -2);
-  padding: 0;
-  border: 0;
-  background: none;
-  opacity: 0;
-  transition: opacity 0.8s ease;
-  will-change: transform;
-  text-decoration: none;
-}
-.jd-orbit-icon.is-in { opacity: 1; }
-.jd-orbit-icon img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border-radius: 22.4%;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.26), 0 2px 6px rgba(0, 0, 0, 0.2);
-  transition: box-shadow 0.3s ease, filter 0.3s ease;
-}
-:root[data-theme="dark"] .jd-orbit-icon img {
-  box-shadow: 0 0 26px color-mix(in srgb, var(--c, #7c5cff) 46%, transparent), 0 10px 22px rgba(0, 0, 0, 0.6);
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .jd-orbit-icon img {
-    box-shadow: 0 0 26px color-mix(in srgb, var(--c, #7c5cff) 46%, transparent), 0 10px 22px rgba(0, 0, 0, 0.6);
-  }
-}
-.jd-orbit-tip {
-  position: absolute;
-  left: 0;
-  top: 0;
-  z-index: 8;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 8px;
-  background: var(--invert-bg);
-  color: var(--invert-fg);
-  white-space: nowrap;
-  opacity: 0;
-  transform: translate(-50%, -150%);
-  transition: opacity 0.16s ease;
-  pointer-events: none;
-}
-.jd-orbit-tip.is-on { opacity: 1; }
-
-.jd-wordmark-wrap {
-  position: relative;
-  z-index: 40;
-  width: 100%;
-  max-width: 712px;
-  container-type: inline-size;
-}
-.jd-wordmark {
-  position: relative;
-  display: flex;
-  align-items: baseline;
-  justify-content: center;
-  padding: 0.04em 0 0.06em;
-  color: var(--ink-strong);
-  font-family: var(--font-archivo), system-ui, sans-serif;
-  font-weight: 750;
-  font-stretch: 125%;
-  font-size: clamp(40px, 13.35cqw, 97px);
-  line-height: 0.94;
-  letter-spacing: 0;
-  white-space: pre;
-}
-.wm-letter {
-  display: inline-block;
-  text-align: center;
-  will-change: transform, opacity;
-  padding-right: 0.04em;
-  text-shadow:
-    0 0 0.6vw color-mix(in srgb, var(--bg) 92%, transparent),
-    0 0.25vw 2.4vw color-mix(in srgb, var(--bg) 78%, transparent),
-    0 0.4vw 5vw color-mix(in srgb, var(--bg) 55%, transparent);
-}
-.jd-wordmark-blur {
-  position: absolute;
-  inset: -34% -6%;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  mask-image: radial-gradient(closest-side, black 45%, transparent 100%);
-  -webkit-mask-image: radial-gradient(closest-side, black 45%, transparent 100%);
-  pointer-events: none;
-}
 .jd-hero-cta-row { pointer-events: none; }
 .jd-hero-cta-row a, .jd-hero-copy a, .jd-hero .pointer-events-auto { pointer-events: auto; }
-@media (max-width: 639px) {
-  .jd-orbit-icon { width: calc(var(--s, 72px) * 0.7); height: calc(var(--s, 72px) * 0.7); margin-left: calc(var(--s, 72px) * -0.35); margin-top: calc(var(--s, 72px) * -0.35); }
-}
 
 /* --------------------------------------------------------------------------
    Generic page / section helpers
@@ -443,9 +346,6 @@ html { scroll-behavior: smooth; }
 @media (max-width: 767px) { .jd-float-card { display: none; } }
 
 /* Lineup card media zoom + misc generator helpers */
-.jd-lineup-img { transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
-.group:hover .jd-lineup-img, a:hover > .jd-lineup-img { transform: scale(1.03); }
-@media (max-width: 420px) { .jd-orbit-icon { opacity: 0.92; } }
 
 
 /* Footer monogram: deepen blue tones in light theme only */

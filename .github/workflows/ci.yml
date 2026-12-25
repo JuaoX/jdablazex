@@ -39,8 +39,4 @@ jobs:
           test -f assets/js/site.js
           test -f assets/css/design-system.css
           test -f assets/css/jdablazex.css
-          for slug in beatx giftx spinx quizx battlex racex tapx goalx emojix flipx smashx duelx luckyx arenax mazex dropx wordx live-anything; do
-            test -f "assets/images/apps/$slug/hero.png"
-            test -f "assets/images/apps/$slug/icon.png"
-          done
           echo "All required files present."

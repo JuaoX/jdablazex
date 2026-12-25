@@ -4,26 +4,8 @@ const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');
 
-const GAMES = [
-  ['beatx', 'BeatX', 'Ritmo & música', 'Bata no ritmo da live e segure o combo: taps no beat valem pontos e multiplicadores.', '#7c5cff'],
-  ['giftx', 'GiftX', 'Presentes & efeitos', 'Cada presente dispara um efeito na tela e soma pontos para quem presenteou.', '#ff3d81'],
-  ['spinx', 'SpinX', 'Roleta da sorte', 'A roleta gira com os comentários e decide prêmios, desafios e reviravoltas.', '#ffb020'],
-  ['quizx', 'QuizX', 'Quiz da live', 'Perguntas para o chat responder digitando 1, 2, 3 ou 4. Placar e ranking ao vivo.', '#2f7bf5'],
-  ['battlex', 'BattleX', 'Duelo de times', 'Times A e B disputam ponto a ponto com curtidas, comentários e presentes.', '#e5484d'],
-  ['racex', 'RaceX', 'Corrida dos comentários', 'Cada comentário empurra um corredor. Quem cruza a linha primeiro vence.', '#ff7a1a'],
-  ['tapx', 'TapX', 'Toque rápido', 'Mini-duelos de reflexo: toque mais rápido que o rival e leve a rodada.', '#12b5cb'],
-  ['goalx', 'GoalX', 'Futebol da live', 'Chute a gol com toque ou presente. O goleiro é o chat inteiro.', '#2ebd5c'],
-  ['emojix', 'EmojiX', 'Adivinha o emoji', 'Sequências de emojis viram desafios para o chat decifrar antes do tempo acabar.', '#f5c518'],
-  ['flipx', 'FlipX', 'Jogo da memória', 'Cartas viram com os palpites do chat. Encontre os pares e monte sua sequência.', '#5b5bd6'],
-  ['smashx', 'SmashX', 'Quebra-blocos', 'Presentes destroem blocos, liberam power-ups e abrem o próximo nível.', '#e93d82'],
-  ['duelx', 'DuelX', 'Duelo 1x1', 'Dois duelistas, tela dividida e uma disputa direta decidida pelo público.', '#9b5cff'],
-  ['luckyx', 'LuckyX', 'Sorteios ao vivo', 'Sorteio transparente entre quem comentou, com animação e resultado na tela.', '#0ca678'],
-  ['arenax', 'ArenaX', 'Arena de curtidas', 'Curtidas enchem a energia da arena e liberam bônus e reviravoltas.', '#0d8a8a'],
-  ['mazex', 'MazeX', 'Labirinto ao vivo', 'O chat guia o personagem comentando as direções, sala por sala.', '#84cc16'],
-  ['dropx', 'DropX', 'Queda premiada', 'Peças caem e se acumulam. Presentes mudam a gravidade e salvam a partida.', '#38bdf8'],
-  ['wordx', 'WordX', 'Palavra secreta', 'Letras são reveladas a cada palpite. Descubra a palavra antes de acabar.', '#b5762b'],
-  ['live-anything', 'Live Anything', 'Crie seu jogo', 'Monte regras, efeitos e desafios do seu jeito para a sua live.', '#334155'],
-].map((a, i) => ({ slug: a[0], name: a[1], cat: a[2], desc: a[3], color: a[4], num: String(i + 1).padStart(2, '0') }));
+// Next game goes here: [slug, name, category, description, accentColor]
+const GAMES = [];
 
 const lum = hex => { const c = hex.replace('#', ''); return (0.299 * parseInt(c.slice(0, 2), 16) + 0.587 * parseInt(c.slice(2, 4), 16) + 0.114 * parseInt(c.slice(4, 6), 16)) > 140; };
 const moonIco = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-moon h-4 w-4" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>';
@@ -53,10 +35,6 @@ function card(g, i) {
   </article>`;
 }
 
-const orbitIcons = GAMES.map((g, i) => {
-  const s = 70 + ((i * 8) % 36);
-  return `<span class="jd-orbit-icon app-${g.slug}" data-orbit="${g.slug}" data-name="${g.name}" data-meta="${g.cat}" style="--s:${s}px;--c:${g.color}" aria-hidden="true"><img src="/assets/images/apps/${g.slug}/icon.png" alt="" width="128" height="128" loading="eager" decoding="async"/></span>`;
-}).join('');
 
 const html = `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -82,7 +60,7 @@ const html = `<!DOCTYPE html>
 <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png"/>
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="stylesheet" href="/assets/css/design-system.css"/>
-<link rel="stylesheet" href="/assets/css/jdablazex.css?v=5"/>
+<link rel="stylesheet" href="/assets/css/jdablazex.css?v=6"/>
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('jd-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.setAttribute('data-rm','');}catch(e){}</script>
 </head>
 <body>
@@ -127,8 +105,6 @@ const html = `<!DOCTYPE html>
     <div class="relative flex flex-col" style="min-height:calc(100svh - 3rem)">
       <div class="jd-hero-stage" data-hero-stage aria-hidden="true">
         <canvas class="jd-hero-canvas" data-hero-canvas></canvas>
-        <div class="jd-orbit-layer" data-orbit-layer>${orbitIcons}</div>
-        <div class="jd-orbit-tip" data-orbit-tip></div>
       </div>
       <div class="jd-hero pointer-events-none relative z-40 mx-auto flex w-full max-w-[1280px] flex-1 flex-col items-center justify-center px-6 py-36 md:px-10 md:py-10">
         <div class="relative flex w-full max-w-2xl flex-col items-center text-center">
@@ -151,15 +127,11 @@ const html = `<!DOCTYPE html>
       <div class="jd-eyebrow">
         <div class="jd-eyebrow-inner">
           <p class="hud-label text-muted"><span class="text-faint">01</span><span aria-hidden="true" class="mx-2 text-faint">/</span>Catálogo</p>
-          <p class="hud-label hidden text-faint sm:block">Dezoito jogos · TikTok LIVE</p>
+          <p class="hud-label hidden text-faint sm:block">Em breve</p>
         </div>
       </div>
-      <div class="px-6 py-14 md:px-10 md:py-16">
-        <h2 data-reveal="true" class="font-display font-medium text-ink-strong" style="font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.03em">Dezoito jogos. <span class="whitespace-nowrap">Uma <span class="text-(--app-ink,var(--accent-ink))">live</span>.</span></h2>
-        <p data-reveal="true" class="text-lg leading-relaxed text-muted" style="margin-top:16px;max-width:34rem">Escolha um jogo para a sua próxima transmissão.</p>
-      </div>
-      <div class="grid gap-px bg-line sm:grid-cols-2 xl:grid-cols-4" style="border-top:1px solid var(--line)">
-        ${GAMES.map(card).join('')}
+      <div style="border-top:1px solid var(--line);padding:72px 24px;text-align:center">
+        <p data-reveal="true" class="hud-label" style="color:var(--faint)">Novo jogo em breve</p>
       </div>
     </div>
   </section>

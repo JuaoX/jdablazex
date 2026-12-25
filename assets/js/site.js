@@ -136,55 +136,6 @@
     }
   });
 
-  /* orbiting game icons */
-  var orbitLayer = $('[data-orbit-layer]'), orbitTip = $('[data-orbit-tip]');
-  if (orbitLayer && !RM) {
-    var icons = $$('[data-orbit]', orbitLayer), t0 = performance.now(), hovered = null, frames = 0;
-    icons.forEach(function (el, i) {
-      el.dataset.base = (i / icons.length) * Math.PI * 2 + (i % 2 ? 0.35 : -0.2);
-      el.dataset.dir = i % 2 ? 1 : -1;
-      el.addEventListener('mouseenter', function () {
-        hovered = el;
-        if (orbitTip) { orbitTip.textContent = el.dataset.name + ' — ' + el.dataset.meta; orbitTip.classList.add('is-on'); }
-      });
-      el.addEventListener('mouseleave', function () { if (hovered === el) hovered = null; if (orbitTip) orbitTip.classList.remove('is-on'); });
-      setTimeout(function () { el.classList.add('is-in'); }, 250 + i * 110);
-    });
-    var heroEl = $('#inicio'), mx = 0.5, my = 0.5, ox = 0.5, oy = 0.5, visible = true;
-    if (heroEl) heroEl.addEventListener('mousemove', function (e) { var r = heroEl.getBoundingClientRect(); mx = (e.clientX - r.left) / r.width; my = (e.clientY - r.top) / r.height; });
-    if ('IntersectionObserver' in window && heroEl) new IntersectionObserver(function (es) { es.forEach(function (e) { visible = e.isIntersecting; }); }).observe(heroEl);
-    function orbitTick(now) {
-      frames++;
-      if (visible && orbitLayer.isConnected) {
-        var sr = orbitLayer.parentElement.getBoundingClientRect();
-        var W = sr.width, H = sr.height, cx = W / 2, cy = H / 2;
-        var rx = Math.min(W * 0.41, 560), ry = Math.min(H * 0.29, 252);
-        if (W < 640) { rx = W * 0.4; ry = H * 0.26; }
-        ox += (mx - ox) * 0.04; oy += (my - oy) * 0.04;
-        var t = (now - t0) / 1000;
-        icons.forEach(function (el, i) {
-          var a = parseFloat(el.dataset.base) + t * 0.055 * parseInt(el.dataset.dir, 10) * (hovered && hovered !== el ? 0.25 : 1);
-          var depth = 0.82 + 0.18 * Math.sin(a);
-          var tx = Math.cos(a) * rx + (ox - 0.5) * 60 * depth;
-          var ty = Math.sin(a) * ry * 0.9 + (oy - 0.5) * 36 * depth - 10;
-          var s = depth * (hovered === el ? 1.18 : 1);
-          el.style.transform = 'translate(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px) scale(' + s.toFixed(3) + ')';
-          el.style.zIndex = String(Math.round(10 + Math.sin(a) * 4));
-          if (hovered === el && orbitTip) { orbitTip.style.left = (cx + tx) + 'px'; orbitTip.style.top = (cy + ty - el.offsetHeight / 2 - 14) + 'px'; }
-          if (!el.classList.contains('is-in') && frames > 25 + i * 8) el.classList.add('is-in');
-        });
-      }
-      requestAnimationFrame(orbitTick);
-    }
-    requestAnimationFrame(orbitTick);
-  } else if (orbitLayer) {
-    $$('[data-orbit]', orbitLayer).forEach(function (el, i) {
-      var a = (i / 18) * Math.PI * 2;
-      el.style.transform = 'translate(' + (Math.cos(a) * 380) + 'px,' + (Math.sin(a) * 180) + 'px)';
-      el.classList.add('is-in');
-    });
-  }
-
   /* gutter snowfall */
   if (!RM) $$('[data-snow-gutter]').forEach(function (g) {
     var frag = document.createDocumentFragment();

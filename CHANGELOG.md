@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - All sub-pages and per-game pages; legacy URLs redirect to `/`
 - Pricing, downloads, guides, support, studio, news, wiki, FAQ and press-kit routes
 - TikTok outbound links, right rail ruler, section labels and purchase modal
+- All current catalog games and their artwork (new game coming soon); hero orbit icons removed
 
 ### Planned
 
